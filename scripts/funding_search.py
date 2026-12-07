@@ -272,9 +272,60 @@ def region_of(text):
     return "عالمي"
 
 
+RESID_RE = re.compile(
+    r"(?:residents? of|reside in|nationals? of|citizens? of|open to (?:applicants? )?(?:from|in)|"
+    r"designed for (?:learners|builders|students) (?:aged \d+ and over )?(?:who )?(?:reside in|from))"
+    r"\s+(?:or are nationals? of\s+)?([A-Za-z ,&'\-]{3,90})", re.I)
+MAX_AGE_RE = re.compile(
+    r"(?:max(?:imum)?(?: age)?[:\s]*(\d{2})|no older than\s*(\d{2})|under\s*(\d{2})\s*(?:years|yrs)|"
+    r"aged?\s*(\d{2})\s*(?:and below|or below|and under))", re.I)
+RANGE_AGE_RE = re.compile(r"aged?\s*(\d{2})\s*[-\u2013]\s*(\d{2})", re.I)
+MIN_AGE_RE = re.compile(
+    r"(?:at least\s*(\d{2})\s*(?:years|yrs)|aged?\s*(\d{2})\s*(?:and over|and above|\+)|"
+    r"minimum age[:\s]*(\d{2}))", re.I)
+
+
+def residency_restriction(text):
+    """لو الإعلان محصور في دول محددة، يرجع أسماء الدول. غير كده None."""
+    m = RESID_RE.search(text or "")
+    if not m:
+        return None
+    seg = m.group(1)
+    found = [ar for name, ar in COUNTRIES.items()
+             if re.search(rf"\b{re.escape(name)}\b", seg, re.I)]
+    return sorted(set(found))[:4] or None
+
+
+def age_limits(text):
+    """يرجع (أقصى سن, أقل سن) لو الإعلان فيه شرط سن. أي واحد ممكن يكون None."""
+    text = text or ""
+    max_age = min_age = None
+    m = MAX_AGE_RE.search(text)
+    if m:
+        vals = [int(g) for g in m.groups() if g]
+        if vals:
+            max_age = max(vals)
+    r = RANGE_AGE_RE.search(text)
+    if r:
+        lo, hi = int(r.group(1)), int(r.group(2))
+        if 10 <= lo < hi <= 99:
+            min_age = lo if min_age is None else min(min_age, lo)
+            max_age = hi if max_age is None else min(max_age, hi)
+    n = MIN_AGE_RE.search(text)
+    if n:
+        vals = [int(g) for g in n.groups() if g]
+        if vals:
+            min_age = max(vals) if min_age is None else max(min_age, max(vals))
+    return max_age, min_age
+
+
 def priority_of(item):
     region = item.get("region", "")
     score = item.get("score", 0)
+    if item.get("restricted_to"):
+        return "منخفضة"
+    if item.get("age_limit") and item["age_limit"] < 40:
+        return "منخفضة"
     if item.get("category") == "ai" and not region.startswith("دولة:"):
         return "عالية"
     if region in ("مصر", "أفريقيا", "الشرق الأوسط", "دول نامية"):
@@ -393,29 +444,38 @@ def title_key(title):
     return hashlib.sha1(WS_RE.sub(" ", t).strip().encode("utf-8")).hexdigest()[:16]
 
 
+def page_text(raw):
+    if not raw:
+        return ""
+    body = raw.decode("utf-8", "ignore")
+    body = re.sub(r"(?is)<(script|style|noscript)[^>]*>.*?</\1>", " ", body)
+    body = html.unescape(TAG_RE.sub(" ", body))
+    return WS_RE.sub(" ", body)[:200000]
+
+
 def verify(url):
-    """يرجع (حالة, كود). حالة: ok / blocked / dead / unknown"""
+    """يرجع (حالة, كود, نص الصفحة). حالة: ok / blocked / dead / unknown"""
     for attempt in range(2):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
             with _OPENER.open(req, timeout=20) as r:
-                return "ok", r.status
+                return "ok", r.status, page_text(r.read(600000))
         except urllib.error.HTTPError as e:
             code = e.code
             if code in (403, 429, 401, 406):
-                return "blocked", code
+                return "blocked", code, ""
             if code in (404, 410):
-                return "dead", code
+                return "dead", code, ""
             if 500 <= code < 600 and attempt == 0:
                 time.sleep(1.5)
                 continue
-            return "unknown", code
+            return "unknown", code, ""
         except Exception:
             if attempt == 0:
                 time.sleep(1.5)
                 continue
-            return "unknown", 0
-    return "unknown", 0
+            return "unknown", 0, ""
+    return "unknown", 0, ""
 
 
 def load_json(path, default):
@@ -445,6 +505,14 @@ def build_item(raw, source_name, region_hint):
         return None
     deadline = extract_deadline(f"{title}. {summary}")
     published = parse_date(raw.get("published_raw", ""))
+    blob = f"{title}. {summary}"
+    restricted = residency_restriction(blob)
+    if restricted and "مصر" not in restricted:
+        region_label = "دولة: " + "، ".join(restricted)
+    else:
+        restricted = None
+        region_label = None
+    max_age, min_age = age_limits(blob)
     if published and (NOW - published).days > 540:
         return None
     return {
@@ -458,7 +526,10 @@ def build_item(raw, source_name, region_hint):
         "requirements": "",
         "how_to_apply": "خطوات التقديم على اللينك",
         "kind": "فرصة",
-        "region": region_of(f"{title} {summary}") or "عالمي",
+        "region": region_label or region_of(blob) or "عالمي",
+        "restricted_to": restricted,
+        "age_limit": max_age,
+        "min_age": min_age,
         "region_hint": region_hint,
         "published": published.strftime("%Y-%m-%d") if published else None,
         "deadline": deadline,
@@ -542,7 +613,7 @@ def main():
     dropped = {"dead": 0, "unknown": 0}
     fresh = []
     for item in to_check:
-        state, code = results.get(item["id"], ("unknown", 0))
+        state, code, ptext = results.get(item["id"], ("unknown", 0, ""))
         if state == "dead":
             dropped["dead"] += 1
             log(f"  × لينك ميت ({code}): {item['url']}")
@@ -553,6 +624,19 @@ def main():
             continue
         item["link_state"] = "شغال" if state == "ok" else "شغال (الموقع بيمنع الفحص الآلي)"
         item["link_code"] = code
+        if ptext:
+            # فلتر الشروط اللي بتظهر في صفحة الإعلان بس مش في ملخص الـfeed
+            restricted = residency_restriction(ptext)
+            if restricted and "مصر" not in restricted and len(restricted) <= 4:
+                item["restricted_to"] = restricted
+                item["region"] = "دولة: " + "، ".join(restricted)
+            max_age, min_age = age_limits(ptext)
+            if max_age:
+                item["age_limit"] = max_age
+            if min_age:
+                item["min_age"] = min_age
+            if not item.get("deadline"):
+                item["deadline"] = extract_deadline(ptext)
         item["verified_at"] = started.strftime("%Y-%m-%d")
         item["first_seen"] = started.strftime("%Y-%m-%d %H:%M")
         item["is_new"] = True
@@ -564,7 +648,7 @@ def main():
         items.append(item)
     for iid, prev in old.items():
         if iid in results:
-            state, code = results[iid]
+            state, code, _ = results[iid]
             if state == "dead":
                 log(f"  × شيلت قديم لينكه بقى ميت: {prev['url']}")
                 continue
@@ -658,8 +742,11 @@ def main():
         lines.append("")
         for it in high[:20]:
             dl = f" — آخر موعد: {it['deadline']}" if it.get("deadline") else ""
+            flags = ""
+            if it.get("age_limit"):
+                flags += f" — شرط سن: أقصى {it['age_limit']} سنة"
             lines.append(f"- [{it['title']}]({it['url']}) — {it.get('org','')}"
-                         f" — {it.get('support_type','')} — {it['region']}{dl}")
+                         f" — {it.get('support_type','')} — {it['region']}{dl}{flags}")
         lines.append("")
     if new_items:
         lines.append("## كل الجديد")
