@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-07T19:11:10Z",
+ "updated_at": "2026-12-07T22:52:34Z",
  "count": 87,
- "new_count": 87,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -30,7 +30,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "62729571dd06925b",
@@ -59,7 +59,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8a4d5668dfa9032b",
@@ -87,7 +87,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "68e0b3a8a3542476",
@@ -115,7 +115,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "762c70db497f9354",
@@ -143,7 +143,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "09e4cd5517bed205",
@@ -171,7 +171,7 @@
    "link_code": 403,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "05edb9c9475b34b1",
@@ -199,7 +199,7 @@
    "link_code": 403,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "befe143e7a9cc284",
@@ -227,7 +227,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d252677ef4381f2c",
@@ -255,7 +255,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "bf03feb53ed9da11",
@@ -284,7 +284,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "2659d1b2d7e7fe00",
@@ -313,7 +313,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "e0dc67949c09eb35",
@@ -341,7 +341,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "376fe0f17a2f004c",
@@ -369,7 +369,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6866e9dc419a3f99",
@@ -398,7 +398,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b035b6a3773b219a",
@@ -427,7 +427,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "11437bb3c156290e",
@@ -455,7 +455,7 @@
    "link_code": 403,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "4ef7432dae80521f",
@@ -484,7 +484,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "577dcf06505ff5c2",
@@ -512,7 +512,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "41da12a8c74ab4fb",
@@ -540,7 +540,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "0c20eb1dc7d7318a",
@@ -568,7 +568,7 @@
    "link_code": 403,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "700334b7bf86cea0",
@@ -596,7 +596,7 @@
    "link_code": 403,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "9cc7f2d8ec5fb1d1",
@@ -625,7 +625,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "dca3526ef506fd4c",
@@ -653,7 +653,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6a31b696f9b7fe6b",
@@ -681,7 +681,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "df978c514008ec22",
@@ -711,7 +711,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "abdadf8a5bfcc641",
@@ -740,7 +740,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "602a22bd1c36edf5",
@@ -769,7 +769,7 @@
    "link_code": 403,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "5893f77ddf1f1bc8",
@@ -797,7 +797,7 @@
    "link_code": 403,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "f084148d3637f003",
@@ -825,7 +825,7 @@
    "link_code": 403,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "f6513b27d5456495",
@@ -853,7 +853,7 @@
    "link_code": 403,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ecd2300354084d65",
@@ -883,7 +883,7 @@
    "link_code": 403,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d303e1257ae0f700",
@@ -912,7 +912,7 @@
    "link_code": 403,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8a7e1e3a9ec6f09f",
@@ -942,7 +942,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "cd34409a0f614c63",
@@ -971,7 +971,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "08547f8656f4872e",
@@ -1000,7 +1000,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "296c21b4721bf581",
@@ -1029,7 +1029,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "423b17995864c54d",
@@ -1059,7 +1059,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "794726eada9a76bd",
@@ -1088,7 +1088,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6d165fe219a1a8f1",
@@ -1117,7 +1117,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "69731900a3886962",
@@ -1145,7 +1145,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "41e560f0760a1202",
@@ -1174,7 +1174,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "7eb033cc07d84e8c",
@@ -1202,7 +1202,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "da3a8e3362945414",
@@ -1231,7 +1231,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b17563388baa785d",
@@ -1259,7 +1259,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "1ae80e4d214c75da",
@@ -1288,7 +1288,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b0353403fe02f0e0",
@@ -1317,7 +1317,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d6e6ebebb6eb717a",
@@ -1347,7 +1347,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "3c94023f6898d187",
@@ -1376,7 +1376,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "7c88574e8c518a57",
@@ -1405,7 +1405,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "fda4e30cad76bf8b",
@@ -1434,7 +1434,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b2c8ca28824dacfc",
@@ -1464,7 +1464,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "a05d502a30d51871",
@@ -1493,7 +1493,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "90c29ac086e6df3f",
@@ -1522,7 +1522,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b39d39ca0b35b3d2",
@@ -1551,7 +1551,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "762deaa8b86f1270",
@@ -1580,7 +1580,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "2a09fa7fac2de82d",
@@ -1609,7 +1609,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "1e2444ce0b1e9773",
@@ -1639,7 +1639,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "4d102f1372cbf16b",
@@ -1667,7 +1667,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "5e9a1b402c8242e0",
@@ -1697,7 +1697,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "a6d9b6fe91c6831a",
@@ -1725,7 +1725,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true,
+   "is_new": false,
    "priority": "عالية"
   },
   {
@@ -1754,7 +1754,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true,
+   "is_new": false,
    "priority": "عالية"
   },
   {
@@ -1783,7 +1783,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true,
+   "is_new": false,
    "priority": "عالية"
   },
   {
@@ -1812,7 +1812,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true,
+   "is_new": false,
    "priority": "عالية"
   },
   {
@@ -1841,7 +1841,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true,
+   "is_new": false,
    "priority": "عالية"
   },
   {
@@ -1870,7 +1870,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true,
+   "is_new": false,
    "priority": "عالية"
   },
   {
@@ -1899,7 +1899,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true,
+   "is_new": false,
    "priority": "عالية"
   },
   {
@@ -1928,7 +1928,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true,
+   "is_new": false,
    "priority": "عالية"
   },
   {
@@ -1957,7 +1957,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true,
+   "is_new": false,
    "priority": "عالية"
   },
   {
@@ -1986,7 +1986,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true,
+   "is_new": false,
    "priority": "عالية"
   },
   {
@@ -2015,7 +2015,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true,
+   "is_new": false,
    "priority": "عالية"
   },
   {
@@ -2044,7 +2044,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true,
+   "is_new": false,
    "priority": "متوسطة"
   },
   {
@@ -2073,7 +2073,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true,
+   "is_new": false,
    "priority": "متوسطة"
   },
   {
@@ -2102,7 +2102,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true,
+   "is_new": false,
    "priority": "متوسطة"
   },
   {
@@ -2131,7 +2131,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true,
+   "is_new": false,
    "priority": "متوسطة"
   },
   {
@@ -2160,7 +2160,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true,
+   "is_new": false,
    "priority": "متوسطة"
   },
   {
@@ -2189,7 +2189,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true,
+   "is_new": false,
    "priority": "متوسطة"
   },
   {
@@ -2218,7 +2218,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true,
+   "is_new": false,
    "priority": "متوسطة"
   },
   {
@@ -2247,7 +2247,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true,
+   "is_new": false,
    "priority": "متوسطة"
   },
   {
@@ -2276,7 +2276,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true,
+   "is_new": false,
    "priority": "متوسطة"
   },
   {
@@ -2305,7 +2305,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true,
+   "is_new": false,
    "priority": "متوسطة"
   },
   {
@@ -2334,7 +2334,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true,
+   "is_new": false,
    "priority": "متوسطة"
   },
   {
@@ -2363,7 +2363,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true,
+   "is_new": false,
    "priority": "متوسطة"
   },
   {
@@ -2392,7 +2392,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true,
+   "is_new": false,
    "priority": "متوسطة"
   },
   {
@@ -2421,7 +2421,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true,
+   "is_new": false,
    "priority": "عالية"
   },
   {
@@ -2450,7 +2450,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true,
+   "is_new": false,
    "priority": "متوسطة"
   },
   {
@@ -2479,7 +2479,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true,
+   "is_new": false,
    "priority": "متوسطة"
   },
   {
@@ -2508,7 +2508,7 @@
    "link_code": 200,
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 19:11",
-   "is_new": true,
+   "is_new": false,
    "priority": "متوسطة"
   }
  ]
