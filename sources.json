@@ -1,0 +1,474 @@
+{
+ "version": 1,
+ "note": "كل مصدر وبرنامج هنا اتفحص إنه بيرد 200. الأداة بتتجاهل أي مصدر بيفشل ومبتخترعش نتايج، وأي لينك ميت بيتشال تلقائيًا.",
+ "feeds": [
+  {
+   "name": "FundsforNGOs",
+   "url": "https://www.fundsforngos.org/feed/",
+   "region": "global"
+  },
+  {
+   "name": "FundsforNGOs (2)",
+   "url": "https://www2.fundsforngos.org/feed/",
+   "region": "global"
+  },
+  {
+   "name": "Opportunity Desk",
+   "url": "https://opportunitydesk.org/feed/",
+   "region": "global"
+  },
+  {
+   "name": "Opportunity Desk - Grants",
+   "url": "https://www.opportunitydesk.org/category/grants/feed/",
+   "region": "global"
+  },
+  {
+   "name": "Opportunities for Africans",
+   "url": "https://www.opportunitiesforafricans.com/feed/",
+   "region": "africa"
+  },
+  {
+   "name": "Opportunities for Africans - Grants",
+   "url": "https://www.opportunitiesforafricans.com/category/grants/feed/",
+   "region": "africa"
+  },
+  {
+   "name": "Opportunities for Africans - Fellowships",
+   "url": "https://www.opportunitiesforafricans.com/category/fellowships/feed/",
+   "region": "africa"
+  },
+  {
+   "name": "Scholars4Dev",
+   "url": "https://www.scholars4dev.com/feed/",
+   "region": "developing"
+  },
+  {
+   "name": "AfterSchoolAfrica",
+   "url": "https://afterschoolafrica.com/feed/",
+   "region": "africa"
+  },
+  {
+   "name": "Terra Viva Grants",
+   "url": "https://www.terravivagrants.org/feed/",
+   "region": "global"
+  },
+  {
+   "name": "Echoing Green",
+   "url": "https://www.echoinggreen.org/feed",
+   "region": "global"
+  },
+  {
+   "name": "UN SDG Fund",
+   "url": "https://www.sdgfund.org/rss.xml",
+   "region": "global"
+  },
+  {
+   "name": "AfriLabs",
+   "url": "https://www.afrilabs.com/feed/",
+   "region": "africa"
+  },
+  {
+   "name": "Ford Foundation",
+   "url": "https://www.fordfoundation.org/feed/",
+   "region": "global"
+  },
+  {
+   "name": "Rockefeller Foundation",
+   "url": "https://www.rockefellerfoundation.org/feed/",
+   "region": "global"
+  },
+  {
+   "name": "Hewlett Foundation",
+   "url": "https://www.hewlett.org/feed/",
+   "region": "global"
+  }
+ ],
+ "json_apis": [
+  {
+   "name": "Devpost hackathons",
+   "url": "https://devpost.com/api/hackathons?status[]=open",
+   "kind": "devpost",
+   "region": "global"
+  }
+ ],
+ "programs": [
+  {
+   "name": "OpenTiers",
+   "url": "https://opentiers.com/",
+   "org": "OpenTiers",
+   "support_type": "اشتراكات ذكاء اصطناعي متبرع بها",
+   "eligible": "شباب بيبنوا مشاريع في أفريقيا والأسواق الناشئة (نص الصفحة: young builders across Africa and emerging markets)",
+   "how_to_apply": "التقديم من على اللينك",
+   "kind": "دعم ذكاء اصطناعي",
+   "category": "ai",
+   "region": "africa",
+   "region_label": "أفريقيا",
+   "what": "بيربطوا اشتراكات ذكاء اصطناعي متبرع بيها مع شباب بيبنوا في أفريقيا والأسواق الناشئة. من غير فلوس ومن غير وسطاء."
+  },
+  {
+   "name": "Wildcard Scholarship — Claude Code Global Fellowship",
+   "url": "https://www.wildcardscholarship.org/global-fellows/en",
+   "org": "Wildcard Scholarship",
+   "support_type": "شهر Claude Code مدفوع بالكامل",
+   "eligible": "١٨ سنة أو أكبر، من أي مكان في العالم (نص الصفحة: You are 18 or older, anywhere in the world)",
+   "requirements": "مخصص للمطورين اللي السعر بيمنعهم من استخدام Claude Code",
+   "how_to_apply": "تقديم من على اللينك، وتقدر تكتب بأي لغة",
+   "kind": "دعم ذكاء اصطناعي",
+   "category": "ai",
+   "region": "global",
+   "region_label": "عالمي",
+   "what": "شهر Claude Code مجاني بالكامل لمطورين في أي مكان في العالم، والاختيار مبني على الطلب مش على السيرة الذاتية."
+  },
+  {
+   "name": "AID — دعم الذكاء الاصطناعي للدول النامية",
+   "url": "https://aid.af.net/receive?lang=ar",
+   "org": "منتدى الذكاء الاصطناعي للدول النامية",
+   "support_type": "دعم وقدرات ذكاء اصطناعي للجهات",
+   "eligible": "الجهات والمؤسسات في الدول النامية — الشروط على اللينك",
+   "how_to_apply": "فورم التقديم على اللينك (الصفحة بالعربي)",
+   "kind": "دعم ذكاء اصطناعي",
+   "category": "ai",
+   "region": "developing",
+   "region_label": "دول نامية",
+   "what": "تقديم طلب لدعم AID وقدرات ذكاء اصطناعي للمؤسسات في الدول النامية، مع شهادة FAIR."
+  },
+  {
+   "name": "GitHub Student Developer Pack (فيه Copilot مجانًا)",
+   "url": "https://education.github.com/pack",
+   "org": "GitHub Education",
+   "support_type": "أدوات وحسابات مطورين مجانية للطلبة",
+   "eligible": "طلبة (لازم إثبات صفة طالب)",
+   "how_to_apply": "تسجيل من على اللينك بحساب الجامعة",
+   "kind": "دعم ذكاء اصطناعي",
+   "category": "ai",
+   "region": "global",
+   "region_label": "عالمي",
+   "what": "باقة أدوات مطورين مجانية للطلبة، وفيها Copilot وحسابات وخدمات من شركاء GitHub."
+  },
+  {
+   "name": "Cursor for Students",
+   "url": "https://cursor.com/students",
+   "org": "Cursor",
+   "support_type": "استخدام Cursor مجانًا للطلبة",
+   "eligible": "طلبة (التحقق على اللينك)",
+   "how_to_apply": "تسجيل من على اللينك",
+   "kind": "دعم ذكاء اصطناعي",
+   "category": "ai",
+   "region": "global",
+   "region_label": "عالمي",
+   "what": "خطة طلبة مجانية على Cursor، محرر الكود بالذكاء الاصطناعي."
+  },
+  {
+   "name": "Gemini for Students (خطة طالب مجانية سنة)",
+   "url": "https://gemini.google/students/",
+   "org": "Google",
+   "support_type": "خطة Gemini طالب مجانية لمدة سنة",
+   "eligible": "طلبة في الدول المدعومة (التحقق على اللينك)",
+   "how_to_apply": "Claim Free Student Plan من على اللينك",
+   "kind": "دعم ذكاء اصطناعي",
+   "category": "ai",
+   "region": "global",
+   "region_label": "عالمي",
+   "what": "خطة طالب مجانية سنة: استخدام أعلى ٤ أضعاف، ٥ تيرا تخزين، وأدوات دراسة."
+  },
+  {
+   "name": "Claude for Higher Education",
+   "url": "https://www.anthropic.com/education",
+   "org": "Anthropic",
+   "support_type": "Claude Team للجامعات والباحثين",
+   "eligible": "جامعات ومؤسسات بحث أكاديمية وغير ربحية (نص الصفحة: academic and nonprofit research institutions)",
+   "how_to_apply": "تواصل مع فريق Anthropic من على اللينك",
+   "kind": "دعم ذكاء اصطناعي",
+   "category": "ai",
+   "region": "global",
+   "region_label": "عالمي",
+   "what": "Claude للتعليم العالي والبحث العلمي، وخطة Team لباحثين في مؤسسات أكاديمية وغير ربحية."
+  },
+  {
+   "name": "Claude for Nonprofits",
+   "url": "https://www.anthropic.com/nonprofits",
+   "org": "Anthropic",
+   "support_type": "Claude مجانًا للبداية للمؤسسات غير الربحية",
+   "eligible": "مؤسسات غير ربحية",
+   "how_to_apply": "التقديم من على اللينك",
+   "kind": "دعم ذكاء اصطناعي",
+   "category": "ai",
+   "region": "global",
+   "region_label": "عالمي",
+   "what": "Claude للمؤسسات غير الربحية، وبيبدأ مجانًا للمؤسسات الأكاديمية وغير الربحية."
+  },
+  {
+   "name": "ChatGPT Edu",
+   "url": "https://openai.com/chatgpt/education/",
+   "org": "OpenAI",
+   "support_type": "ChatGPT Edu للجامعات",
+   "eligible": "جامعات ومؤسسات تعليمية (التقديم من خلال الجهة)",
+   "how_to_apply": "تواصل مع مبيعات OpenAI من على اللينك",
+   "kind": "دعم ذكاء اصطناعي",
+   "category": "ai",
+   "region": "global",
+   "region_label": "عالمي",
+   "what": "نسخة تعليمية من ChatGPT للجامعات: طلبة وأعضاء هيئة تدريس وباحثين وإدارة الحرم الجامعي."
+  },
+  {
+   "name": "Azure grant for nonprofits (٢٠٠٠ دولار أرصدة)",
+   "url": "https://www.microsoft.com/en-us/nonprofits/azure",
+   "org": "Microsoft",
+   "support_type": "٢٠٠٠ دولار أرصدة Azure سنويًا",
+   "eligible": "مؤسسات غير ربحية معتمدة (Eligibility على اللينك)",
+   "how_to_apply": "Get started من على اللينك",
+   "kind": "دعم ذكاء اصطناعي",
+   "category": "ai",
+   "region": "global",
+   "region_label": "عالمي",
+   "what": "منحة Azure للمؤسسات غير الربحية: ٢٠٠٠ دولار أرصدة سنويًا + كل خدمات Azure وبناء تطبيقات ذكاء اصطناعي."
+  },
+  {
+   "name": "Notion for Education",
+   "url": "https://www.notion.com/product/notion-for-education",
+   "org": "Notion",
+   "support_type": "Notion مجاني للطلبة والمدرسين",
+   "eligible": "طلبة ومدرسين بحساب بريد تعليمي",
+   "how_to_apply": "تسجيل من على اللينك",
+   "kind": "دعم ذكاء اصطناعي",
+   "category": "ai",
+   "region": "global",
+   "region_label": "عالمي",
+   "what": "مساحة عمل Notion مجانية للطلبة والمدرسين."
+  },
+  {
+   "name": "GitHub Education for teachers",
+   "url": "https://education.github.com/teachers",
+   "org": "GitHub Education for teachers",
+   "support_type": "برنامج دعم دائم",
+   "eligible": "التفاصيل على اللينك",
+   "how_to_apply": "التقديم من على اللينك",
+   "kind": "برنامج دائم",
+   "category": "tech",
+   "region": "global",
+   "region_label": null,
+   "what": "أدوات تعليم برمجة مجانية للمدرسين والمدارس"
+  },
+  {
+   "name": "AWS Activate",
+   "url": "https://aws.amazon.com/activate/",
+   "org": "AWS Activate",
+   "support_type": "برنامج دعم دائم",
+   "eligible": "التفاصيل على اللينك",
+   "how_to_apply": "التقديم من على اللينك",
+   "kind": "برنامج دائم",
+   "category": "tech",
+   "region": "global",
+   "region_label": null,
+   "what": "أرصدة AWS مجانية للشركات الناشئة (عن طريق مسرعات أو مباشرة)"
+  },
+  {
+   "name": "Google for Startups Cloud Program",
+   "url": "https://cloud.google.com/startup",
+   "org": "Google for Startups Cloud Program",
+   "support_type": "برنامج دعم دائم",
+   "eligible": "التفاصيل على اللينك",
+   "how_to_apply": "التقديم من على اللينك",
+   "kind": "برنامج دائم",
+   "category": "tech",
+   "region": "global",
+   "region_label": null,
+   "what": "أرصدة Google Cloud ودعم فني للشركات الناشئة"
+  },
+  {
+   "name": "Microsoft for Startups",
+   "url": "https://www.microsoft.com/en-us/startups",
+   "org": "Microsoft for Startups",
+   "support_type": "برنامج دعم دائم",
+   "eligible": "التفاصيل على اللينك",
+   "how_to_apply": "التقديم من على اللينك",
+   "kind": "برنامج دائم",
+   "category": "tech",
+   "region": "global",
+   "region_label": null,
+   "what": "أرصدة Azure وحسابات Microsoft 365 مجانية"
+  },
+  {
+   "name": "DigitalOcean Hatch",
+   "url": "https://www.digitalocean.com/hatch",
+   "org": "DigitalOcean Hatch",
+   "support_type": "برنامج دعم دائم",
+   "eligible": "التفاصيل على اللينك",
+   "how_to_apply": "التقديم من على اللينك",
+   "kind": "برنامج دائم",
+   "category": "tech",
+   "region": "global",
+   "region_label": null,
+   "what": "أرصدة سيرفرات DigitalOcean للشركات الناشئة"
+  },
+  {
+   "name": "Cloudflare Startup Program",
+   "url": "https://www.cloudflare.com/forstartups/",
+   "org": "Cloudflare Startup Program",
+   "support_type": "برنامج دعم دائم",
+   "eligible": "التفاصيل على اللينك",
+   "how_to_apply": "التقديم من على اللينك",
+   "kind": "برنامج دائم",
+   "category": "tech",
+   "region": "global",
+   "region_label": null,
+   "what": "خطة مجانية/مخفّضة للشركات الناشئة"
+  },
+  {
+   "name": "JetBrains Open Source licenses",
+   "url": "https://www.jetbrains.com/community/opensource/",
+   "org": "JetBrains Open Source licenses",
+   "support_type": "برنامج دعم دائم",
+   "eligible": "التفاصيل على اللينك",
+   "how_to_apply": "التقديم من على اللينك",
+   "kind": "برنامج دائم",
+   "category": "tech",
+   "region": "global",
+   "region_label": null,
+   "what": "تراخيص أدوات JetBrains مجانية للمشاريع مفتوحة المصدر"
+  },
+  {
+   "name": "Airtable for Startups",
+   "url": "https://www.airtable.com/startups",
+   "org": "Airtable for Startups",
+   "support_type": "برنامج دعم دائم",
+   "eligible": "التفاصيل على اللينك",
+   "how_to_apply": "التقديم من على اللينك",
+   "kind": "برنامج دائم",
+   "category": "tech",
+   "region": "global",
+   "region_label": null,
+   "what": "رصيد Airtable مجاني للشركات الناشئة"
+  },
+  {
+   "name": "Vercel for Startups",
+   "url": "https://vercel.com/startups",
+   "org": "Vercel for Startups",
+   "support_type": "برنامج دعم دائم",
+   "eligible": "التفاصيل على اللينك",
+   "how_to_apply": "التقديم من على اللينك",
+   "kind": "برنامج دائم",
+   "category": "tech",
+   "region": "global",
+   "region_label": null,
+   "what": "أرصدة استضافة Vercel للشركات الناشئة"
+  },
+  {
+   "name": "Stripe Atlas",
+   "url": "https://stripe.com/atlas",
+   "org": "Stripe Atlas",
+   "support_type": "برنامج دعم دائم",
+   "eligible": "التفاصيل على اللينك",
+   "how_to_apply": "التقديم من على اللينك",
+   "kind": "برنامج دائم",
+   "category": "tech",
+   "region": "global",
+   "region_label": null,
+   "what": "تأسيس شركة أمريكية أونلاين (مدفوع) — مفيد لو محتاج حساب دفع دولي"
+  },
+  {
+   "name": "Atlassian for Startups",
+   "url": "https://www.atlassian.com/software/startups",
+   "org": "Atlassian for Startups",
+   "support_type": "برنامج دعم دائم",
+   "eligible": "التفاصيل على اللينك",
+   "how_to_apply": "التقديم من على اللينك",
+   "kind": "برنامج دائم",
+   "category": "tech",
+   "region": "global",
+   "region_label": null,
+   "what": "أدوات Jira/Confluence مجانية للشركات الناشئة"
+  },
+  {
+   "name": "Figma for Education",
+   "url": "https://www.figma.com/education/",
+   "org": "Figma for Education",
+   "support_type": "برنامج دعم دائم",
+   "eligible": "التفاصيل على اللينك",
+   "how_to_apply": "التقديم من على اللينك",
+   "kind": "برنامج دائم",
+   "category": "tech",
+   "region": "global",
+   "region_label": null,
+   "what": "Figma مجاني للطلبة والمدرسين"
+  },
+  {
+   "name": "Grand Challenges (Gates Foundation)",
+   "url": "https://grandchallenges.org/",
+   "org": "Grand Challenges (Gates Foundation)",
+   "support_type": "برنامج دعم دائم",
+   "eligible": "التفاصيل على اللينك",
+   "how_to_apply": "التقديم من على اللينك",
+   "kind": "برنامج دائم",
+   "category": "tech",
+   "region": "global",
+   "region_label": null,
+   "what": "منح بحثية في الصحة والتنمية — بتفتح دعوات دورية"
+  },
+  {
+   "name": "ITIDA (Egypt)",
+   "url": "https://itida.gov.eg/English/Pages/default.aspx",
+   "org": "ITIDA (Egypt)",
+   "support_type": "برنامج دعم دائم",
+   "eligible": "التفاصيل على اللينك",
+   "how_to_apply": "التقديم من على اللينك",
+   "kind": "برنامج دائم",
+   "category": "tech",
+   "region": "egypt",
+   "region_label": "مصر",
+   "what": "هيئة تنمية صناعة تكنولوجيا المعلومات — برامج دعم وتمويل ومنح تصدير"
+  },
+  {
+   "name": "Flat6Labs",
+   "url": "https://flat6labs.com",
+   "org": "Flat6Labs",
+   "support_type": "برنامج دعم دائم",
+   "eligible": "التفاصيل على اللينك",
+   "how_to_apply": "التقديم من على اللينك",
+   "kind": "برنامج دائم",
+   "category": "tech",
+   "region": "egypt",
+   "region_label": "مصر",
+   "what": "مسرعة أعمال مصرية/عربية بتستثمر في الشركات الناشئة"
+  },
+  {
+   "name": "AfriLabs",
+   "url": "https://afrilabs.com",
+   "org": "AfriLabs",
+   "support_type": "برنامج دعم دائم",
+   "eligible": "التفاصيل على اللينك",
+   "how_to_apply": "التقديم من على اللينك",
+   "kind": "برنامج دائم",
+   "category": "tech",
+   "region": "africa",
+   "region_label": null,
+   "what": "شبكة مراكز تكنولوجيا أفريقية — فرص ومنح وشراكات"
+  },
+  {
+   "name": "Mastercard Foundation",
+   "url": "https://www.mastercardfdn.org",
+   "org": "Mastercard Foundation",
+   "support_type": "برنامج دعم دائم",
+   "eligible": "التفاصيل على اللينك",
+   "how_to_apply": "التقديم من على اللينك",
+   "kind": "برنامج دائم",
+   "category": "tech",
+   "region": "africa",
+   "region_label": null,
+   "what": "منح تعليم وتشغيل للشباب في أفريقيا"
+  },
+  {
+   "name": "Islamic Development Bank",
+   "url": "https://www.isdb.org",
+   "org": "Islamic Development Bank",
+   "support_type": "برنامج دعم دائم",
+   "eligible": "التفاصيل على اللينك",
+   "how_to_apply": "التقديم من على اللينك",
+   "kind": "برنامج دائم",
+   "category": "tech",
+   "region": "global",
+   "region_label": null,
+   "what": "تمويل تنموي ومنح للدول النامية"
+  }
+ ]
+}
