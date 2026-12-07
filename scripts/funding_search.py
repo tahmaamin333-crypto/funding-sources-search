@@ -597,10 +597,13 @@ def main():
 
     # فحص اللينكات: الجديد كله + إعادة فحص قديم محدود
     to_check = [c for c in candidates if c["id"] not in old]
+    soon = started.strftime("%Y-%m-%d")
     stale = [it for it in old.values()
-             if it.get("deadline") and it["deadline"] >= started.strftime("%Y-%m-%d")
-             and (it.get("verified_at") or "") < (started - timedelta(days=14)).strftime("%Y-%m-%d")]
-    stale = stale[:20]
+             if ("restricted_to" not in it)
+             or (it.get("deadline") and it["deadline"] >= soon
+                 and (it.get("verified_at") or "") <
+                 (started - timedelta(days=14)).strftime("%Y-%m-%d"))]
+    stale = stale[:25]
     log(f"جديد للفحص: {len(to_check)} | إعادة فحص: {len(stale)}")
 
     results = {}
@@ -648,13 +651,30 @@ def main():
         items.append(item)
     for iid, prev in old.items():
         if iid in results:
-            state, code, _ = results[iid]
+            state, code, ptext = results[iid]
             if state == "dead":
                 log(f"  × شيلت قديم لينكه بقى ميت: {prev['url']}")
                 continue
             prev["link_state"] = "شغال" if state == "ok" else prev.get("link_state", "")
             prev["link_code"] = code
             prev["verified_at"] = started.strftime("%Y-%m-%d")
+            if ptext:
+                restricted = residency_restriction(ptext)
+                if restricted and "مصر" not in restricted and len(restricted) <= 4:
+                    prev["restricted_to"] = restricted
+                    prev["region"] = "دولة: " + "، ".join(restricted)
+                else:
+                    prev["restricted_to"] = None
+                ma, mi = age_limits(ptext)
+                if ma:
+                    prev["age_limit"] = ma
+                if mi:
+                    prev["min_age"] = mi
+                if not prev.get("deadline"):
+                    prev["deadline"] = extract_deadline(ptext)
+            prev.setdefault("restricted_to", None)
+            prev.setdefault("age_limit", None)
+            prev.setdefault("min_age", None)
         if iid in seen_ids and any(i["id"] == iid for i in items):
             continue
         prev["is_new"] = False
