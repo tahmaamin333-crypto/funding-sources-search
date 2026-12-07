@@ -1,0 +1,52 @@
+name: البحث عن مصادر تمويل
+
+on:
+  schedule:
+    # كل ٣ ساعات (توقيت UTC). جيت هاب بيأخر أحيانًا دقايق في وقت الزحمة.
+    - cron: '0 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: funding-search
+  cancel-in-progress: false
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: تحميل الريبو
+        uses: actions/checkout@v4
+
+      - name: تجهيز بايثون
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: تشغيل البحث
+        run: python scripts/funding_search.py
+
+      - name: إشعار تليجرام (اختياري)
+        if: always()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ -n "$TELEGRAM_BOT_TOKEN" ] && [ -n "$TELEGRAM_CHAT_ID" ]; then
+            python scripts/send_telegram.py || true
+          fi
+
+      - name: حفظ النتائج في الريبو
+        run: |
+          git config user.name "funding-search-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data reports
+          if git diff --staged --quiet; then
+            echo "مفيش تغيير في النتائج"
+          else
+            git commit -m "تحديث نتائج البحث $(date -u '+%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
