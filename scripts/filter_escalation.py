@@ -54,6 +54,41 @@ OFF_FIELD = re.compile(
     r"journalis|media studies|leukemia|leukaemia|cancer|medical|clinical|nurs|"
     r"sport|athlet|biodiversity|conservation|wildlife|heritage|archaeolog|theolog|"
     r"agricultur|farming|livestock|sanitation|water supply)", re.I)
+LISTICLE = re.compile(
+    r"(\btop\s*\d+\+?|\bbest\s+\d+|\b\d+\+\s*(scholarships?|grants?|fellowships?|opportunit)|"
+    r"(scholarships?|grants?|fellowships?)\s+in\s+[a-z ]{2,25}\s+for\s+international\s+students|"
+    r"\b(list of|roundup|directory of|guide to|how to apply)\b|"
+    r"قائمة|أفضل\s*\d+|دليل\s+(المنح|الفرص)|لستة)", re.I)
+
+ARTICLE_URL = re.compile(
+    r"(/how-to-apply/|/how-to-write/|/category/|/tag/|/author/|/page/\d+|\?s=)", re.I)
+
+ORG_ONLY = re.compile(
+    r"(applications?\s+(?:from|are\s+open\s+to|must\s+come\s+from)\s+(?:registered\s+)?"
+    r"(?:organi[sz]ations?|institutions?|universities|ngos?|consorti(?:um|a)))"
+    r"|((?:organi[sz]ations?|institutions?|universities|ngos?)\s+(?:only|are\s+eligible|can\s+apply|are\s+invited))"
+    r"|(consortium\s+of|partnership\s+of\s+(?:organi[sz]ations?|institutions?))"
+    r"|(must\s+be\s+(?:a\s+)?(?:registered|accredited)\s+(?:organi[sz]ation|institution|ngo|university))"
+    r"|(مقدمة\s+من\s+(?:مؤسسة|منظمة|جامعة))|(للمؤسسات\s+فقط)|(للمنظمات\s+فقط)", re.I)
+
+INDIVIDUAL = re.compile(
+    r"(individuals?|fellows?|fellowship|researchers?|scholars?|students?|candidates?|"
+    r"entrepreneurs?|founders?|startups?|start-ups?|smes?|small businesses?|developers?|"
+    r"young professionals?|applicants?|writers?|journalists?|artists?|أفراد)", re.I)
+
+
+def actionable(item):
+    """باب تقديم حقيقي ولا مقال/صفحة تجميع؟ (قاعدة أمين: لينك تقديم بموعد = تفضل، مقال = تتشال)"""
+    title = str(item.get("title") or "")
+    url = str(item.get("url") or "")
+    if LISTICLE.search(title) or ARTICLE_URL.search(url):
+        return False
+    text = " ".join([title, str(item.get("eligible") or ""), str(item.get("requirements") or "")])
+    if ORG_ONLY.search(text) and not INDIVIDUAL.search(text):
+        return False
+    return True
+
+
 CATS = ("ai", "tech", "education", "energy", "edtech")
 
 
@@ -97,6 +132,13 @@ def priority(item):
     return "متوسطة" if score >= 6 else "منخفضة"
 
 
+def escalatable(item):
+    """اللي يستاهل يوصل لأمين: مش مقصور على دولة تانية، في مجاله، عنده موعد جاي، ولينكه باب تقديم مش مقال."""
+    return (not blocked(item) and relevant(item)
+            and str(item.get("deadline") or "") >= TODAY
+            and actionable(item))
+
+
 TODAY = __import__("datetime").date.today().isoformat()
 
 
@@ -112,13 +154,15 @@ def main():
         items = doc.get("items", [])
         for it in items:
             it["priority"] = priority(it)
+        for it in items:
+            it["escalatable"] = escalatable(it)
         if name == "new_items.json":
-            items = [it for it in items if not blocked(it) and relevant(it)
-                     and str(it.get("deadline") or "") >= TODAY]
+            items = [it for it in items if it["escalatable"]]
             doc["items"] = items
             doc["count"] = len(items)
         else:
-            doc["new_count"] = sum(1 for it in items if it.get("is_new") and not blocked(it) and relevant(it))
+            doc["new_count"] = sum(1 for it in items if it.get("is_new") and it["escalatable"])
+            doc["escalatable_count"] = sum(1 for it in items if it["escalatable"])
         with open(path, "w", encoding="utf-8") as f:
             json.dump(doc, f, ensure_ascii=False, indent=1)
         print(name, "تم:", len(items))
