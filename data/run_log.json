@@ -1,6 +1,19 @@
 {
  "runs": [
   {
+   "at": "2026-12-08T21:10:04Z",
+   "items_total": 114,
+   "new": 0,
+   "sources_ok": 15,
+   "sources_failed": [
+    "FundsforNGOs",
+    "FundsforNGOs (2)"
+   ],
+   "dropped_dead_links": 0,
+   "dropped_unverified": 1,
+   "duration_s": 30.8
+  },
+  {
    "at": "2026-12-08T18:46:53Z",
    "items_total": 114,
    "new": 0,
