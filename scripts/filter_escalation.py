@@ -49,20 +49,30 @@ FIELD = re.compile(
     r"مدارس|جامعات|اشتراكات|أرصدة|ذكاء اصطناعي)", re.I)
 MONEY = re.compile(
     r"(grant|funding|credits|award|prize|stipend|cash|usd|\\$|أرصدة|تمويل|منحة|جائزة)", re.I)
+OFF_FIELD = re.compile(
+    r"(artistic|arts?\\b|art\\b|culture|theatre|theater|music|poetry|literary|film|"
+    r"journalis|media studies|leukemia|leukaemia|cancer|medical|clinical|nurs|"
+    r"sport|athlet|biodiversity|conservation|wildlife|heritage|archaeolog|theolog|"
+    r"agricultur|farming|livestock|sanitation|water supply)", re.I)
 CATS = ("ai", "tech", "education", "energy", "edtech")
 
 
 def relevant(item):
     """هل الفرصة في مجال يهم أمين؟ تكنولوجيا/تعليم/طاقة/ريادة أعمال ومشاريع صغيرة رقمية.
     استثناء: مجال عام بس فيها فلوس أو أرصدة حقيقية ومصر مؤهلة — تفضل تتصعد."""
+    title = str(item.get("title") or "")
+    if OFF_FIELD.search(title):
+        return False
     if str(item.get("category") or "") in CATS:
         return True
     if str(item.get("region") or "") == "مصر":
         return True
-    blob = " ".join(str(item.get(k) or "") for k in ("title", "summary", "tags"))
-    if FIELD.search(blob):
+    if FIELD.search(title):
         return True
-    if MONEY.search(str(item.get("title") or "")) and not blocked(item):
+    tags = " ".join(str(t) for t in (item.get("tags") or []))
+    if FIELD.search(tags) and not OFF_FIELD.search(tags):
+        return True
+    if MONEY.search(title) and not blocked(item):
         return True
     return False
 
@@ -87,6 +97,9 @@ def priority(item):
     return "متوسطة" if score >= 6 else "منخفضة"
 
 
+TODAY = __import__("datetime").date.today().isoformat()
+
+
 def main():
     data_dir = os.environ.get("DATA_DIR", "data")
     for name in ("funding.json", "new_items.json"):
@@ -100,7 +113,8 @@ def main():
         for it in items:
             it["priority"] = priority(it)
         if name == "new_items.json":
-            items = [it for it in items if not blocked(it) and relevant(it)]
+            items = [it for it in items if not blocked(it) and relevant(it)
+                     and str(it.get("deadline") or "") >= TODAY]
             doc["items"] = items
             doc["count"] = len(items)
         else:
