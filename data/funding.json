@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-08T03:26:10Z",
- "count": 87,
- "new_count": 0,
+ "updated_at": "2026-12-08T06:26:16Z",
+ "count": 91,
+ "new_count": 4,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -512,6 +512,38 @@
    "is_new": false
   },
   {
+   "id": "fc2884c81808005a",
+   "title": "Call for Proposals: Scatec Community Investment (South Africa)",
+   "url": "https://www2.fundsforngos.org/fellowships/call-for-proposals-scatec-community-investment-south-africa",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-08",
+   "deadline": "2027-01-08",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "The Scatec Group is inviting applications for its Round 4 Project Companies Community Investment Call for Proposals in South Africa. This opportunity is designed to support local development initiatives. Eligible organizations are encouraged to apply by the deadline, 8 January 2027. The post Call for Proposals: Scatec Community Investment (South Africa) first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "عالية",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-08",
+   "first_seen": "2026-12-08 06:26",
+   "is_new": true
+  },
+  {
    "id": "296c21b4721bf581",
    "title": "Top 15+ UK Scholarships for International Students",
    "url": "https://www.scholars4dev.com/scholarships-in-uk-for-international-students",
@@ -574,6 +606,37 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false
+  },
+  {
+   "id": "88f88136bdb223a3",
+   "title": "Applications Open for Reduce Healthcare Fragmentation Grant Program (United States)",
+   "url": "https://www2.fundsforngos.org/fellowships/applications-open-for-reduce-healthcare-fragmentation-grant-program-united-states",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دولة: أمريكا",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-08",
+   "deadline": "2027-01-15",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "The Copic Medical Foundation offers grants aimed at enhancing healthcare outcomes by reducing adverse outcomes and supporting innovation. Based in the United States, the Foundation is a 501(c)(3) organization that has provided over $13 million in funding since 1991. The current Request for Proposals (RFP) for 2027 is open, with a deadline of 15 January 2027, at 5:00 PM Mountain Time. The post Applications Open for Reduce Healthcare Fragmentation Grant Program (United States) first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-08",
+   "first_seen": "2026-12-08 06:26",
+   "is_new": true
   },
   {
    "id": "2659d1b2d7e7fe00",
@@ -1175,6 +1238,68 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false
+  },
+  {
+   "id": "2d9169ea951f7a7d",
+   "title": "Grant for Research Infrastructure of National Interest in Sweden",
+   "url": "https://www2.fundsforngos.org/fellowships/grant-for-research-infrastructure-of-national-interest-in-sweden",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-08",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا"
+   ],
+   "summary": "The Swedish Research Council invites applications for its grant intended to support research infrastructure of national interest. This grant is specifically for Swedish national research infrastructure or Swedish participation in international research infrastructure. The application period runs from 2 December 2026 to 16 February 2027. The post Grant for Research Infrastructure of National Interest in Sweden first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-08",
+   "first_seen": "2026-12-08 06:26",
+   "is_new": true
+  },
+  {
+   "id": "128600af9874c99f",
+   "title": "Applications Open for The Pathway Fund Stream A (UK)",
+   "url": "https://www2.fundsforngos.org/education-2/applications-open-for-the-pathway-fund-stream-a-uk",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دولة: بريطانيا",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-08",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تعليم"
+   ],
+   "summary": "The Pathway Fund, offered by the Department of Education, provides financial support to registered providers and facilitators of early years education in Northern Ireland. The fund aims to enhance the development of children at risk of not reaching their full educational potential and to create a more sustainable early years sector. Applications are open until 18 December 2026, with awards ranging from £500 to £40,000. The post Applications Open for The Pathway Fund Stream A (UK) first appeared on fundsforNGOs .",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-08",
+   "first_seen": "2026-12-08 06:26",
+   "is_new": true
   },
   {
    "id": "602a22bd1c36edf5",
@@ -2702,12 +2827,15 @@
    ],
    "summary": "شبكة مراكز تكنولوجيا أفريقية — فرص ومنح وشراكات",
    "score": 10,
-   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
-   "link_code": 429,
-   "verified_at": "2026-12-07",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-08",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "priority": "متوسطة"
+   "priority": "متوسطة",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null
   },
   {
    "id": "b6aac37b083108f6",
@@ -2733,10 +2861,13 @@
    "score": 10,
    "link_state": "شغال",
    "link_code": 200,
-   "verified_at": "2026-12-07",
+   "verified_at": "2026-12-08",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "priority": "متوسطة"
+   "priority": "متوسطة",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null
   },
   {
    "id": "ede1126d1552cd72",
@@ -2762,10 +2893,13 @@
    "score": 10,
    "link_state": "شغال",
    "link_code": 200,
-   "verified_at": "2026-12-07",
+   "verified_at": "2026-12-08",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "priority": "متوسطة"
+   "priority": "متوسطة",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null
   }
  ]
 }
