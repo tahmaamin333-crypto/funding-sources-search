@@ -1,5 +1,38 @@
 {
- "updated_at": "2026-12-08T06:37:08Z",
- "count": 0,
- "items": []
+ "updated_at": "2026-12-08T06:59:10Z",
+ "count": 1,
+ "items": [
+  {
+   "id": "c70b3c77057af0b2",
+   "title": "Center for Financial Inclusion AI Research Fellows Program 2027 (up to $50,000)",
+   "url": "https://opportunitydesk.org/2026/12/08/cfi-ai-research-fellows-program-2027",
+   "source": "Opportunity Desk",
+   "org": "Opportunity Desk",
+   "support_type": "برنامج تدريب",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-08",
+   "deadline": "2027-03-01",
+   "tags": [
+    "تكنولوجيا",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Deadline: March 1, 2027 Applications are open for the Center for Financial Inclusion AI Research Fellows Program 2027. The AI Research Fellows Program at CFI supports rigorous, policy-oriented research that advances contributions to global debates on AI and inclusive finance. Artificial intelligence is reshaping how decisions are made, how risk is allocated, how markets are [...]",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-08",
+   "first_seen": "2026-12-08 06:59",
+   "is_new": true
+  }
+ ]
 }

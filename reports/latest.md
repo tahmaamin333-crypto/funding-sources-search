@@ -1,18 +1,16 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-08 06:37 UTC
-- إجمالي الفرص المتاحة: **95**
-- جديد في التشغيل ده: **1**
+- الوقت: 2026-12-08 06:59 UTC
+- إجمالي الفرص المتاحة: **98**
+- جديد في التشغيل ده: **3**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 1
 
-## جديد مناسب لك
-
-- [CFPs: Swiss Arts and Culture Fund (Zimbabwe)](https://www2.fundsforngos.org/fellowships/cfps-swiss-arts-and-culture-fund-zimbabwe) — FundsforNGOs (2) — منحة تمويل — أفريقيا
-
 ## كل الجديد
 
-- [CFPs: Swiss Arts and Culture Fund (Zimbabwe)](https://www2.fundsforngos.org/fellowships/cfps-swiss-arts-and-culture-fund-zimbabwe) — FundsforNGOs (2) — منحة تمويل — أفريقيا (عالية)
+- [Open Call for OHCHR Minorities Fellowship Program](https://www2.fundsforngos.org/human-rights-2/open-call-for-ohchr-minorities-fellowship-program) — FundsforNGOs (2) — زمالة — دولة: سويسرا (منخفضة) — آخر موعد: 2027-01-31
+- [Center for Financial Inclusion AI Research Fellows Program 2027 (up to $50,000)](https://opportunitydesk.org/2026/12/08/cfi-ai-research-fellows-program-2027) — Opportunity Desk — برنامج تدريب — عالمي (منخفضة) — آخر موعد: 2027-03-01
+- [Grant for Frontiers of Science Collaboration with Japan (Sweden)](https://www2.fundsforngos.org/fellowships/grant-for-frontiers-of-science-collaboration-with-japan-sweden) — FundsforNGOs (2) — منحة تمويل — دولة: السويد (منخفضة)
 
 ## أقرب مواعيد تقديم
 

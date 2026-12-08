@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-08T06:37:08Z",
- "count": 95,
- "new_count": 0,
+ "updated_at": "2026-12-08T06:59:10Z",
+ "count": 98,
+ "new_count": 1,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -924,6 +924,37 @@
    "is_new": false
   },
   {
+   "id": "442ba0206c913b25",
+   "title": "Open Call for OHCHR Minorities Fellowship Program",
+   "url": "https://www2.fundsforngos.org/human-rights-2/open-call-for-ohchr-minorities-fellowship-program",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دولة: سويسرا",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-08",
+   "deadline": "2027-01-31",
+   "tags": [
+    "تمويل",
+    "تعليم"
+   ],
+   "summary": "The Office of the High Commissioner for Human Rights (OHCHR) invites applications for the Minorities Fellowship Program 2027. Designed for human rights defenders from minority groups, this program offers comprehensive training in Geneva, Switzerland, focusing on minority rights within the United Nations system. The application deadline is 31 January 2027, 23:59 Geneva time. The post Open Call for OHCHR Minorities Fellowship Program first appeared on fundsforNGOs .",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-08",
+   "first_seen": "2026-12-08 06:59",
+   "is_new": true
+  },
+  {
    "id": "577dcf06505ff5c2",
    "title": "Cambridge Digital Minds Fellowship 2027 (Funded)",
    "url": "https://opportunitydesk.org/2026/12/07/cambridge-digital-minds-fellowship-2027",
@@ -1142,6 +1173,38 @@
    "is_new": false
   },
   {
+   "id": "c70b3c77057af0b2",
+   "title": "Center for Financial Inclusion AI Research Fellows Program 2027 (up to $50,000)",
+   "url": "https://opportunitydesk.org/2026/12/08/cfi-ai-research-fellows-program-2027",
+   "source": "Opportunity Desk",
+   "org": "Opportunity Desk",
+   "support_type": "برنامج تدريب",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-08",
+   "deadline": "2027-03-01",
+   "tags": [
+    "تكنولوجيا",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Deadline: March 1, 2027 Applications are open for the Center for Financial Inclusion AI Research Fellows Program 2027. The AI Research Fellows Program at CFI supports rigorous, policy-oriented research that advances contributions to global debates on AI and inclusive finance. Artificial intelligence is reshaping how decisions are made, how risk is allocated, how markets are [...]",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-08",
+   "first_seen": "2026-12-08 06:59",
+   "is_new": true
+  },
+  {
    "id": "df978c514008ec22",
    "title": "Ruth First Scholarship for Southern Africans at Durham University",
    "url": "https://www.scholars4dev.com/ruth-first-scholarships-for-southern-africans-at-durham-university",
@@ -1240,6 +1303,37 @@
    "is_new": false
   },
   {
+   "id": "cefe2e71786c92ff",
+   "title": "Grant for Frontiers of Science Collaboration with Japan (Sweden)",
+   "url": "https://www2.fundsforngos.org/fellowships/grant-for-frontiers-of-science-collaboration-with-japan-sweden",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دولة: السويد",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-08",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تعليم"
+   ],
+   "summary": "The Swedish Research Council is offering a grant to enable Swedish higher education institutions (HEIs) to coordinate Swedish involvement in the inaugural Japanese-Swedish Frontiers of Science Symposium. This event, which will take place in Tokyo from 25-28 January 2028, aims to foster interdisciplinary collaboration and scientific exchange between early-career researchers from Sweden and Japan. Applications are open from 2 December 2026 to 19 January 2027. The post Grant for Frontiers of Science Collaboration with Japan (Sweden) first appeared on fundsforNGOs .",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-08",
+   "first_seen": "2026-12-08 06:59",
+   "is_new": true
+  },
+  {
    "id": "216ea8c27d8bdb4d",
    "title": "CFPs: Swiss Arts and Culture Fund (Zimbabwe)",
    "url": "https://www2.fundsforngos.org/fellowships/cfps-swiss-arts-and-culture-fund-zimbabwe",
@@ -1269,7 +1363,7 @@
    "link_code": 403,
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 06:37",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "abcb0f9f642332b5",
