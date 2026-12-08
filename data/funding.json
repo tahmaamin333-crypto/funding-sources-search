@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T18:29:22Z",
+ "updated_at": "2026-12-08T18:46:53Z",
  "count": 114,
  "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
@@ -168,7 +168,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false,
+   "blocked_reason": "محتاجة كيان: بيطلب انتماء جامعة أو مؤسسة بحثية معتمدة تدير المنحة — اتنقلت لتاب «محتاجة كيان»"
   },
   {
    "id": "62729571dd06925b",
@@ -337,7 +338,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false,
+   "blocked_reason": "محتاجة كيان: شركة خاصة مسجلة بإيرادات تجارية — اتنقلت لتاب «محتاجة كيان»"
   },
   {
    "id": "762c70db497f9354",
@@ -3745,5 +3747,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 21
+ "escalatable_count": 19
 }
