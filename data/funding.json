@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-08T12:25:36Z",
+ "updated_at": "2026-12-08T12:29:08Z",
  "count": 113,
- "new_count": 8,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -35,7 +35,7 @@
    "link_code": 200,
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 12:25",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "c925643c1a454afd",
@@ -68,7 +68,7 @@
    "link_code": 200,
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 12:25",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6d165fe219a1a8f1",
@@ -230,7 +230,7 @@
    "link_code": 403,
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 12:25",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "5e9a1b402c8242e0",
@@ -514,7 +514,7 @@
    "link_code": 200,
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 12:25",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b17563388baa785d",
@@ -1018,7 +1018,7 @@
    "link_code": 403,
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 12:25",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "11437bb3c156290e",
@@ -1112,7 +1112,7 @@
    "link_code": 403,
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 12:25",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "442ba0206c913b25",
@@ -1392,7 +1392,7 @@
    "link_code": 403,
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 12:25",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6f03cfa8ba52ebe0",
@@ -1423,7 +1423,7 @@
    "link_code": 403,
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 12:25",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "c70b3c77057af0b2",
@@ -1519,7 +1519,7 @@
    "link_code": 403,
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 12:25",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "abdadf8a5bfcc641",
@@ -1617,7 +1617,7 @@
    "link_code": 200,
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 12:25",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "5e6911375e4344d8",
@@ -1648,7 +1648,7 @@
    "link_code": 403,
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 12:25",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6ec16097f5994d0a",
@@ -1679,7 +1679,7 @@
    "link_code": 403,
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 12:25",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ac75ece2f8f95e2f",
@@ -1710,7 +1710,7 @@
    "link_code": 403,
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 12:25",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "72a918d61d0618ab",
@@ -1742,7 +1742,7 @@
    "link_code": 403,
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 12:25",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "45b7e5622ced5361",
@@ -1773,7 +1773,7 @@
    "link_code": 403,
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 12:25",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "cefe2e71786c92ff",
