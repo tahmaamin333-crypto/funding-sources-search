@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T15:47:05Z",
+ "updated_at": "2026-12-08T18:29:22Z",
  "count": 114,
  "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
@@ -237,7 +237,8 @@
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 12:25",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false,
+   "blocked_reason": "مخصص لجامعات في آسيا والمحيط الهادئ فقط (10 دول)، مش أفراد ومصر مش مؤهلة"
   },
   {
    "id": "5e9a1b402c8242e0",
@@ -303,7 +304,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false,
+   "blocked_reason": "سقف السن 30 سنة، وأمين 43"
   },
   {
    "id": "68e0b3a8a3542476",
@@ -3743,5 +3745,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 23
+ "escalatable_count": 21
 }
