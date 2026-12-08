@@ -1,21 +1,16 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-08 06:26 UTC
-- إجمالي الفرص المتاحة: **91**
-- جديد في التشغيل ده: **4**
+- الوقت: 2026-12-08 06:33 UTC
+- إجمالي الفرص المتاحة: **94**
+- جديد في التشغيل ده: **3**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 1
 
-## جديد مناسب لك
-
-- [Call for Proposals: Scatec Community Investment (South Africa)](https://www2.fundsforngos.org/fellowships/call-for-proposals-scatec-community-investment-south-africa) — FundsforNGOs (2) — فرصة تمويل — أفريقيا — آخر موعد: 2027-01-08
-
 ## كل الجديد
 
-- [Call for Proposals: Scatec Community Investment (South Africa)](https://www2.fundsforngos.org/fellowships/call-for-proposals-scatec-community-investment-south-africa) — FundsforNGOs (2) — فرصة تمويل — أفريقيا (عالية) — آخر موعد: 2027-01-08
-- [Applications Open for Reduce Healthcare Fragmentation Grant Program (United States)](https://www2.fundsforngos.org/fellowships/applications-open-for-reduce-healthcare-fragmentation-grant-program-united-states) — FundsforNGOs (2) — منحة تمويل — دولة: أمريكا (منخفضة) — آخر موعد: 2027-01-15
-- [Grant for Research Infrastructure of National Interest in Sweden](https://www2.fundsforngos.org/fellowships/grant-for-research-infrastructure-of-national-interest-in-sweden) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
-- [Applications Open for The Pathway Fund Stream A (UK)](https://www2.fundsforngos.org/education-2/applications-open-for-the-pathway-fund-stream-a-uk) — FundsforNGOs (2) — منحة تمويل — دولة: بريطانيا (منخفضة)
+- [Call for Research Proposals: Enhancing Athlete Performance & Safety on Artificial Turf](https://www2.fundsforngos.org/fellowships/call-for-research-proposals-enhancing-athlete-performance-safety-on-artificial-turf) — FundsforNGOs (2) — فرصة تمويل — عالمي (متوسطة)
+- [Call for Applications: CYD Master’s Thesis Fellowship Program](https://www2.fundsforngos.org/fellowships/call-for-applications-cyd-masters-thesis-fellowship-program) — FundsforNGOs (2) — زمالة — دولة: سويسرا (منخفضة)
+- [ISOFT Doctoral Dissertation in Software Engineering Award (India)](https://www2.fundsforngos.org/fellowships/isoft-doctoral-dissertation-in-software-engineering-award-india) — FundsforNGOs (2) — جائزة — دولة: الهند (منخفضة)
 
 ## أقرب مواعيد تقديم
 
