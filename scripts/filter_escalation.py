@@ -132,6 +132,34 @@ def priority(item):
     return "متوسطة" if score >= 6 else "منخفضة"
 
 
+def norm_title(title):
+    """تطبيع العنوان عشان نعرف الفرص المكررة: حروف صغيرة، مسافات واحدة، ونفس الكلمات الزيادة في الأول والآخر."""
+    s = str(title or "").lower()
+    s = re.sub(r"[^0-9a-z\u0600-\u06FF]+", " ", s)
+    s = re.sub(r"\s+", " ", s).strip()
+    s = re.sub(r"^(apply now|apply for|apply to|call for applications?|applications invited for)\b[:\s]*", "", s)
+    s = re.sub(r"\b(apply|program|programme|funded)\s*$", "", s).strip()
+    return s
+
+
+def dedupe(items):
+    """نفس الفرصة بعنوان متطابق بعد التطبيع تتحسب مرة واحدة: الأقوى سكور يفضل والباقي يتعلّم duplicate_of."""
+    seen = {}
+    for it in items:
+        key = norm_title(it.get("title"))
+        if not key:
+            continue
+        first = seen.get(key)
+        if first is None:
+            seen[key] = it
+            continue
+        keep, drop = (it, first) if (it.get("score") or 0) > (first.get("score") or 0) else (first, it)
+        if keep is not drop:
+            seen[key] = keep
+            drop["duplicate_of"] = keep.get("id")
+            drop["escalatable"] = False
+
+
 def escalatable(item):
     """اللي يستاهل يوصل لأمين: مش مقصور على دولة تانية، في مجاله، عنده موعد جاي، ولينكه باب تقديم مش مقال."""
     return (not blocked(item) and relevant(item)
@@ -156,6 +184,7 @@ def main():
             it["priority"] = priority(it)
         for it in items:
             it["escalatable"] = escalatable(it)
+        dedupe(items)
         if name == "new_items.json":
             items = [it for it in items if it["escalatable"]]
             doc["items"] = items
