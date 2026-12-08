@@ -1,16 +1,18 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-08 06:33 UTC
-- إجمالي الفرص المتاحة: **94**
-- جديد في التشغيل ده: **3**
+- الوقت: 2026-12-08 06:37 UTC
+- إجمالي الفرص المتاحة: **95**
+- جديد في التشغيل ده: **1**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 1
 
+## جديد مناسب لك
+
+- [CFPs: Swiss Arts and Culture Fund (Zimbabwe)](https://www2.fundsforngos.org/fellowships/cfps-swiss-arts-and-culture-fund-zimbabwe) — FundsforNGOs (2) — منحة تمويل — أفريقيا
+
 ## كل الجديد
 
-- [Call for Research Proposals: Enhancing Athlete Performance & Safety on Artificial Turf](https://www2.fundsforngos.org/fellowships/call-for-research-proposals-enhancing-athlete-performance-safety-on-artificial-turf) — FundsforNGOs (2) — فرصة تمويل — عالمي (متوسطة)
-- [Call for Applications: CYD Master’s Thesis Fellowship Program](https://www2.fundsforngos.org/fellowships/call-for-applications-cyd-masters-thesis-fellowship-program) — FundsforNGOs (2) — زمالة — دولة: سويسرا (منخفضة)
-- [ISOFT Doctoral Dissertation in Software Engineering Award (India)](https://www2.fundsforngos.org/fellowships/isoft-doctoral-dissertation-in-software-engineering-award-india) — FundsforNGOs (2) — جائزة — دولة: الهند (منخفضة)
+- [CFPs: Swiss Arts and Culture Fund (Zimbabwe)](https://www2.fundsforngos.org/fellowships/cfps-swiss-arts-and-culture-fund-zimbabwe) — FundsforNGOs (2) — منحة تمويل — أفريقيا (عالية)
 
 ## أقرب مواعيد تقديم
 

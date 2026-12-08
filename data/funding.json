@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-08T06:33:23Z",
- "count": 94,
- "new_count": 1,
+ "updated_at": "2026-12-08T06:37:08Z",
+ "count": 95,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -1240,6 +1240,38 @@
    "is_new": false
   },
   {
+   "id": "216ea8c27d8bdb4d",
+   "title": "CFPs: Swiss Arts and Culture Fund (Zimbabwe)",
+   "url": "https://www2.fundsforngos.org/fellowships/cfps-swiss-arts-and-culture-fund-zimbabwe",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-08",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "The SSADZA Fund, part of the Swiss Support to Arts Development in Zimbabwe (SSADZA) Programme, offers financial support to bolster Zimbabwe's creative ecosystem. Managed by Kay Media Africa, the fund provides grants to individuals, collectives, and organizations in the arts and culture sector. Applications open on 3 December 2026 and close on 3 January 2027. The post CFPs: Swiss Arts and Culture Fund (Zimbabwe) first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-08",
+   "first_seen": "2026-12-08 06:37",
+   "is_new": true
+  },
+  {
    "id": "abcb0f9f642332b5",
    "title": "ISOFT Doctoral Dissertation in Software Engineering Award (India)",
    "url": "https://www2.fundsforngos.org/fellowships/isoft-doctoral-dissertation-in-software-engineering-award-india",
@@ -1268,7 +1300,7 @@
    "link_code": 403,
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 06:33",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ba797539e596940c",
@@ -1300,7 +1332,7 @@
    "link_code": 403,
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 06:33",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "396c33b863c70088",
@@ -1332,7 +1364,7 @@
    "link_code": 403,
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 06:33",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "2d9169ea951f7a7d",
