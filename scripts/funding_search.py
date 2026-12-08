@@ -285,15 +285,66 @@ MIN_AGE_RE = re.compile(
     r"minimum age[:\s]*(\d{2}))", re.I)
 
 
-def residency_restriction(text):
-    """لو الإعلان محصور في دول محددة، يرجع أسماء الدول. غير كده None."""
-    m = RESID_RE.search(text or "")
-    if not m:
+REGION_ELIG_RE = re.compile(
+    r"(?:universities|organi[sz]ations?|institutions?|applicants?|researchers?|entities|companies|"
+    r"proposals|projects|teams)\s+(?:in|from|located in|based in|across)\s+(?:the\s+)?"
+    r"(asia[- ]pacific|south asia|southeast asia|central asia|latin america|europe|north america|"
+    r"gulf|caribbean|sub-?saharan africa)", re.I)
+REGION_LABELS = {
+    "asia-pacific": "آسيا والمحيط الهادئ", "asia pacific": "آسيا والمحيط الهادئ",
+    "south asia": "جنوب آسيا", "southeast asia": "جنوب شرق آسيا",
+    "central asia": "آسيا الوسطى", "latin america": "أمريكا اللاتينية",
+    "europe": "أوروبا", "north america": "أمريكا الشمالية",
+    "gulf": "الخليج", "caribbean": "الكاريبي", "sub-saharan africa": "أفريقيا جنوب الصحراء",
+    "subsaharan africa": "أفريقيا جنوب الصحراء",
+}
+ORG_APPLICANT_RE = re.compile(
+    r"(invites?\s+(?:universities|organi[sz]ations?|institutions?|ngos?|consortia|companies)"
+    r"|eligible applicants?:\s*(?:universities|organi[sz]ations?|institutions?|ngos?)"
+    r"|must be (?:a )?(?:registered|accredited|legally registered) "
+    r"(?:organi[sz]ation|institution|ngo|company|entity)"
+    r"|applications? (?:from|are open to) (?:registered )?"
+    r"(?:organi[sz]ations?|institutions?|universities|ngos?))", re.I)
+INDIVIDUAL_APPLICANT_RE = re.compile(
+    r"(individuals?|independent (?:researchers?|developers?|applicants?|scholars?)|"
+    r"anyone (?:aged )?18|open to (?:any|all) (?:individuals|applicants)|freelancers?|"
+    r"awarded to individuals|not to teams)", re.I)
+
+
+def region_label_of(restricted):
+    """تسمية المنطقة: دولة واحدة أو منطقة كاملة."""
+    if not restricted:
         return None
-    seg = m.group(1)
-    found = [ar for name, ar in COUNTRIES.items()
-             if re.search(rf"\b{re.escape(name)}\b", seg, re.I)]
-    return sorted(set(found))[:4] or None
+    if str(restricted[0]).strip().lower() in REGION_LABELS or str(restricted[0]).startswith(("آسيا", "جنوب", "أمريكا اللاتينية", "أوروبا", "الخليج", "الكاريبي")):
+        return "منطقة: " + "، ".join(restricted)
+    return "دولة: " + "، ".join(restricted)
+
+
+def applicant_type(text):
+    """'منظمة' لو الإعلان بيطلب جهة مسجلة/جامعة/منظمة، 'فرد' لو صريح أفراد، وإلا None."""
+    t = text or ""
+    if ORG_APPLICANT_RE.search(t):
+        return "منظمة"
+    if INDIVIDUAL_APPLICANT_RE.search(t):
+        return "فرد"
+    return None
+
+
+def residency_restriction(text):
+    """لو الإعلان محصور في دول أو منطقة محددة، يرجع أسماءها. غير كده None."""
+    m = RESID_RE.search(text or "")
+    if m:
+        seg = m.group(1)
+        found = [ar for name, ar in COUNTRIES.items()
+                 if re.search(rf"\b{re.escape(name)}\b", seg, re.I)]
+        if found:
+            return sorted(set(found))[:4]
+    r = REGION_ELIG_RE.search(text or "")
+    if r:
+        label = REGION_LABELS.get(re.sub(r"\s+", " ", r.group(1).lower()).replace("-", " ").strip())
+        if label:
+            return [label]
+    return None
 
 
 def age_limits(text):
@@ -508,7 +559,7 @@ def build_item(raw, source_name, region_hint):
     blob = f"{title}. {summary}"
     restricted = residency_restriction(blob)
     if restricted and "مصر" not in restricted:
-        region_label = "دولة: " + "، ".join(restricted)
+        region_label = region_label_of(restricted)
     else:
         restricted = None
         region_label = None
@@ -527,6 +578,7 @@ def build_item(raw, source_name, region_hint):
         "how_to_apply": "خطوات التقديم على اللينك",
         "kind": "فرصة",
         "region": region_label or region_of(blob) or "عالمي",
+        "applicant_type": applicant_type(f"{summary} {eligibility_of(summary)}"),
         "restricted_to": restricted,
         "age_limit": max_age,
         "min_age": min_age,
@@ -632,7 +684,10 @@ def main():
             restricted = residency_restriction(ptext)
             if restricted and "مصر" not in restricted and len(restricted) <= 4:
                 item["restricted_to"] = restricted
-                item["region"] = "دولة: " + "، ".join(restricted)
+                item["region"] = region_label_of(restricted)
+            at = applicant_type(ptext)
+            if at:
+                item["applicant_type"] = at
             max_age, min_age = age_limits(ptext)
             if max_age:
                 item["age_limit"] = max_age
@@ -662,9 +717,12 @@ def main():
                 restricted = residency_restriction(ptext)
                 if restricted and "مصر" not in restricted and len(restricted) <= 4:
                     prev["restricted_to"] = restricted
-                    prev["region"] = "دولة: " + "، ".join(restricted)
+                    prev["region"] = region_label_of(restricted)
                 else:
                     prev["restricted_to"] = None
+                at = applicant_type(ptext)
+                if at:
+                    prev["applicant_type"] = at
                 ma, mi = age_limits(ptext)
                 if ma:
                     prev["age_limit"] = ma
@@ -673,6 +731,7 @@ def main():
                 if not prev.get("deadline"):
                     prev["deadline"] = extract_deadline(ptext)
             prev.setdefault("restricted_to", None)
+            prev.setdefault("applicant_type", None)
             prev.setdefault("age_limit", None)
             prev.setdefault("min_age", None)
         if iid in seen_ids and any(i["id"] == iid for i in items):
