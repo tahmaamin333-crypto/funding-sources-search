@@ -142,6 +142,33 @@ def norm_title(title):
     return s
 
 
+DUPES_FILE = os.path.join(os.environ.get("DATA_DIR", "data"), "duplicate_of.json")
+
+
+def manual_dupes():
+    """خريطة تكرار يدوية: لينك الفرصة المكررة -> لينك الفرصة الأصلية اللي تفضل في التصعيد."""
+    try:
+        with open(DUPES_FILE, encoding="utf-8") as f:
+            return (json.load(f) or {}).get("duplicate_of") or {}
+    except (OSError, ValueError):
+        return {}
+
+
+def mark_manual_dupes(items):
+    """تطبيق خريطة التكرار اليدوية: المكرر يتعلّم duplicate_of ومش بيتصعد، وأصله بيفضل."""
+    dupes = manual_dupes()
+    if not dupes:
+        return
+    by_url = {str(it.get("url") or "").strip(): it for it in items}
+    for drop_url, keep_url in dupes.items():
+        drop = by_url.get(str(drop_url).strip())
+        keep = by_url.get(str(keep_url).strip())
+        if drop is None or keep is None:
+            continue
+        drop["duplicate_of"] = keep.get("id")
+        drop["escalatable"] = False
+
+
 def dedupe(items):
     """نفس الفرصة بعنوان متطابق بعد التطبيع تتحسب مرة واحدة: الأقوى سكور يفضل والباقي يتعلّم duplicate_of."""
     seen = {}
@@ -184,6 +211,7 @@ def main():
             it["priority"] = priority(it)
         for it in items:
             it["escalatable"] = escalatable(it)
+        mark_manual_dupes(items)
         dedupe(items)
         if name == "new_items.json":
             items = [it for it in items if it["escalatable"]]
