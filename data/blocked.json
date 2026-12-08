@@ -1,0 +1,13 @@
+{
+ "note": "حجب يدوي للتصعيد: الفرص اللي مش مناسبة لأمين نهائيًا (مش فردية أو مقصورة على منطقة تانية) مع السبب والتاريخ.",
+ "blocked": {
+  "https://www2.fundsforngos.org/fellowships/apply-now-advancing-open-source-digital-public-infrastructure": {
+   "reason": "مخصص لجامعات في آسيا والمحيط الهادئ فقط (10 دول)، مش أفراد ومصر مش مؤهلة",
+   "date": "2026-12-08"
+  },
+  "https://opportunitydesk.org/2026/12/07/wipo-young-experts-program-2027": {
+   "reason": "سقف السن 30 سنة، وأمين 43",
+   "date": "2026-12-08"
+  }
+ }
+}
