@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-08T12:29:08Z",
- "count": 113,
+ "updated_at": "2026-12-08T15:25:36Z",
+ "count": 114,
  "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
@@ -483,6 +483,37 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false
+  },
+  {
+   "id": "b0d93a3d02518497",
+   "title": "The International Monetary Fund (IMF) Research Analyst Program (RAP) 2027 for young professionals",
+   "url": "https://www.opportunitiesforafricans.com/the-international-monetary-fund-imf-research-analyst-program-rap-2027-for-young-professionals",
+   "source": "Opportunities for Africans",
+   "org": "Opportunities for Africans",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-08",
+   "deadline": "2026-12-31",
+   "tags": [
+    "تمويل",
+    "جغرافيا"
+   ],
+   "summary": "Application Deadline: December 31st, 2026 Applications are now open for the 2027 International Monetary Fund (IMF) Research Analyst Program. The Research Analyst Program (RAP) is designated for candidates who have… The post The International Monetary Fund (IMF) Research Analyst Program (RAP) 2027 for young professionals appeared first on Opportunities For Africans .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-08",
+   "first_seen": "2026-12-08 15:25",
+   "is_new": true
   },
   {
    "id": "24bc449d8aaf9bff",
