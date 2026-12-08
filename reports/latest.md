@@ -1,18 +1,10 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-08 15:25 UTC
+- الوقت: 2026-12-08 15:37 UTC
 - إجمالي الفرص المتاحة: **114**
-- جديد في التشغيل ده: **1**
+- جديد في التشغيل ده: **0**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 1
-
-## جديد مناسب لك
-
-- [The International Monetary Fund (IMF) Research Analyst Program (RAP) 2027 for young professionals](https://www.opportunitiesforafricans.com/the-international-monetary-fund-imf-research-analyst-program-rap-2027-for-young-professionals) — Opportunities for Africans — منحة تمويل — أفريقيا — آخر موعد: 2026-12-31
-
-## كل الجديد
-
-- [The International Monetary Fund (IMF) Research Analyst Program (RAP) 2027 for young professionals](https://www.opportunitiesforafricans.com/the-international-monetary-fund-imf-research-analyst-program-rap-2027-for-young-professionals) — Opportunities for Africans — منحة تمويل — أفريقيا (عالية) — آخر موعد: 2026-12-31
 
 ## أقرب مواعيد تقديم
 
