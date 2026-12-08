@@ -20,7 +20,7 @@ BROAD = re.compile(r"(international|worldwide|global|developing|africa|any count
 
 def blocked(item):
     region = str(item.get("region") or "")
-    if region.startswith("دولة:") and "مصر" not in region:
+    if (region.startswith("دولة:") or region.startswith("منطقة:")) and "مصر" not in region:
         return True
     restricted = item.get("restricted_to") or []
     if restricted and not any("مصر" in str(c) for c in restricted):
@@ -187,8 +187,30 @@ def dedupe(items):
             drop["escalatable"] = False
 
 
+AMIN_AGE = 43
+BLOCKED_FILE = os.path.join(os.environ.get("DATA_DIR", "data"), "blocked.json")
+
+
+def blocked_map():
+    """حجب يدوي للتصعيد: لينك الفرصة -> السبب والتاريخ."""
+    try:
+        with open(BLOCKED_FILE, encoding="utf-8") as f:
+            return (json.load(f) or {}).get("blocked") or {}
+    except (OSError, ValueError):
+        return {}
+
+
 def escalatable(item):
     """اللي يستاهل يوصل لأمين: مش مقصور على دولة تانية، في مجاله، عنده موعد جاي، ولينكه باب تقديم مش مقال."""
+    if str(item.get("url") or "").strip() in blocked_map():
+        return False
+    age = item.get("age_limit")
+    if age and int(age) < AMIN_AGE:
+        return False
+    if item.get("min_age") and int(item["min_age"]) > AMIN_AGE:
+        return False
+    if str(item.get("applicant_type") or "") == "منظمة":
+        return False
     return (not blocked(item) and relevant(item)
             and str(item.get("deadline") or "") >= TODAY
             and actionable(item))
@@ -211,6 +233,9 @@ def main():
             it["priority"] = priority(it)
         for it in items:
             it["escalatable"] = escalatable(it)
+            reason = blocked_map().get(str(it.get("url") or "").strip())
+            if reason:
+                it["blocked_reason"] = reason.get("reason") if isinstance(reason, dict) else str(reason)
         mark_manual_dupes(items)
         dedupe(items)
         if name == "new_items.json":
