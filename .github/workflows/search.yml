@@ -29,6 +29,9 @@ jobs:
       - name: تشغيل البحث
         run: python scripts/funding_search.py
 
+      - name: فلتر التصعيد (فرص مقصورة على دول تانية متتصعدش)
+        run: python scripts/filter_escalation.py
+
       - name: إشعار تليجرام (اختياري)
         if: always()
         env:
