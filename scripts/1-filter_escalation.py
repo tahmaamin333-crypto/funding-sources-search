@@ -1,0 +1,173 @@
+# -*- coding: utf-8 -*-
+"""فلتر التصعيد: الفرص المقصورة على دولة مش مصر تفضل في الكتالوج بس متتصعدش في التقارير.
+وكمان تصحيح الأولوية: كلمة أفريقيا لوحدها مش تخلي الفرصة عالية."""
+import json
+import os
+import re
+
+COUNTRIES = [
+    "united kingdom", "uk", "england", "scotland", "india", "canada", "united states",
+    "usa", "australia", "germany", "france", "netherlands", "sweden", "norway",
+    "denmark", "finland", "japan", "china", "brazil", "mexico", "pakistan",
+    "bangladesh", "indonesia", "philippines", "vietnam", "turkey", "iran", "kenya",
+    "nigeria", "south africa", "ghana", "uganda", "tanzania", "rwanda", "ethiopia",
+    "senegal", "morocco", "tunisia", "algeria", "jordan", "lebanon", "iraq",
+    "saudi arabia", "uae", "united arab emirates", "qatar", "kuwait", "switzerland",
+    "italy", "spain", "ireland", "new zealand", "singapore", "malaysia",
+]
+BROAD = re.compile(r"(international|worldwide|global|developing|africa|any country|students from)", re.I)
+
+
+def blocked(item):
+    region = str(item.get("region") or "")
+    if region.startswith("دولة:") and "مصر" not in region:
+        return True
+    restricted = item.get("restricted_to") or []
+    if restricted and not any("مصر" in str(c) for c in restricted):
+        return True
+    title = str(item.get("title") or "").lower()
+    if "egypt" not in title and not BROAD.search(title):
+        for name in COUNTRIES:
+            if re.search(r"\b(?:in|of|for)\s+" + re.escape(name) + r"\b", title):
+                return True
+    paren = re.search(r"\(([^)]{2,60})\)", title)
+    if paren and "egypt" not in paren.group(1):
+        for name in COUNTRIES:
+            if re.search(r"\b" + re.escape(name) + r"\b", paren.group(1)):
+                return True
+    return False
+
+
+FIELD = re.compile(
+    r"(software|developer|developers|programming|coding|code|hackathon|tech|technology|"
+    r"digital|data|ai\\b|artificial intelligence|machine learning|cloud|api\\b|open source|"
+    r"startup|start-up|entrepreneur|small business|incubator|accelerator|"
+    r"education|edtech|student|students|school|teacher|teaching|learning|scholarship|"
+    r"fellowship|curriculum|stem\\b|"
+    r"energy|solar|renewable|climate|cleantech|electricity|power|grid|"
+    r"تكنولوجيا|برمجة|تعليم|طاقة|شمسي|شمسية|ريادة|شركات ناشئة|مسرعة|حاضنة|"
+    r"مدارس|جامعات|اشتراكات|أرصدة|ذكاء اصطناعي)", re.I)
+MONEY = re.compile(
+    r"(grant|funding|credits|award|prize|stipend|cash|usd|\\$|أرصدة|تمويل|منحة|جائزة)", re.I)
+OFF_FIELD = re.compile(
+    r"(artistic|arts?\\b|art\\b|culture|theatre|theater|music|poetry|literary|film|"
+    r"journalis|media studies|leukemia|leukaemia|cancer|medical|clinical|nurs|"
+    r"sport|athlet|biodiversity|conservation|wildlife|heritage|archaeolog|theolog|"
+    r"agricultur|farming|livestock|sanitation|water supply)", re.I)
+LISTICLE = re.compile(
+    r"(\btop\s*\d+\+?|\bbest\s+\d+|\b\d+\+\s*(scholarships?|grants?|fellowships?|opportunit)|"
+    r"(scholarships?|grants?|fellowships?)\s+in\s+[a-z ]{2,25}\s+for\s+international\s+students|"
+    r"\b(list of|roundup|directory of|guide to|how to apply)\b|"
+    r"قائمة|أفضل\s*\d+|دليل\s+(المنح|الفرص)|لستة)", re.I)
+
+ARTICLE_URL = re.compile(
+    r"(/how-to-apply/|/how-to-write/|/category/|/tag/|/author/|/page/\d+|\?s=)", re.I)
+
+ORG_ONLY = re.compile(
+    r"(applications?\s+(?:from|are\s+open\s+to|must\s+come\s+from)\s+(?:registered\s+)?"
+    r"(?:organi[sz]ations?|institutions?|universities|ngos?|consorti(?:um|a)))"
+    r"|((?:organi[sz]ations?|institutions?|universities|ngos?)\s+(?:only|are\s+eligible|can\s+apply|are\s+invited))"
+    r"|(consortium\s+of|partnership\s+of\s+(?:organi[sz]ations?|institutions?))"
+    r"|(must\s+be\s+(?:a\s+)?(?:registered|accredited)\s+(?:organi[sz]ation|institution|ngo|university))"
+    r"|(مقدمة\s+من\s+(?:مؤسسة|منظمة|جامعة))|(للمؤسسات\s+فقط)|(للمنظمات\s+فقط)", re.I)
+
+INDIVIDUAL = re.compile(
+    r"(individuals?|fellows?|fellowship|researchers?|scholars?|students?|candidates?|"
+    r"entrepreneurs?|founders?|startups?|start-ups?|smes?|small businesses?|developers?|"
+    r"young professionals?|applicants?|writers?|journalists?|artists?|أفراد)", re.I)
+
+
+def actionable(item):
+    """باب تقديم حقيقي ولا مقال/صفحة تجميع؟ (قاعدة أمين: لينك تقديم بموعد = تفضل، مقال = تتشال)"""
+    title = str(item.get("title") or "")
+    url = str(item.get("url") or "")
+    if LISTICLE.search(title) or ARTICLE_URL.search(url):
+        return False
+    text = " ".join([title, str(item.get("eligible") or ""), str(item.get("requirements") or "")])
+    if ORG_ONLY.search(text) and not INDIVIDUAL.search(text):
+        return False
+    return True
+
+
+CATS = ("ai", "tech", "education", "energy", "edtech")
+
+
+def relevant(item):
+    """هل الفرصة في مجال يهم أمين؟ تكنولوجيا/تعليم/طاقة/ريادة أعمال ومشاريع صغيرة رقمية.
+    استثناء: مجال عام بس فيها فلوس أو أرصدة حقيقية ومصر مؤهلة — تفضل تتصعد."""
+    title = str(item.get("title") or "")
+    if OFF_FIELD.search(title):
+        return False
+    if str(item.get("category") or "") in CATS:
+        return True
+    if str(item.get("region") or "") == "مصر":
+        return True
+    if FIELD.search(title):
+        return True
+    tags = " ".join(str(t) for t in (item.get("tags") or []))
+    if FIELD.search(tags) and not OFF_FIELD.search(tags):
+        return True
+    if MONEY.search(title) and not blocked(item):
+        return True
+    return False
+
+
+def priority(item):
+    region = str(item.get("region") or "")
+    score = item.get("score", 0) or 0
+    if item.get("restricted_to") or blocked(item):
+        return "منخفضة"
+    if item.get("age_limit") and item["age_limit"] < 40:
+        return "منخفضة"
+    if item.get("category") == "ai" and not region.startswith("دولة:"):
+        return "عالية"
+    if region == "مصر":
+        return "عالية" if score >= 4 else "متوسطة"
+    if region in ("الشرق الأوسط", "دول نامية"):
+        return "عالية" if score >= 7 else "متوسطة"
+    if region == "أفريقيا":
+        return "متوسطة" if score >= 6 else "منخفضة"
+    if region.startswith("دولة:"):
+        return "منخفضة"
+    return "متوسطة" if score >= 6 else "منخفضة"
+
+
+def escalatable(item):
+    """اللي يستاهل يوصل لأمين: مش مقصور على دولة تانية، في مجاله، عنده موعد جاي، ولينكه باب تقديم مش مقال."""
+    return (not blocked(item) and relevant(item)
+            and str(item.get("deadline") or "") >= TODAY
+            and actionable(item))
+
+
+TODAY = __import__("datetime").date.today().isoformat()
+
+
+def main():
+    data_dir = os.environ.get("DATA_DIR", "data")
+    for name in ("funding.json", "new_items.json"):
+        path = os.path.join(data_dir, name)
+        if not os.path.exists(path):
+            print(name, "مش موجود")
+            continue
+        with open(path, encoding="utf-8") as f:
+            doc = json.load(f)
+        items = doc.get("items", [])
+        for it in items:
+            it["priority"] = priority(it)
+        for it in items:
+            it["escalatable"] = escalatable(it)
+        if name == "new_items.json":
+            items = [it for it in items if it["escalatable"]]
+            doc["items"] = items
+            doc["count"] = len(items)
+        else:
+            doc["new_count"] = sum(1 for it in items if it.get("is_new") and it["escalatable"])
+            doc["escalatable_count"] = sum(1 for it in items if it["escalatable"])
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(doc, f, ensure_ascii=False, indent=1)
+        print(name, "تم:", len(items))
+
+
+if __name__ == "__main__":
+    main()
+
