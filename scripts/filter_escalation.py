@@ -38,6 +38,35 @@ def blocked(item):
     return False
 
 
+FIELD = re.compile(
+    r"(software|developer|developers|programming|coding|code|hackathon|tech|technology|"
+    r"digital|data|ai\\b|artificial intelligence|machine learning|cloud|api\\b|open source|"
+    r"startup|start-up|entrepreneur|small business|incubator|accelerator|"
+    r"education|edtech|student|students|school|teacher|teaching|learning|scholarship|"
+    r"fellowship|curriculum|stem\\b|"
+    r"energy|solar|renewable|climate|cleantech|electricity|power|grid|"
+    r"تكنولوجيا|برمجة|تعليم|طاقة|شمسي|شمسية|ريادة|شركات ناشئة|مسرعة|حاضنة|"
+    r"مدارس|جامعات|اشتراكات|أرصدة|ذكاء اصطناعي)", re.I)
+MONEY = re.compile(
+    r"(grant|funding|credits|award|prize|stipend|cash|usd|\\$|أرصدة|تمويل|منحة|جائزة)", re.I)
+CATS = ("ai", "tech", "education", "energy", "edtech")
+
+
+def relevant(item):
+    """هل الفرصة في مجال يهم أمين؟ تكنولوجيا/تعليم/طاقة/ريادة أعمال ومشاريع صغيرة رقمية.
+    استثناء: مجال عام بس فيها فلوس أو أرصدة حقيقية ومصر مؤهلة — تفضل تتصعد."""
+    if str(item.get("category") or "") in CATS:
+        return True
+    if str(item.get("region") or "") == "مصر":
+        return True
+    blob = " ".join(str(item.get(k) or "") for k in ("title", "summary", "tags"))
+    if FIELD.search(blob):
+        return True
+    if MONEY.search(str(item.get("title") or "")) and not blocked(item):
+        return True
+    return False
+
+
 def priority(item):
     region = str(item.get("region") or "")
     score = item.get("score", 0) or 0
@@ -71,11 +100,11 @@ def main():
         for it in items:
             it["priority"] = priority(it)
         if name == "new_items.json":
-            items = [it for it in items if not blocked(it)]
+            items = [it for it in items if not blocked(it) and relevant(it)]
             doc["items"] = items
             doc["count"] = len(items)
         else:
-            doc["new_count"] = sum(1 for it in items if it.get("is_new") and not blocked(it))
+            doc["new_count"] = sum(1 for it in items if it.get("is_new") and not blocked(it) and relevant(it))
         with open(path, "w", encoding="utf-8") as f:
             json.dump(doc, f, ensure_ascii=False, indent=1)
         print(name, "تم:", len(items))
