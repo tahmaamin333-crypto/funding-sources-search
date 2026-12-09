@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-09T03:45:03Z",
+ "updated_at": "2026-12-09T03:47:50Z",
  "count": 117,
- "new_count": 2,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -600,7 +600,7 @@
    "link_code": 200,
    "verified_at": "2026-12-09",
    "first_seen": "2026-12-09 03:45",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -763,8 +763,9 @@
    "link_code": 200,
    "verified_at": "2026-12-09",
    "first_seen": "2026-12-09 03:45",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "شرط السن: لازم مولود في 1 يناير 1998 أو بعده (يعني 29 سنة أو أقل)، وأمين 43"
   },
   {
    "id": "fc2884c81808005a",
@@ -896,8 +897,9 @@
    "link_code": 200,
    "verified_at": "2026-12-09",
    "first_seen": "2026-12-09 03:45",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "شرط السن: من 18 لـ35 سنة، وأمين 43"
   },
   {
    "id": "88f88136bdb223a3",
@@ -3849,5 +3851,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 21
+ "escalatable_count": 19
 }

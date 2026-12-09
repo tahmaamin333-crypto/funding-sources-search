@@ -1,20 +1,10 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-09 03:45 UTC
+- الوقت: 2026-12-09 03:47 UTC
 - إجمالي الفرص المتاحة: **117**
-- جديد في التشغيل ده: **3**
+- جديد في التشغيل ده: **0**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 1
-
-## جديد مناسب لك
-
-- [United Nations DESA Fellowships Programme for Technical Cooperation Capacity Building & Human Resources Development 2026](https://opportunitydesk.org/2026/12/09/un-desa-fellowships-programme-for-technical-cooperation-capacity-building-human-resources-development-2026) — Opportunity Desk — زمالة — دول نامية — آخر موعد: 2027-01-07
-
-## كل الجديد
-
-- [United Nations DESA Fellowships Programme for Technical Cooperation Capacity Building & Human Resources Development 2026](https://opportunitydesk.org/2026/12/09/un-desa-fellowships-programme-for-technical-cooperation-capacity-building-human-resources-development-2026) — Opportunity Desk — زمالة — دول نامية (عالية) — آخر موعد: 2027-01-07
-- [Apply to be a Synapse Youth Facilitator](https://opportunitydesk.org/2026/12/09/synapse-youth-facilitator) — Opportunity Desk — فرصة تمويل — أفريقيا (متوسطة) — آخر موعد: 2027-01-15
-- [King Center on Global Development Predoctoral Research Fellows Program 2027-2028](https://opportunitydesk.org/2026/12/09/king-center-on-global-development-predoctoral-research-fellows-program-2027-2028) — Opportunity Desk — برنامج تدريب — عالمي (منخفضة) — آخر موعد: 2027-01-04
 
 ## أقرب مواعيد تقديم
 
