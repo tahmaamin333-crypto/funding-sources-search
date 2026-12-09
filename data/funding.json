@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-09T00:44:32Z",
- "count": 114,
- "new_count": 0,
+ "updated_at": "2026-12-09T03:45:03Z",
+ "count": 117,
+ "new_count": 2,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -570,6 +570,40 @@
    "escalatable": true
   },
   {
+   "id": "5014edeacc630752",
+   "title": "King Center on Global Development Predoctoral Research Fellows Program 2027-2028",
+   "url": "https://opportunitydesk.org/2026/12/09/king-center-on-global-development-predoctoral-research-fellows-program-2027-2028",
+   "source": "Opportunity Desk",
+   "org": "Opportunity Desk",
+   "support_type": "برنامج تدريب",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-09",
+   "deadline": "2027-01-04",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Deadline: January 4, 2027 Applications are open for the King Center on Global Development’s Predoctoral Research Fellows Program 2027. The King Center on Global Development’s Predoctoral Research Fellows program is a two-year, full-time research fellowship that prepares recent college graduates for careers in academic research focused on global development and poverty alleviation. Fellows are appointed [...]",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-09",
+   "first_seen": "2026-12-09 03:45",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
    "id": "b17563388baa785d",
    "title": "Halcyon — Climate Innovation in Mexico Accelerator",
    "url": "https://www.terravivagrants.org/climate-innovation-in-mexico-accelerator",
@@ -699,6 +733,40 @@
    "duplicate_of": "befe143e7a9cc284"
   },
   {
+   "id": "70f881b35237808b",
+   "title": "United Nations DESA Fellowships Programme for Technical Cooperation Capacity Building & Human Resources Development 2026",
+   "url": "https://opportunitydesk.org/2026/12/09/un-desa-fellowships-programme-for-technical-cooperation-capacity-building-human-resources-development-2026",
+   "source": "Opportunity Desk",
+   "org": "Opportunity Desk",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دول نامية",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-09",
+   "deadline": "2027-01-07",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Deadline: January 7, 2027 The Call for Applications for the UN DESA Fellowships Programme for Technical Cooperation Capacity Building and Human Resources Development 2026 edition is now open. This round of the Programme offers a total of 42 positions: 40 for Italian nationals and 2 for nationals from developing countries. The Programme is an initiative [...]",
+   "score": 5,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-09",
+   "first_seen": "2026-12-09 03:45",
+   "is_new": true,
+   "escalatable": true
+  },
+  {
    "id": "fc2884c81808005a",
    "title": "Call for Proposals: Scatec Community Investment (South Africa)",
    "url": "https://www2.fundsforngos.org/fellowships/call-for-proposals-scatec-community-investment-south-africa",
@@ -795,6 +863,40 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
+   "escalatable": true
+  },
+  {
+   "id": "17add19a56a4bbfe",
+   "title": "Apply to be a Synapse Youth Facilitator",
+   "url": "https://opportunitydesk.org/2026/12/09/synapse-youth-facilitator",
+   "source": "Opportunity Desk",
+   "org": "Opportunity Desk",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-09",
+   "deadline": "2027-01-15",
+   "tags": [
+    "تكنولوجيا",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Deadline: January 15, 2027 Apply to be trained as a Youth Facilitator in Systems Thinking and lead virtual exchanges that connect young people across Africa and Europe. Climate change, youth unemployment, digital exclusion: the challenges young people face do not have a single cause, and they do not stop at borders. Systems Thinking is the [...]",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-09",
+   "first_seen": "2026-12-09 03:45",
+   "is_new": true,
    "escalatable": true
   },
   {
@@ -3747,5 +3849,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 19
+ "escalatable_count": 21
 }
