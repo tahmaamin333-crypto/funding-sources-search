@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09T09:50:51Z",
- "count": 127,
+ "updated_at": "2026-12-09T12:46:41Z",
+ "count": 128,
  "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
@@ -1913,6 +1913,39 @@
    "escalatable": true
   },
   {
+   "id": "2fa66b32c3bb6ae0",
+   "title": "Call for Applications: Care Futurity Fund (United Kingdom)",
+   "url": "https://www.fundsforngos.org/how-to-apply/call-for-applications-care-futurity-fund-united-kingdom",
+   "source": "FundsforNGOs",
+   "org": "FundsforNGOs",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دولة: بريطانيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-09",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "The Care Futurity Fund, administered by Civic Health Innovation Labs through its CHI-Zone program, is a small grants initiative aiming to accelerate technological innovation in adult social care. The fund offers financial support up to £10,000 and technical assistance to develop impactful solutions. Applications open on 23 November 2026 and close on 13 December 2026.... [Read More] The post Call for Applications: Care Futurity Fund (United Kingdom) first appeared on fundsforNGOs - Grants and Resources for Sustainability .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-09",
+   "first_seen": "2026-12-09 12:46",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
    "id": "30ff556a3c065f38",
    "title": "Call for Applications: Care Futurity Fund (United Kingdom)",
    "url": "https://www2.fundsforngos.org/fellowships/call-for-applications-care-futurity-fund-united-kingdom",
@@ -1943,7 +1976,8 @@
    "verified_at": "2026-12-09",
    "first_seen": "2026-12-09 06:45",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "duplicate_of": "2fa66b32c3bb6ae0"
   },
   {
    "id": "0a22acca424569b3",

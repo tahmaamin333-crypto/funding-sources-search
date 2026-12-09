@@ -1,10 +1,14 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-09 09:50 UTC
-- إجمالي الفرص المتاحة: **127**
-- جديد في التشغيل ده: **0**
+- الوقت: 2026-12-09 12:46 UTC
+- إجمالي الفرص المتاحة: **128**
+- جديد في التشغيل ده: **1**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 1
+
+## كل الجديد
+
+- [Call for Applications: Care Futurity Fund (United Kingdom)](https://www.fundsforngos.org/how-to-apply/call-for-applications-care-futurity-fund-united-kingdom) — FundsforNGOs — منحة تمويل — دولة: بريطانيا (منخفضة)
 
 ## أقرب مواعيد تقديم
 
