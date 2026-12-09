@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-09T21:48:11Z",
+ "updated_at": "2026-12-09T21:51:34Z",
  "count": 130,
- "new_count": 1,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -568,8 +568,9 @@
    "link_code": 200,
    "verified_at": "2026-12-09",
    "first_seen": "2026-12-09 21:48",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "لازم دكتوراه في القانون (دستوري/عام/حقوق إنسان) — مش مجال أمين"
   },
   {
    "id": "b0d93a3d02518497",
@@ -1391,7 +1392,7 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false
   },
   {
    "id": "8c5bc8fe8c39e3d9",
@@ -4288,5 +4289,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 20
+ "escalatable_count": 18
 }

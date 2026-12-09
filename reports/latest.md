@@ -1,18 +1,10 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-09 21:48 UTC
+- الوقت: 2026-12-09 21:51 UTC
 - إجمالي الفرص المتاحة: **130**
-- جديد في التشغيل ده: **1**
+- جديد في التشغيل ده: **0**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 1
-
-## جديد مناسب لك
-
-- [The University of Pretoria Postdoctoral Research Fellowship 2027 (R360,000 annually)](https://www.opportunitiesforafricans.com/the-university-of-pretoria-postdoctoral-research-fellowship-2027) — Opportunities for Africans — زمالة — أفريقيا — آخر موعد: 2026-12-31
-
-## كل الجديد
-
-- [The University of Pretoria Postdoctoral Research Fellowship 2027 (R360,000 annually)](https://www.opportunitiesforafricans.com/the-university-of-pretoria-postdoctoral-research-fellowship-2027) — Opportunities for Africans — زمالة — أفريقيا (عالية) — آخر موعد: 2026-12-31
 
 ## أقرب مواعيد تقديم
 
