@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-09T15:47:10Z",
- "count": 128,
- "new_count": 0,
+ "updated_at": "2026-12-09T18:49:39Z",
+ "count": 129,
+ "new_count": 1,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -865,6 +865,39 @@
    "first_seen": "2026-12-08 06:26",
    "is_new": false,
    "escalatable": false
+  },
+  {
+   "id": "f9c7b4569fae7645",
+   "title": "The World Press Photo Contest 2027 for Photographers Worldwide (11,000 Euros cash prize)",
+   "url": "https://www.opportunitiesforafricans.com/the-world-press-photo-contest-2027",
+   "source": "Opportunities for Africans",
+   "org": "Opportunities for Africans",
+   "support_type": "جائزة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-09",
+   "deadline": "2027-01-13",
+   "tags": [
+    "تمويل",
+    "جغرافيا"
+   ],
+   "summary": "Application Deadline: 13 January 2027. Applications are now open for the 2027 World Press Photo Contest. The annual World Press Photo Contest recognizes and celebrates the best photojournalism and documentary… The post The World Press Photo Contest 2027 for Photographers Worldwide (11,000 Euros cash prize) appeared first on Opportunities For Africans .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-09",
+   "first_seen": "2026-12-09 18:49",
+   "is_new": true,
+   "escalatable": true
   },
   {
    "id": "296c21b4721bf581",
@@ -4220,5 +4253,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 19
+ "escalatable_count": 20
 }

@@ -1,10 +1,18 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-09 15:47 UTC
-- إجمالي الفرص المتاحة: **128**
-- جديد في التشغيل ده: **0**
+- الوقت: 2026-12-09 18:49 UTC
+- إجمالي الفرص المتاحة: **129**
+- جديد في التشغيل ده: **1**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 1
+
+## جديد مناسب لك
+
+- [The World Press Photo Contest 2027 for Photographers Worldwide (11,000 Euros cash prize)](https://www.opportunitiesforafricans.com/the-world-press-photo-contest-2027) — Opportunities for Africans — جائزة — أفريقيا — آخر موعد: 2027-01-13
+
+## كل الجديد
+
+- [The World Press Photo Contest 2027 for Photographers Worldwide (11,000 Euros cash prize)](https://www.opportunitiesforafricans.com/the-world-press-photo-contest-2027) — Opportunities for Africans — جائزة — أفريقيا (عالية) — آخر موعد: 2027-01-13
 
 ## أقرب مواعيد تقديم
 
