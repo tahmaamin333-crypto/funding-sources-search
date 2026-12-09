@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T12:46:41Z",
+ "updated_at": "2026-12-09T15:47:10Z",
  "count": 128,
  "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
@@ -1942,7 +1942,7 @@
    "link_code": 403,
    "verified_at": "2026-12-09",
    "first_seen": "2026-12-09 12:46",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
