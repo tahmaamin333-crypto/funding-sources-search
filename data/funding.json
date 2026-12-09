@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-09T06:45:38Z",
+ "updated_at": "2026-12-09T09:46:10Z",
  "count": 127,
- "new_count": 1,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -534,7 +534,7 @@
    "link_code": 200,
    "verified_at": "2026-12-09",
    "first_seen": "2026-12-09 06:45",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -698,7 +698,7 @@
    "link_code": 403,
    "verified_at": "2026-12-09",
    "first_seen": "2026-12-09 06:45",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -1355,8 +1355,9 @@
    "link_code": 403,
    "verified_at": "2026-12-09",
    "first_seen": "2026-12-09 06:45",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "مقصورة على الفلسطينيين + مجال طبي (رعاية حرجة/جراحة قلب)، مش مناسب لأمين"
   },
   {
    "id": "13edb75800bd0e11",
@@ -1941,7 +1942,7 @@
    "link_code": 403,
    "verified_at": "2026-12-09",
    "first_seen": "2026-12-09 06:45",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -1975,7 +1976,7 @@
    "link_code": 403,
    "verified_at": "2026-12-09",
    "first_seen": "2026-12-09 06:45",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2008,7 +2009,7 @@
    "link_code": 403,
    "verified_at": "2026-12-09",
    "first_seen": "2026-12-09 06:45",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2041,7 +2042,7 @@
    "link_code": 403,
    "verified_at": "2026-12-09",
    "first_seen": "2026-12-09 06:45",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2074,7 +2075,7 @@
    "link_code": 403,
    "verified_at": "2026-12-09",
    "first_seen": "2026-12-09 06:45",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2108,7 +2109,7 @@
    "link_code": 403,
    "verified_at": "2026-12-09",
    "first_seen": "2026-12-09 06:45",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2143,7 +2144,7 @@
    "link_code": 403,
    "verified_at": "2026-12-09",
    "first_seen": "2026-12-09 06:45",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -4185,5 +4186,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 20
+ "escalatable_count": 19
 }
