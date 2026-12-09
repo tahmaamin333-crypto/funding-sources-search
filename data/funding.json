@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09T21:51:34Z",
- "count": 130,
+ "updated_at": "2026-12-09T21:54:07Z",
+ "count": 131,
  "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
@@ -371,7 +371,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false,
+   "blocked_reason": "محتاجة كيان: منظمة غير ربحية أو NGO أو مشروع اجتماعي مسجل في أفريقيا — في تاب «محتاجة كيان»"
   },
   {
    "id": "08547f8656f4872e",
@@ -1099,7 +1100,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false,
+   "blocked_reason": "محتاجة كيان: باحثين موظفين في جامعة كامبريدج وجامعة أفريقية — في تاب «محتاجة كيان»"
   },
   {
    "id": "e0dc67949c09eb35",
@@ -3365,6 +3367,37 @@
    "escalatable": false
   },
   {
+   "id": "2e1630bb775b39e9",
+   "title": "ITIDA (Egypt)",
+   "url": "https://itida.gov.eg/English/Pages/default.aspx",
+   "source": "قائمة برامج دائمة",
+   "org": "ITIDA (Egypt)",
+   "support_type": "برنامج دعم دائم",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "التقديم من على اللينك",
+   "kind": "برنامج دائم",
+   "category": "tech",
+   "region": "مصر",
+   "region_hint": "egypt",
+   "published": null,
+   "deadline": null,
+   "tags": [
+    "برنامج دائم",
+    "تكنولوجيا"
+   ],
+   "summary": "هيئة تنمية صناعة تكنولوجيا المعلومات — برامج دعم وتمويل ومنح تصدير",
+   "score": 10,
+   "link_state": "شغال",
+   "link_code": 200,
+   "applicant_type": "فرد",
+   "verified_at": "2026-12-09",
+   "first_seen": "2026-12-09 21:54",
+   "is_new": true,
+   "priority": "عالية",
+   "escalatable": false
+  },
+  {
    "id": "a6d9b6fe91c6831a",
    "title": "OpenTiers",
    "url": "https://opentiers.com",
@@ -4289,5 +4322,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 18
+ "escalatable_count": 16
 }
