@@ -1,6 +1,16 @@
 {
  "runs": [
   {
+   "at": "2026-12-09T00:44:32Z",
+   "items_total": 114,
+   "new": 0,
+   "sources_ok": 17,
+   "sources_failed": [],
+   "dropped_dead_links": 0,
+   "dropped_unverified": 1,
+   "duration_s": 33.3
+  },
+  {
    "at": "2026-12-08T21:10:04Z",
    "items_total": 114,
    "new": 0,
