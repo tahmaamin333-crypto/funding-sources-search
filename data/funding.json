@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09T18:49:39Z",
- "count": 129,
+ "updated_at": "2026-12-09T21:48:11Z",
+ "count": 130,
  "new_count": 1,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
@@ -538,6 +538,40 @@
    "escalatable": false
   },
   {
+   "id": "752b5609f0add8ad",
+   "title": "The University of Pretoria Postdoctoral Research Fellowship 2027 (R360,000 annually)",
+   "url": "https://www.opportunitiesforafricans.com/the-university-of-pretoria-postdoctoral-research-fellowship-2027",
+   "source": "Opportunities for Africans",
+   "org": "Opportunities for Africans",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-09",
+   "deadline": "2026-12-31",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Application Deadline: 31 December 2026. Applications are now open for the 2027 University of Pretoria Postdoctoral Research Fellowship. The Institute for International and Comparative Law in Africa (ICLA) in the… The post The University of Pretoria Postdoctoral Research Fellowship 2027 (R360,000 annually) appeared first on Opportunities For Africans .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-09",
+   "first_seen": "2026-12-09 21:48",
+   "is_new": true,
+   "escalatable": true
+  },
+  {
    "id": "b0d93a3d02518497",
    "title": "The International Monetary Fund (IMF) Research Analyst Program (RAP) 2027 for young professionals",
    "url": "https://www.opportunitiesforafricans.com/the-international-monetary-fund-imf-research-analyst-program-rap-2027-for-young-professionals",
@@ -896,8 +930,9 @@
    "link_code": 200,
    "verified_at": "2026-12-09",
    "first_seen": "2026-12-09 18:49",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "مسابقة تصوير صحفي (World Press Photo)، خارج مجالات أمين (تكنولوجيا/تعليم/طاقة/ريادة)"
   },
   {
    "id": "296c21b4721bf581",

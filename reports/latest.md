@@ -1,18 +1,18 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-09 18:49 UTC
-- إجمالي الفرص المتاحة: **129**
+- الوقت: 2026-12-09 21:48 UTC
+- إجمالي الفرص المتاحة: **130**
 - جديد في التشغيل ده: **1**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 1
 
 ## جديد مناسب لك
 
-- [The World Press Photo Contest 2027 for Photographers Worldwide (11,000 Euros cash prize)](https://www.opportunitiesforafricans.com/the-world-press-photo-contest-2027) — Opportunities for Africans — جائزة — أفريقيا — آخر موعد: 2027-01-13
+- [The University of Pretoria Postdoctoral Research Fellowship 2027 (R360,000 annually)](https://www.opportunitiesforafricans.com/the-university-of-pretoria-postdoctoral-research-fellowship-2027) — Opportunities for Africans — زمالة — أفريقيا — آخر موعد: 2026-12-31
 
 ## كل الجديد
 
-- [The World Press Photo Contest 2027 for Photographers Worldwide (11,000 Euros cash prize)](https://www.opportunitiesforafricans.com/the-world-press-photo-contest-2027) — Opportunities for Africans — جائزة — أفريقيا (عالية) — آخر موعد: 2027-01-13
+- [The University of Pretoria Postdoctoral Research Fellowship 2027 (R360,000 annually)](https://www.opportunitiesforafricans.com/the-university-of-pretoria-postdoctoral-research-fellowship-2027) — Opportunities for Africans — زمالة — أفريقيا (عالية) — آخر موعد: 2026-12-31
 
 ## أقرب مواعيد تقديم
 

@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-09T18:49:39Z",
+ "updated_at": "2026-12-09T21:48:11Z",
  "count": 1,
  "items": [
   {
-   "id": "f9c7b4569fae7645",
-   "title": "The World Press Photo Contest 2027 for Photographers Worldwide (11,000 Euros cash prize)",
-   "url": "https://www.opportunitiesforafricans.com/the-world-press-photo-contest-2027",
+   "id": "752b5609f0add8ad",
+   "title": "The University of Pretoria Postdoctoral Research Fellowship 2027 (R360,000 annually)",
+   "url": "https://www.opportunitiesforafricans.com/the-university-of-pretoria-postdoctoral-research-fellowship-2027",
    "source": "Opportunities for Africans",
    "org": "Opportunities for Africans",
-   "support_type": "جائزة",
+   "support_type": "زمالة",
    "eligible": "التفاصيل على اللينك",
    "requirements": "",
    "how_to_apply": "خطوات التقديم على اللينك",
@@ -20,18 +20,19 @@
    "min_age": null,
    "region_hint": "africa",
    "published": "2026-12-09",
-   "deadline": "2027-01-13",
+   "deadline": "2026-12-31",
    "tags": [
     "تمويل",
-    "جغرافيا"
+    "جغرافيا",
+    "منطقة_مناسبة"
    ],
-   "summary": "Application Deadline: 13 January 2027. Applications are now open for the 2027 World Press Photo Contest. The annual World Press Photo Contest recognizes and celebrates the best photojournalism and documentary… The post The World Press Photo Contest 2027 for Photographers Worldwide (11,000 Euros cash prize) appeared first on Opportunities For Africans .",
+   "summary": "Application Deadline: 31 December 2026. Applications are now open for the 2027 University of Pretoria Postdoctoral Research Fellowship. The Institute for International and Comparative Law in Africa (ICLA) in the… The post The University of Pretoria Postdoctoral Research Fellowship 2027 (R360,000 annually) appeared first on Opportunities For Africans .",
    "score": 5,
    "priority": "منخفضة",
    "link_state": "شغال",
    "link_code": 200,
    "verified_at": "2026-12-09",
-   "first_seen": "2026-12-09 18:49",
+   "first_seen": "2026-12-09 21:48",
    "is_new": true,
    "escalatable": true
   }
