@@ -283,6 +283,10 @@ RANGE_AGE_RE = re.compile(r"aged?\s*(\d{2})\s*[-\u2013]\s*(\d{2})", re.I)
 MIN_AGE_RE = re.compile(
     r"(?:at least\s*(\d{2})\s*(?:years|yrs)|aged?\s*(\d{2})\s*(?:and over|and above|\+)|"
     r"minimum age[:\s]*(\d{2}))", re.I)
+BETWEEN_AGE_RE = re.compile(
+    r"between\s*(\d{2})\s*(?:and|to)\s*[-\u2013]?\s*(\d{2})\s*(?:years|yrs)", re.I)
+BORN_AFTER_RE = re.compile(
+    r"born\s+on\s+or\s+after\s+(?:\d{1,2}\s+[A-Za-z]+\s+)?(\d{4})", re.I)
 
 
 REGION_ELIG_RE = re.compile(
@@ -367,6 +371,17 @@ def age_limits(text):
         vals = [int(g) for g in n.groups() if g]
         if vals:
             min_age = max(vals) if min_age is None else max(min_age, max(vals))
+    b = BETWEEN_AGE_RE.search(text)
+    if b:
+        lo, hi = int(b.group(1)), int(b.group(2))
+        if 10 <= lo < hi <= 99:
+            min_age = lo if min_age is None else max(min_age, lo)
+            max_age = hi if max_age is None else min(max_age, hi)
+    born = BORN_AFTER_RE.search(text)
+    if born:
+        approx = datetime.now().year - int(born.group(1)) + 1
+        if 10 <= approx <= 99:
+            max_age = approx if max_age is None else min(max_age, approx)
     return max_age, min_age
 
 
