@@ -52,6 +52,7 @@ MONEY = re.compile(
 OFF_FIELD = re.compile(
     r"(artistic|arts?\\b|art\\b|culture|theatre|theater|music|poetry|literary|film|"
     r"journalis|media studies|leukemia|leukaemia|cancer|medical|clinical|nurs|"
+    r"\bphoto\w*|\blaw\b|\blaws\b|\blegal\b|\bjuris\w*|"
     r"sport|athlet|biodiversity|conservation|wildlife|heritage|archaeolog|theolog|"
     r"agricultur|farming|livestock|sanitation|water supply)", re.I)
 LISTICLE = re.compile(
@@ -96,7 +97,8 @@ def relevant(item):
     """هل الفرصة في مجال يهم أمين؟ تكنولوجيا/تعليم/طاقة/ريادة أعمال ومشاريع صغيرة رقمية.
     استثناء: مجال عام بس فيها فلوس أو أرصدة حقيقية ومصر مؤهلة — تفضل تتصعد."""
     title = str(item.get("title") or "")
-    if OFF_FIELD.search(title):
+    summary = str(item.get("summary") or "")
+    if OFF_FIELD.search(title + " " + summary):
         return False
     if str(item.get("category") or "") in CATS:
         return True
