@@ -1,5 +1,39 @@
 {
- "updated_at": "2026-12-09T03:47:50Z",
- "count": 0,
- "items": []
+ "updated_at": "2026-12-09T06:45:38Z",
+ "count": 1,
+ "items": [
+  {
+   "id": "8c5bc8fe8c39e3d9",
+   "title": "Call for Applications for the PAMA Fellowship Programme (Palestine)",
+   "url": "https://www2.fundsforngos.org/individuals/call-for-applications-for-the-pama-fellowship-programme-palestine",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-09",
+   "deadline": "2027-01-31",
+   "tags": [
+    "تمويل",
+    "تعليم"
+   ],
+   "summary": "The Palestinian American Medical Association (PAMA) offers the Fellowship & Advanced Training Support Program to strengthen Palestine's healthcare system by providing competitive fellowships for advanced training. Applications for this opportunity open on 1 December 2026, with a submission deadline of 31 January 2027. The post Call for Applications for the PAMA Fellowship Programme (Palestine) first appeared on fundsforNGOs .",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-09",
+   "first_seen": "2026-12-09 06:45",
+   "is_new": true,
+   "escalatable": true
+  }
+ ]
 }
