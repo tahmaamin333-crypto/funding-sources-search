@@ -1,15 +1,10 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-10 09:50 UTC
+- الوقت: 2026-12-10 09:52 UTC
 - إجمالي الفرص المتاحة: **135**
-- جديد في التشغيل ده: **2**
+- جديد في التشغيل ده: **0**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
-
-## كل الجديد
-
-- [Who Funds Grassroots Justice Centers and Community Paralegals in Kenya?](https://www2.fundsforngos.org/articles-searching-grants-and-donors/who-funds-grassroots-justice-centers-and-community-paralegals-in-kenya) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
-- [10 International Human Rights Grantmakers for Grassroots NGOs to Watch in 2027](https://www2.fundsforngos.org/cat/10-international-human-rights-grantmakers-for-grassroots-ngos-to-watch-in-2027) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
 
 ## أقرب مواعيد تقديم
 
