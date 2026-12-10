@@ -60,6 +60,22 @@
   "https://www.terravivagrants.org/earth-prize-schools-competition": {
    "reason": "مسابقة مدارس لطلبة 13-19 سنة — مش مناسب لأمين",
    "date": "2026-12-10"
+  },
+  "https://www.fundsforngos.org/how-to-apply/bhumi-fellowship-for-education-change-leaders-india": {
+   "reason": "مقصورة على الهند + سقف السن 20–30 سنة، وأمين 43",
+   "date": "2026-12-10"
+  },
+  "https://www.fundsforngos.org/how-to-apply/ij4eu-grants-for-cross-border-investigative-journalism-in-europe": {
+   "reason": "منح لفرق صحافة استقصائية عابرة للحدود في أوروبا — مجال إعلامي ومش فردي",
+   "date": "2026-12-10"
+  },
+  "https://www.fundsforngos.org/how-to-apply/apply-for-jean-monnet-actions-for-other-fields-of-education-and-training-teacher-training": {
+   "reason": "محتاجة كيان: مؤسسات تعليم عالي وجهات تدريب معلمين فقط، مش أفراد",
+   "date": "2026-12-10"
+  },
+  "https://www.opportunitiesforafricans.com/the-twas-fapesp-postdoctoral-fellowship-programme-2027-for-developing-countries": {
+   "reason": "محتاجة كيان: زمالة ما بعد الدكتوراه — مطلوب دكتوراه ومؤسسة بحثية مضيفة في ساو باولو",
+   "date": "2026-12-10"
   }
  }
 }
