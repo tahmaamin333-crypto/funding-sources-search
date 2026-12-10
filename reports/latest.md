@@ -1,22 +1,15 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-10 17:45 UTC
-- إجمالي الفرص المتاحة: **162**
-- جديد في التشغيل ده: **4**
+- الوقت: 2026-12-10 21:52 UTC
+- إجمالي الفرص المتاحة: **164**
+- جديد في التشغيل ده: **2**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
-## جديد مناسب لك
-
-- [The TWAS-FAPESP Postdoctoral Fellowship Programme 2027 for Developing Countries](https://www.opportunitiesforafricans.com/the-twas-fapesp-postdoctoral-fellowship-programme-2027-for-developing-countries) — Opportunities for Africans — زمالة — أفريقيا — آخر موعد: 2027-04-01
-- [Finding Flexible Funding for Women’s Rights Organizations in the Middle East and North Africa](https://www2.fundsforngos.org/articles-searching-grants-and-donors/finding-flexible-funding-for-womens-rights-organizations-in-the-middle-east-and-north-africa) — FundsforNGOs (2) — منحة تمويل — أفريقيا
-
 ## كل الجديد
 
-- [The TWAS-FAPESP Postdoctoral Fellowship Programme 2027 for Developing Countries](https://www.opportunitiesforafricans.com/the-twas-fapesp-postdoctoral-fellowship-programme-2027-for-developing-countries) — Opportunities for Africans — زمالة — أفريقيا (عالية) — آخر موعد: 2027-04-01
-- [Finding Flexible Funding for Women’s Rights Organizations in the Middle East and North Africa](https://www2.fundsforngos.org/articles-searching-grants-and-donors/finding-flexible-funding-for-womens-rights-organizations-in-the-middle-east-and-north-africa) — FundsforNGOs (2) — منحة تمويل — أفريقيا (عالية)
-- [How Small Grants Can Help Children Obtain Birth Certificates and Claim Their Rights](https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-small-grants-can-help-children-obtain-birth-certificates-and-claim-their-rights) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
-- [5 Places to Find Funding for Garment Workers’ Rights Projects in Bangladesh](https://www2.fundsforngos.org/articles-searching-grants-and-donors/5-places-to-find-funding-for-garment-workers-rights-projects-in-bangladesh) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
+- [10 Scholarship Opportunities Currently Open – December 10, 2026](https://opportunitydesk.org/2026/12/10/10-scholarship-opportunities-currently-open-december-10-2026) — Opportunity Desk — منحة دراسية — أفريقيا (منخفضة)
+- [6 Grants to Explore for Press Freedom and Journalist Safety in the Philippines](https://www2.fundsforngos.org/articles-searching-grants-and-donors/6-grants-to-explore-for-press-freedom-and-journalist-safety-in-the-philippines) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
 
 ## أقرب مواعيد تقديم
 

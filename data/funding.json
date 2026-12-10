@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-10T17:45:19Z",
- "count": 162,
- "new_count": 1,
+ "updated_at": "2026-12-10T21:52:01Z",
+ "count": 164,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -603,7 +603,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false,
+   "blocked_reason": "مقصورة على شرق أفريقيا (كينيا/أوغندا/تنزانيا/رواندا/إثيوبيا/بوروندي/جنوب السودان/الصومال) + لازم يكون بيدير مشروع أخضر — أمين في مصر ومن غير كيان"
   },
   {
    "id": "362a70ed38b4969f",
@@ -668,7 +669,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "مقصورة على الهند + سقف السن 20–30 سنة، وأمين 43"
   },
   {
    "id": "af83a2919ee46df4",
@@ -801,7 +803,8 @@
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 12:25",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false,
+   "blocked_reason": "تدريب سيول: مطلوب قيد في دراسات عليا أو تخرج خلال سنة + إجادة كورية + تأشيرة وإقامة في كوريا، والموعد مش منشور على صفحة UNDP نفسها"
   },
   {
    "id": "2296d55fab50eee4",
@@ -1926,7 +1929,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "منح لفرق صحافة استقصائية عابرة للحدود في أوروبا — مجال إعلامي ومش فردي"
   },
   {
    "id": "700334b7bf86cea0",
@@ -1958,7 +1962,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "محتاجة كيان: مؤسسات تعليم عالي وجهات تدريب معلمين فقط، مش أفراد"
   },
   {
    "id": "9cc7f2d8ec5fb1d1",
@@ -2318,8 +2323,9 @@
    "link_code": 200,
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 17:45",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "محتاجة كيان: زمالة ما بعد الدكتوراه — مطلوب دكتوراه ومؤسسة بحثية مضيفة في ساو باولو"
   },
   {
    "id": "5bb858bb1d9dd39d",
@@ -2356,6 +2362,74 @@
    "escalatable": true
   },
   {
+   "id": "c4ccae1e15587b55",
+   "title": "6 Grants to Explore for Press Freedom and Journalist Safety in the Philippines",
+   "url": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/6-grants-to-explore-for-press-freedom-and-journalist-safety-in-the-philippines",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": "فرد",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-10",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا"
+   ],
+   "summary": "Exploring Funding Avenues for Press Freedom and Journalist Safety in the Philippines The Philippines, while a vibrant democracy, faces persistent challenges to press freedom and the safety of its journalists. Independent media outlets and individual reporters often operate in a high-risk environment, requiring robust support systems, capacity building, and security measures. Fortunately, various international and... [Read More] The post 6 Grants to Explore for Press Freedom and Journalist Safety in the Philippines first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-10",
+   "first_seen": "2026-12-10 21:52",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
+   "id": "85c8bc74dbfdc314",
+   "title": "10 Scholarship Opportunities Currently Open – December 10, 2026",
+   "url": "https://opportunitydesk.org/2026/12/10/10-scholarship-opportunities-currently-open-december-10-2026",
+   "source": "Opportunity Desk",
+   "org": "Opportunity Desk",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": 35,
+   "min_age": 18,
+   "region_hint": "global",
+   "published": "2026-12-10",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "1. University of Nottingham Developing Solutions Masters Scholarship 2027-2028The University of Nottingham Developing Solutions Masters Scholarship supports international students from Africa, India and selected Commonwealth countries who want to pursue a full-time master’s degree in the United Kingdom and contribute to the development of their home countries. The scholarship covers either 50% or 100% of [...]",
+   "score": 6,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-10",
+   "first_seen": "2026-12-10 21:52",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
    "id": "a48f70dbc88d8c78",
    "title": "How Small Grants Can Help Children Obtain Birth Certificates and Claim Their Rights",
    "url": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-small-grants-can-help-children-obtain-birth-certificates-and-claim-their-rights",
@@ -2385,7 +2459,7 @@
    "link_code": 403,
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 17:45",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2419,7 +2493,7 @@
    "link_code": 403,
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 17:45",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2452,7 +2526,7 @@
    "link_code": 403,
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 17:45",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -5367,5 +5441,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 18
+ "escalatable_count": 15
 }
