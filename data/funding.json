@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-10T06:49:41Z",
+ "updated_at": "2026-12-10T06:51:48Z",
  "count": 133,
- "new_count": 2,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -864,8 +864,9 @@
    "link_code": 200,
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 06:49",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "مقصورة على موظفي الكونجرس الأمريكي (House/Senate staff) — أمين مش مؤهل"
   },
   {
    "id": "70f881b35237808b",
@@ -933,8 +934,9 @@
    "link_code": 200,
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 06:49",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "لحديثي التخرج مع تدريب داخل مكاتب الكونجرس في واشنطن (محتاج تصريح عمل أمريكي) — مش مناسب لأمين"
   },
   {
    "id": "fc2884c81808005a",
@@ -4392,5 +4394,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 18
+ "escalatable_count": 16
 }
