@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-10T02:28:15Z",
- "count": 131,
- "new_count": 0,
+ "updated_at": "2026-12-10T06:49:41Z",
+ "count": 133,
+ "new_count": 2,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -835,6 +835,39 @@
    "duplicate_of": "befe143e7a9cc284"
   },
   {
+   "id": "876299b4f35789ca",
+   "title": "Institute for AI Policy and Strategy (IAPS) Congressional AI Fellowship 2027",
+   "url": "https://opportunitydesk.org/2026/12/10/iaps-congressional-ai-fellowship-2027",
+   "source": "Opportunity Desk",
+   "org": "Opportunity Desk",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-10",
+   "deadline": "2027-01-07",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "Deadline: January 7, 2027 Applications are open for the IAPS Congressional AI Fellowship 2027. The IAPS Congressional AI Fellowship brings together House and Senate staff interested in frontier AI policy for two days of educational briefings, discussion, and a tabletop exercise on key challenges and opportunities as AI capabilities advance. The program requires no prior [...]",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-10",
+   "first_seen": "2026-12-10 06:49",
+   "is_new": true,
+   "escalatable": true
+  },
+  {
    "id": "70f881b35237808b",
    "title": "United Nations DESA Fellowships Programme for Technical Cooperation Capacity Building & Human Resources Development 2026",
    "url": "https://opportunitydesk.org/2026/12/09/un-desa-fellowships-programme-for-technical-cooperation-capacity-building-human-resources-development-2026",
@@ -868,6 +901,40 @@
    "is_new": false,
    "escalatable": false,
    "blocked_reason": "شرط السن: لازم مولود في 1 يناير 1998 أو بعده (يعني 29 سنة أو أقل)، وأمين 43"
+  },
+  {
+   "id": "37f6ffbe60969c53",
+   "title": "American Innovation Project (AIP) Policy Innovation Fellowship 2027-2028 (Funded)",
+   "url": "https://opportunitydesk.org/2026/12/10/aip-policy-innovation-fellowship-2027-2028",
+   "source": "Opportunity Desk",
+   "org": "Opportunity Desk",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دول نامية",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-10",
+   "deadline": "2027-01-08",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "تعليم"
+   ],
+   "summary": "Deadline: January 8, 2027 Applications are open for the American Innovation Project (AIP) Policy Innovation Fellowship 2027-2028. The fellowship equips tomorrow’s Hill staff with hands-on education about emerging technologies and their policy implications. AIP is expanding the 2027-2028 cohort to serve more young professionals. The virtual education begins on January 26, 2027, and congressional placements [...]",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-10",
+   "first_seen": "2026-12-10 06:49",
+   "is_new": true,
+   "escalatable": true
   },
   {
    "id": "fc2884c81808005a",
@@ -4325,5 +4392,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 16
+ "escalatable_count": 18
 }

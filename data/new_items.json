@@ -1,5 +1,73 @@
 {
- "updated_at": "2026-12-10T02:28:15Z",
- "count": 0,
- "items": []
+ "updated_at": "2026-12-10T06:49:41Z",
+ "count": 2,
+ "items": [
+  {
+   "id": "37f6ffbe60969c53",
+   "title": "American Innovation Project (AIP) Policy Innovation Fellowship 2027-2028 (Funded)",
+   "url": "https://opportunitydesk.org/2026/12/10/aip-policy-innovation-fellowship-2027-2028",
+   "source": "Opportunity Desk",
+   "org": "Opportunity Desk",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دول نامية",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-10",
+   "deadline": "2027-01-08",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "تعليم"
+   ],
+   "summary": "Deadline: January 8, 2027 Applications are open for the American Innovation Project (AIP) Policy Innovation Fellowship 2027-2028. The fellowship equips tomorrow’s Hill staff with hands-on education about emerging technologies and their policy implications. AIP is expanding the 2027-2028 cohort to serve more young professionals. The virtual education begins on January 26, 2027, and congressional placements [...]",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-10",
+   "first_seen": "2026-12-10 06:49",
+   "is_new": true,
+   "escalatable": true
+  },
+  {
+   "id": "876299b4f35789ca",
+   "title": "Institute for AI Policy and Strategy (IAPS) Congressional AI Fellowship 2027",
+   "url": "https://opportunitydesk.org/2026/12/10/iaps-congressional-ai-fellowship-2027",
+   "source": "Opportunity Desk",
+   "org": "Opportunity Desk",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-10",
+   "deadline": "2027-01-07",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "Deadline: January 7, 2027 Applications are open for the IAPS Congressional AI Fellowship 2027. The IAPS Congressional AI Fellowship brings together House and Senate staff interested in frontier AI policy for two days of educational briefings, discussion, and a tabletop exercise on key challenges and opportunities as AI capabilities advance. The program requires no prior [...]",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-10",
+   "first_seen": "2026-12-10 06:49",
+   "is_new": true,
+   "escalatable": true
+  }
+ ]
 }

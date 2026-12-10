@@ -1,10 +1,19 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-10 02:28 UTC
-- إجمالي الفرص المتاحة: **131**
-- جديد في التشغيل ده: **0**
-- مصادر اتقرأت: 17/17
+- الوقت: 2026-12-10 06:49 UTC
+- إجمالي الفرص المتاحة: **133**
+- جديد في التشغيل ده: **2**
+- مصادر اتقرأت: 15/17 (فشل: FundsforNGOs, FundsforNGOs (2))
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
+
+## جديد مناسب لك
+
+- [American Innovation Project (AIP) Policy Innovation Fellowship 2027-2028 (Funded)](https://opportunitydesk.org/2026/12/10/aip-policy-innovation-fellowship-2027-2028) — Opportunity Desk — زمالة — دول نامية — آخر موعد: 2027-01-08
+
+## كل الجديد
+
+- [American Innovation Project (AIP) Policy Innovation Fellowship 2027-2028 (Funded)](https://opportunitydesk.org/2026/12/10/aip-policy-innovation-fellowship-2027-2028) — Opportunity Desk — زمالة — دول نامية (عالية) — آخر موعد: 2027-01-08
+- [Institute for AI Policy and Strategy (IAPS) Congressional AI Fellowship 2027](https://opportunitydesk.org/2026/12/10/iaps-congressional-ai-fellowship-2027) — Opportunity Desk — زمالة — عالمي (منخفضة) — آخر موعد: 2027-01-07
 
 ## أقرب مواعيد تقديم
 
