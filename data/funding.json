@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-10T15:51:08Z",
+ "updated_at": "2026-12-10T15:55:40Z",
  "count": 158,
- "new_count": 3,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -271,7 +271,7 @@
    "link_code": 200,
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 15:51",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -304,7 +304,7 @@
    "link_code": 200,
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 15:51",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -337,7 +337,7 @@
    "link_code": 200,
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 15:51",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -370,7 +370,7 @@
    "link_code": 200,
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 15:51",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -635,7 +635,7 @@
    "link_code": 200,
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 15:51",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -834,7 +834,7 @@
    "link_code": 200,
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 15:51",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -868,8 +868,9 @@
    "link_code": 200,
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 15:51",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "لازم فريق من شخصين على الأقل ونصفهم طلبة أو باحثي دكتوراه — أمين مش طالب"
   },
   {
    "id": "5014edeacc630752",
@@ -1235,8 +1236,9 @@
    "link_code": 200,
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 15:51",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "مسابقة مدارس لطلبة 13-19 سنة — مش مناسب لأمين"
   },
   {
    "id": "f9c7b4569fae7645",
@@ -2349,7 +2351,7 @@
    "link_code": 403,
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 15:51",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2382,7 +2384,7 @@
    "link_code": 403,
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 15:51",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2415,7 +2417,7 @@
    "link_code": 403,
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 15:51",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2449,7 +2451,7 @@
    "link_code": 403,
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 15:51",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2483,7 +2485,7 @@
    "link_code": 403,
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 15:51",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2516,7 +2518,7 @@
    "link_code": 403,
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 15:51",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2550,7 +2552,7 @@
    "link_code": 403,
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 15:51",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2583,7 +2585,7 @@
    "link_code": 403,
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 15:51",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2616,7 +2618,7 @@
    "link_code": 403,
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 15:51",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2649,7 +2651,7 @@
    "link_code": 200,
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 15:51",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2684,7 +2686,7 @@
    "link_code": 200,
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 15:51",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -5230,5 +5232,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 19
+ "escalatable_count": 17
 }
