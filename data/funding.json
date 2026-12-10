@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T21:54:07Z",
+ "updated_at": "2026-12-10T00:48:38Z",
  "count": 131,
  "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
@@ -3389,13 +3389,16 @@
    "summary": "هيئة تنمية صناعة تكنولوجيا المعلومات — برامج دعم وتمويل ومنح تصدير",
    "score": 10,
    "link_state": "شغال",
-   "link_code": 200,
+   "link_code": 0,
    "applicant_type": "فرد",
-   "verified_at": "2026-12-09",
+   "verified_at": "2026-12-10",
    "first_seen": "2026-12-09 21:54",
-   "is_new": true,
+   "is_new": false,
    "priority": "عالية",
-   "escalatable": false
+   "escalatable": false,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null
   },
   {
    "id": "a6d9b6fe91c6831a",
