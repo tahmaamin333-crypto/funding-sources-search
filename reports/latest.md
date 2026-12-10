@@ -1,10 +1,21 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-10 09:52 UTC
-- إجمالي الفرص المتاحة: **135**
-- جديد في التشغيل ده: **0**
+- الوقت: 2026-12-10 12:50 UTC
+- إجمالي الفرص المتاحة: **139**
+- جديد في التشغيل ده: **4**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
+
+## جديد مناسب لك
+
+- [Who Funds Public Interest Litigation for Human Rights in South Africa?](https://www2.fundsforngos.org/articles-searching-grants-and-donors/who-funds-public-interest-litigation-for-human-rights-in-south-africa) — FundsforNGOs (2) — منحة تمويل — أفريقيا
+
+## كل الجديد
+
+- [Who Funds Public Interest Litigation for Human Rights in South Africa?](https://www2.fundsforngos.org/articles-searching-grants-and-donors/who-funds-public-interest-litigation-for-human-rights-in-south-africa) — FundsforNGOs (2) — منحة تمويل — أفريقيا (عالية)
+- [8 Funding Sources for Grassroots Human Rights NGOs in Nigeria](https://www.fundsforngos.org/how-to-apply/8-funding-sources-for-grassroots-human-rights-ngos-in-nigeria) — FundsforNGOs — منحة تمويل — عالمي (منخفضة)
+- [Finding Digital Rights Grants for Community Groups Working on Privacy and Surveillance](https://www2.fundsforngos.org/articles-searching-grants-and-donors/finding-digital-rights-grants-for-community-groups-working-on-privacy-and-surveillance) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
+- [5 Ways Women-Led Groups in Uganda Can Fund Land and Inheritance Rights Projects](https://www2.fundsforngos.org/cat/5-ways-women-led-groups-in-uganda-can-fund-land-and-inheritance-rights-projects) — FundsforNGOs (2) — منحة تمويل — دولة: أوغندا (منخفضة)
 
 ## أقرب مواعيد تقديم
 
