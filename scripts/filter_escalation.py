@@ -59,10 +59,12 @@ LISTICLE = re.compile(
     r"(\btop\s*\d+\+?|\bbest\s+\d+|\b\d+\+\s*(scholarships?|grants?|fellowships?|opportunit)|"
     r"(scholarships?|grants?|fellowships?)\s+in\s+[a-z ]{2,25}\s+for\s+international\s+students|"
     r"\b(list of|roundup|directory of|guide to|how to apply)\b|"
+    r"\b\d+\s+(international|global|best|top)\b|"
     r"قائمة|أفضل\s*\d+|دليل\s+(المنح|الفرص)|لستة)", re.I)
 
 ARTICLE_URL = re.compile(
-    r"(/how-to-apply/|/how-to-write/|/category/|/tag/|/author/|/page/\d+|\?s=)", re.I)
+    r"(/how-to-apply/|/how-to-write/|/category/|/cat/|/tag/|/author/|/page/\d+|"
+    r"/articles?-|\?s=)", re.I)
 
 ORG_ONLY = re.compile(
     r"(applications?\s+(?:from|are\s+open\s+to|must\s+come\s+from)\s+(?:registered\s+)?"
