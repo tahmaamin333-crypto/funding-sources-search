@@ -1,15 +1,18 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-11 12:57 UTC
-- إجمالي الفرص المتاحة: **191**
-- جديد في التشغيل ده: **2**
+- الوقت: 2026-12-11 17:29 UTC
+- إجمالي الفرص المتاحة: **192**
+- جديد في التشغيل ده: **1**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
+## جديد مناسب لك
+
+- [The Elevate Africa Fellowship 2027 (Cohort III) for mid-career professionals.](https://www.opportunitiesforafricans.com/the-elevate-africa-fellowship-2027-cohort-iii-for-mid-career-professionals) — Opportunities for Africans — زمالة — أفريقيا — آخر موعد: 2027-01-03 — شرط سن: أقصى 45 سنة
+
 ## كل الجديد
 
-- [Food Security & Agriculture: New Grants for Innovation, Nutrition and Rural Development](https://www2.fundsforngos.org/listing/food-security-agriculture-new-grants-for-innovation-nutrition-and-rural-development) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة) — آخر موعد: 2026-12-31
-- [7 Questions to Ask Before Applying for an International Human Rights Grant](https://www2.fundsforngos.org/articles-searching-grants-and-donors/7-questions-to-ask-before-applying-for-an-international-human-rights-grant) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
+- [The Elevate Africa Fellowship 2027 (Cohort III) for mid-career professionals.](https://www.opportunitiesforafricans.com/the-elevate-africa-fellowship-2027-cohort-iii-for-mid-career-professionals) — Opportunities for Africans — زمالة — أفريقيا (عالية) — آخر موعد: 2027-01-03
 
 ## أقرب مواعيد تقديم
 

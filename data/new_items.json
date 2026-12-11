@@ -1,5 +1,40 @@
 {
- "updated_at": "2026-12-11T12:57:26Z",
- "count": 0,
- "items": []
+ "updated_at": "2026-12-11T17:29:25Z",
+ "count": 1,
+ "items": [
+  {
+   "id": "628f409b232b796f",
+   "title": "The Elevate Africa Fellowship 2027 (Cohort III) for mid-career professionals.",
+   "url": "https://www.opportunitiesforafricans.com/the-elevate-africa-fellowship-2027-cohort-iii-for-mid-career-professionals",
+   "source": "Opportunities for Africans",
+   "org": "Opportunities for Africans",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": "فرد",
+   "restricted_to": null,
+   "age_limit": 45,
+   "min_age": 30,
+   "region_hint": "africa",
+   "published": "2026-12-11",
+   "deadline": "2027-01-03",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Application Deadline: 3 January 2027 Applications are now open for the 2027 Elevate Africa Fellowship. The Elevate Africa Fellowship is a 9-month pan-African leadership development programme designed for experienced professionals… The post The Elevate Africa Fellowship 2027 (Cohort III) for mid-career professionals. appeared first on Opportunities For Africans .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-11",
+   "first_seen": "2026-12-11 17:29",
+   "is_new": true,
+   "escalatable": true
+  }
+ ]
 }
