@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-11T19:36:25Z",
+ "updated_at": "2026-12-11T22:22:25Z",
  "count": 193,
- "new_count": 1,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -503,8 +503,9 @@
    "link_code": 200,
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 19:36",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "منحة دراسية لجنوب أفريقيين فقط: مواطن ببطاقة هوية جنوب أفريقية + السن 16–20 + أول بكالوريوس"
   },
   {
    "id": "762c70db497f9354",
@@ -6419,5 +6420,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 16
+ "escalatable_count": 15
 }

@@ -1,14 +1,10 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-11 19:36 UTC
+- الوقت: 2026-12-11 22:22 UTC
 - إجمالي الفرص المتاحة: **193**
-- جديد في التشغيل ده: **1**
+- جديد في التشغيل ده: **0**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
-
-## كل الجديد
-
-- [The Sasria Bursary Scheme 2027 for young South Africans (Fully Funded)](https://www.opportunitiesforafricans.com/the-sasria-bursary-scheme-2027) — Opportunities for Africans — منحة دراسية — أفريقيا (متوسطة) — آخر موعد: 2026-12-18
 
 ## أقرب مواعيد تقديم
 
