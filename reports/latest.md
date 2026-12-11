@@ -1,15 +1,14 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-10 21:52 UTC
-- إجمالي الفرص المتاحة: **164**
-- جديد في التشغيل ده: **2**
-- مصادر اتقرأت: 17/17
+- الوقت: 2026-12-11 00:52 UTC
+- إجمالي الفرص المتاحة: **165**
+- جديد في التشغيل ده: **1**
+- مصادر اتقرأت: 16/17 (فشل: AfriLabs)
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
 ## كل الجديد
 
-- [10 Scholarship Opportunities Currently Open – December 10, 2026](https://opportunitydesk.org/2026/12/10/10-scholarship-opportunities-currently-open-december-10-2026) — Opportunity Desk — منحة دراسية — أفريقيا (منخفضة)
-- [6 Grants to Explore for Press Freedom and Journalist Safety in the Philippines](https://www2.fundsforngos.org/articles-searching-grants-and-donors/6-grants-to-explore-for-press-freedom-and-journalist-safety-in-the-philippines) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
+- [7 Access-to-Justice Projects Nigerian NGOs Can Pitch to Human Rights Funders](https://www2.fundsforngos.org/cat/7-access-to-justice-projects-nigerian-ngos-can-pitch-to-human-rights-funders) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
 
 ## أقرب مواعيد تقديم
 

@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-10T21:52:01Z",
- "count": 164,
+ "updated_at": "2026-12-11T00:52:58Z",
+ "count": 165,
  "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
@@ -2362,6 +2362,39 @@
    "escalatable": true
   },
   {
+   "id": "26050128708659ef",
+   "title": "7 Access-to-Justice Projects Nigerian NGOs Can Pitch to Human Rights Funders",
+   "url": "https://www2.fundsforngos.org/cat/7-access-to-justice-projects-nigerian-ngos-can-pitch-to-human-rights-funders",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-11",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا"
+   ],
+   "summary": "Nigerian NGOs focused on human rights and access to justice have a range of impactful projects they can pitch to international and local funders. Recent funding trends and identified justice sector gaps in Nigeria highlight specific areas where support is not only welcomed but actively sought. This article outlines seven distinct project ideas that align... [Read More] The post 7 Access-to-Justice Projects Nigerian NGOs Can Pitch to Human Rights Funders first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-11",
+   "first_seen": "2026-12-11 00:52",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
    "id": "c4ccae1e15587b55",
    "title": "6 Grants to Explore for Press Freedom and Journalist Safety in the Philippines",
    "url": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/6-grants-to-explore-for-press-freedom-and-journalist-safety-in-the-philippines",
@@ -2391,7 +2424,7 @@
    "link_code": 403,
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 21:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2426,7 +2459,7 @@
    "link_code": 200,
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 21:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {

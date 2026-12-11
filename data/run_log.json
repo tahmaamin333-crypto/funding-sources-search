@@ -1,6 +1,18 @@
 {
  "runs": [
   {
+   "at": "2026-12-11T00:52:58Z",
+   "items_total": 165,
+   "new": 1,
+   "sources_ok": 16,
+   "sources_failed": [
+    "AfriLabs"
+   ],
+   "dropped_dead_links": 0,
+   "dropped_unverified": 0,
+   "duration_s": 115.0
+  },
+  {
    "at": "2026-12-10T21:52:01Z",
    "items_total": 164,
    "new": 2,
