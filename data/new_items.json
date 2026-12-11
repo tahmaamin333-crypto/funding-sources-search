@@ -1,5 +1,40 @@
 {
- "updated_at": "2026-12-11T00:52:58Z",
- "count": 0,
- "items": []
+ "updated_at": "2026-12-11T03:53:04Z",
+ "count": 1,
+ "items": [
+  {
+   "id": "3ddd1ed6c73910ef",
+   "title": "TechLeaders: Critical Emerging Technologies Exchange 2027 (Fully-funded)",
+   "url": "https://opportunitydesk.org/2026/12/11/techleaders-critical-emerging-technologies-exchange-2027",
+   "source": "Opportunity Desk",
+   "org": "Opportunity Desk",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": "فرد",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-11",
+   "deadline": "2027-02-02",
+   "tags": [
+    "تكنولوجيا",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Deadline: February 2, 2027 Applications are open for the TechLeaders: Critical Emerging Technologies Exchange 2027. The TechLeaders: Critical Emerging Technologies Exchange (TechLeaders) is a professional development exchange program for emerging tech professionals from eligible countries across Sub-Saharan Africa, East Asia, and the Pacific, Europe and Eurasia, the Middle East and North Africa, South and Central Asia, and [...]",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-11",
+   "first_seen": "2026-12-11 03:53",
+   "is_new": true,
+   "escalatable": true
+  }
+ ]
 }

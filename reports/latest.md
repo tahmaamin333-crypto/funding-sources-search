@@ -1,14 +1,22 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-11 00:52 UTC
-- إجمالي الفرص المتاحة: **165**
-- جديد في التشغيل ده: **1**
-- مصادر اتقرأت: 16/17 (فشل: AfriLabs)
+- الوقت: 2026-12-11 03:53 UTC
+- إجمالي الفرص المتاحة: **169**
+- جديد في التشغيل ده: **4**
+- مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
+
+## جديد مناسب لك
+
+- [Institute for International and Comparative Law in Africa (ICLA) Postdoctoral Research Fellowship 2027](https://opportunitydesk.org/2026/12/11/icla-postdoctoral-research-fellowship-2027) — Opportunity Desk — زمالة — أفريقيا — آخر موعد: 2026-12-31
+- [6 Housing Rights Projects South African NGOs Can Pitch to Foundations](https://www2.fundsforngos.org/articles-searching-grants-and-donors/6-housing-rights-projects-south-african-ngos-can-pitch-to-foundations) — FundsforNGOs (2) — فرصة تمويل — أفريقيا
 
 ## كل الجديد
 
-- [7 Access-to-Justice Projects Nigerian NGOs Can Pitch to Human Rights Funders](https://www2.fundsforngos.org/cat/7-access-to-justice-projects-nigerian-ngos-can-pitch-to-human-rights-funders) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
+- [Institute for International and Comparative Law in Africa (ICLA) Postdoctoral Research Fellowship 2027](https://opportunitydesk.org/2026/12/11/icla-postdoctoral-research-fellowship-2027) — Opportunity Desk — زمالة — أفريقيا (عالية) — آخر موعد: 2026-12-31
+- [6 Housing Rights Projects South African NGOs Can Pitch to Foundations](https://www2.fundsforngos.org/articles-searching-grants-and-donors/6-housing-rights-projects-south-african-ngos-can-pitch-to-foundations) — FundsforNGOs (2) — فرصة تمويل — أفريقيا (عالية)
+- [TechLeaders: Critical Emerging Technologies Exchange 2027 (Fully-funded)](https://opportunitydesk.org/2026/12/11/techleaders-critical-emerging-technologies-exchange-2027) — Opportunity Desk — منحة تمويل — أفريقيا (متوسطة) — آخر موعد: 2027-02-02
+- [7 Access-to-Justice Projects Nigerian NGOs Can Pitch to Human Rights Funders](https://www2.fundsforngos.org/articles-searching-grants-and-donors/7-access-to-justice-projects-nigerian-ngos-can-pitch-to-human-rights-funders) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
 
 ## أقرب مواعيد تقديم
 

@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-11T00:52:58Z",
- "count": 165,
- "new_count": 0,
+ "updated_at": "2026-12-11T03:53:04Z",
+ "count": 169,
+ "new_count": 1,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -703,6 +703,40 @@
    "verified_at": "2026-12-09",
    "first_seen": "2026-12-09 06:45",
    "is_new": false,
+   "escalatable": false
+  },
+  {
+   "id": "dc85ca227b9144e7",
+   "title": "Institute for International and Comparative Law in Africa (ICLA) Postdoctoral Research Fellowship 2027",
+   "url": "https://opportunitydesk.org/2026/12/11/icla-postdoctoral-research-fellowship-2027",
+   "source": "Opportunity Desk",
+   "org": "Opportunity Desk",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-11",
+   "deadline": "2026-12-31",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Deadline: December 31, 2026 Applications are open for the Institute for International and Comparative Law in Africa (ICLA) Postdoctoral Research Fellowship 2027. The Institute for International and Comparative Law in Africa (ICLA) in the Faculty of Law at the University of Pretoria invites applications from suitably qualified candidates for a postdoctoral research fellowship under the [...]",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-11",
+   "first_seen": "2026-12-11 03:53",
+   "is_new": true,
    "escalatable": false
   },
   {
@@ -1900,6 +1934,40 @@
    "escalatable": false
   },
   {
+   "id": "3ddd1ed6c73910ef",
+   "title": "TechLeaders: Critical Emerging Technologies Exchange 2027 (Fully-funded)",
+   "url": "https://opportunitydesk.org/2026/12/11/techleaders-critical-emerging-technologies-exchange-2027",
+   "source": "Opportunity Desk",
+   "org": "Opportunity Desk",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": "فرد",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-11",
+   "deadline": "2027-02-02",
+   "tags": [
+    "تكنولوجيا",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Deadline: February 2, 2027 Applications are open for the TechLeaders: Critical Emerging Technologies Exchange 2027. The TechLeaders: Critical Emerging Technologies Exchange (TechLeaders) is a professional development exchange program for emerging tech professionals from eligible countries across Sub-Saharan Africa, East Asia, and the Pacific, Europe and Eurasia, the Middle East and North Africa, South and Central Asia, and [...]",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-11",
+   "first_seen": "2026-12-11 03:53",
+   "is_new": true,
+   "escalatable": true
+  },
+  {
    "id": "0c20eb1dc7d7318a",
    "title": "IJ4EU Grants for Cross-Border Investigative Journalism in Europe",
    "url": "https://www.fundsforngos.org/how-to-apply/ij4eu-grants-for-cross-border-investigative-journalism-in-europe",
@@ -2362,6 +2430,72 @@
    "escalatable": true
   },
   {
+   "id": "26ac977fcef77473",
+   "title": "6 Housing Rights Projects South African NGOs Can Pitch to Foundations",
+   "url": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/6-housing-rights-projects-south-african-ngos-can-pitch-to-foundations",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-11",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا"
+   ],
+   "summary": "South African NGOs focused on housing rights have a critical role to play in addressing the nation’s ongoing housing challenges. From informal settlement upgrading to legal defense for tenants, there are numerous avenues for impactful work. Foundations and grant-making bodies often seek to support projects that demonstrate clear objectives, community engagement, and a tangible impact... [Read More] The post 6 Housing Rights Projects South African NGOs Can Pitch to Foundations first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-11",
+   "first_seen": "2026-12-11 03:53",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
+   "id": "c42034a3af9c2e18",
+   "title": "7 Access-to-Justice Projects Nigerian NGOs Can Pitch to Human Rights Funders",
+   "url": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/7-access-to-justice-projects-nigerian-ngos-can-pitch-to-human-rights-funders",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-11",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا"
+   ],
+   "summary": "Nigerian NGOs focused on human rights and access to justice have a range of impactful projects they can pitch to international and local funders. Recent funding trends and identified justice sector gaps in Nigeria highlight specific areas where support is not only welcomed but actively sought. This article outlines seven distinct project ideas that align... [Read More] The post 7 Access-to-Justice Projects Nigerian NGOs Can Pitch to Human Rights Funders first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-11",
+   "first_seen": "2026-12-11 03:53",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
    "id": "26050128708659ef",
    "title": "7 Access-to-Justice Projects Nigerian NGOs Can Pitch to Human Rights Funders",
    "url": "https://www2.fundsforngos.org/cat/7-access-to-justice-projects-nigerian-ngos-can-pitch-to-human-rights-funders",
@@ -2391,8 +2525,9 @@
    "link_code": 403,
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 00:52",
-   "is_new": true,
-   "escalatable": false
+   "is_new": false,
+   "escalatable": false,
+   "duplicate_of": "c42034a3af9c2e18"
   },
   {
    "id": "c4ccae1e15587b55",
@@ -5474,5 +5609,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 15
+ "escalatable_count": 16
 }
