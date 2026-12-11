@@ -1,18 +1,14 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-11 17:29 UTC
-- إجمالي الفرص المتاحة: **192**
+- الوقت: 2026-12-11 19:36 UTC
+- إجمالي الفرص المتاحة: **193**
 - جديد في التشغيل ده: **1**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
-## جديد مناسب لك
-
-- [The Elevate Africa Fellowship 2027 (Cohort III) for mid-career professionals.](https://www.opportunitiesforafricans.com/the-elevate-africa-fellowship-2027-cohort-iii-for-mid-career-professionals) — Opportunities for Africans — زمالة — أفريقيا — آخر موعد: 2027-01-03 — شرط سن: أقصى 45 سنة
-
 ## كل الجديد
 
-- [The Elevate Africa Fellowship 2027 (Cohort III) for mid-career professionals.](https://www.opportunitiesforafricans.com/the-elevate-africa-fellowship-2027-cohort-iii-for-mid-career-professionals) — Opportunities for Africans — زمالة — أفريقيا (عالية) — آخر موعد: 2027-01-03
+- [The Sasria Bursary Scheme 2027 for young South Africans (Fully Funded)](https://www.opportunitiesforafricans.com/the-sasria-bursary-scheme-2027) — Opportunities for Africans — منحة دراسية — أفريقيا (متوسطة) — آخر موعد: 2026-12-18
 
 ## أقرب مواعيد تقديم
 
@@ -30,4 +26,4 @@
 - 2026-12-15 — [QNX Global Hackathon](https://qnx.devpost.com) — Devpost hackathons
 - 2026-12-17 — [WIPO Young Experts Program (YEP) 2027 (Funded)](https://opportunitydesk.org/2026/12/07/wipo-young-experts-program-2027) — Opportunity Desk
 - 2026-12-17 — [GSMA Innovation Fund for AI-Enabled Financial Health 2027 (up to £250,000)](https://opportunitydesk.org/2026/11/25/gsma-innovation-fund-for-ai-enabled-financial-health-2027) — Opportunity Desk - Grants
-- 2026-12-18 — [Aspire Coronation Trust Foundation Grant Cycle 2027](https://opportunitydesk.org/2026/12/02/aspire-coronation-trust-foundation-grant-cycle-2027) — Opportunity Desk - Grants
+- 2026-12-18 — [The Sasria Bursary Scheme 2027 for young South Africans (Fully Funded)](https://www.opportunitiesforafricans.com/the-sasria-bursary-scheme-2027) — Opportunities for Africans

@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-11T17:29:25Z",
- "count": 192,
+ "updated_at": "2026-12-11T19:36:25Z",
+ "count": 193,
  "new_count": 1,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
@@ -472,6 +472,39 @@
    "is_new": false,
    "escalatable": false,
    "blocked_reason": "محتاجة كيان: شركة خاصة مسجلة بإيرادات تجارية — اتنقلت لتاب «محتاجة كيان»"
+  },
+  {
+   "id": "afca35ab4b0c4738",
+   "title": "The Sasria Bursary Scheme 2027 for young South Africans (Fully Funded)",
+   "url": "https://www.opportunitiesforafricans.com/the-sasria-bursary-scheme-2027",
+   "source": "Opportunities for Africans",
+   "org": "Opportunities for Africans",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-11",
+   "deadline": "2026-12-18",
+   "tags": [
+    "تمويل",
+    "تعليم"
+   ],
+   "summary": "Application Deadline: 18 December 2026 at 23:59 Applications are now open for the 2027 Sasria Bursary Scheme. The bursary is aimed at young students who meet the programme’s academic, age… The post The Sasria Bursary Scheme 2027 for young South Africans (Fully Funded) appeared first on Opportunities For Africans .",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-11",
+   "first_seen": "2026-12-11 19:36",
+   "is_new": true,
+   "escalatable": true
   },
   {
    "id": "762c70db497f9354",
@@ -974,8 +1007,9 @@
    "link_code": 200,
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 17:29",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "duplicate_of": "2296d55fab50eee4"
   },
   {
    "id": "2296d55fab50eee4",
