@@ -31,7 +31,7 @@ jobs:
       - name: حارس الجدولة (هل البيانات قديمة؟)
         id: guard
         env:
-          STALE_MINUTES: '165'
+          STALE_MINUTES: '120'
           FORCE: ${{ inputs.force }}
         run: python3 scripts/should_run.py
 
