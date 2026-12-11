@@ -2,9 +2,16 @@ name: البحث عن مصادر تمويل
 
 on:
   schedule:
-    # كل ٣ ساعات (توقيت UTC). جيت هاب بيأخر أحيانًا دقايق في وقت الزحمة.
-    - cron: '0 */3 * * *'
+    # محاولة كل ربع ساعة. الخطوة الأولى (حارس الجدولة) بتتأكد إن البيانات
+    # قديمة قبل ما تشغّل البحث، فالبحث الفعلي بيحصل كل ~٣ ساعات، وأي موعد
+    # فوّته جيت هاب بيتعوّض في أول محاولة بعد ما البيانات تعدّي الحد.
+    - cron: '*/15 * * * *'
   workflow_dispatch:
+    inputs:
+      force:
+        description: 'تشغيل حتى لو البيانات حديثة'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -21,19 +28,29 @@ jobs:
       - name: تحميل الريبو
         uses: actions/checkout@v4
 
+      - name: حارس الجدولة (هل البيانات قديمة؟)
+        id: guard
+        env:
+          STALE_MINUTES: '165'
+          FORCE: ${{ inputs.force }}
+        run: python3 scripts/should_run.py
+
       - name: تجهيز بايثون
+        if: steps.guard.outputs.run == 'true'
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
       - name: تشغيل البحث
+        if: steps.guard.outputs.run == 'true'
         run: python scripts/funding_search.py
 
       - name: فلتر التصعيد (فرص مقصورة على دول تانية متتصعدش)
+        if: steps.guard.outputs.run == 'true'
         run: python scripts/filter_escalation.py
 
       - name: إشعار تليجرام (اختياري)
-        if: always()
+        if: steps.guard.outputs.run == 'true'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -43,6 +60,7 @@ jobs:
           fi
 
       - name: حفظ النتائج في الريبو
+        if: steps.guard.outputs.run == 'true'
         run: |
           git config user.name "funding-search-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
