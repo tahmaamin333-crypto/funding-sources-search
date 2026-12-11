@@ -1,29 +1,28 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-11 06:54 UTC
-- إجمالي الفرص المتاحة: **180**
-- جديد في التشغيل ده: **11**
-- مصادر اتقرأت: 16/17 (فشل: AfriLabs)
+- الوقت: 2026-12-11 08:55 UTC
+- إجمالي الفرص المتاحة: **189**
+- جديد في التشغيل ده: **9**
+- مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
 ## جديد مناسب لك
 
-- [Apply for DHET-Funded Scholarship Programme (South Africa)](https://www2.fundsforngos.org/fellowships/apply-for-dhet-funded-scholarship-programme-south-africa) — FundsforNGOs (2) — منحة دراسية — أفريقيا — آخر موعد: 2027-01-08
-- [Call for Proposals: Implementation of ADA’s Country and Regional Strategies in Armenia, Ethiopia, Uganda and Sub-Saharan Africa](https://www2.fundsforngos.org/fellowships/call-for-proposals-implementation-of-adas-country-and-regional-strategies-in-armenia-ethiopia-uganda-and-sub-saharan-africa) — FundsforNGOs (2) — فرصة تمويل — أفريقيا
+- [Open Call: European and International Governance Programme 2027–2028 (South Africa)](https://www2.fundsforngos.org/individuals/open-call-european-and-international-governance-programme-2027-2028-south-africa) — FundsforNGOs (2) — برنامج تدريب — أفريقيا — آخر موعد: 2026-12-20
+- [The Acumen Green RISE Africa (Resilient Impact through Sustainable Entrepreneurship) Fellowship West Africa Fellowship 2027 for green Entrepreneurs (Fully Funded)](https://www.opportunitiesforafricans.com/the-acumen-green-rise-africa-resilient-impact-through-sustainable-entrepreneurship-fellowship-west-africa-fellowship-2027) — Opportunities for Africans — زمالة — أفريقيا — آخر موعد: 2026-12-22
+- [NOFO: Cultural Cooperation between the Netherlands and South Africa Project](https://www2.fundsforngos.org/fellowships/nofo-cultural-cooperation-between-the-netherlands-and-south-africa-project) — FundsforNGOs (2) — فرصة تمويل — أفريقيا
 
 ## كل الجديد
 
-- [Apply for DHET-Funded Scholarship Programme (South Africa)](https://www2.fundsforngos.org/fellowships/apply-for-dhet-funded-scholarship-programme-south-africa) — FundsforNGOs (2) — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-01-08
-- [Call for Proposals: Implementation of ADA’s Country and Regional Strategies in Armenia, Ethiopia, Uganda and Sub-Saharan Africa](https://www2.fundsforngos.org/fellowships/call-for-proposals-implementation-of-adas-country-and-regional-strategies-in-armenia-ethiopia-uganda-and-sub-saharan-africa) — FundsforNGOs (2) — فرصة تمويل — أفريقيا (عالية)
-- [Apply Now: Chips JU Funding in Quantum Chip Enabling Technologies (Denmark)](https://www2.fundsforngos.org/fellowships/apply-now-chips-ju-funding-in-quantum-chip-enabling-technologies-denmark) — FundsforNGOs (2) — منحة تمويل — عالمي (متوسطة)
-- [Open Call: Flourish First Nations Fashion and Textiles Fund (Australia)](https://www2.fundsforngos.org/innovation/open-call-flourish-first-nations-fashion-and-textiles-fund-australia) — FundsforNGOs (2) — منحة تمويل — دولة: أستراليا (منخفضة) — آخر موعد: 2027-02-02
-- [International Transport Forum Young Researcher Award 2027 (EUR 5,000 prize)](https://opportunitydesk.org/2026/12/11/international-transport-forum-young-researcher-award-2027) — Opportunity Desk — جائزة — عالمي (منخفضة) — آخر موعد: 2027-03-01
-- [Applications Invited for Chips JU Quantum Chip Development Initiative (Denmark)](https://www2.fundsforngos.org/innovation/applications-invited-for-chips-ju-quantum-chip-development-initiative-denmark) — FundsforNGOs (2) — فرصة تمويل — دولة: الدنمارك (منخفضة) — آخر موعد: 2027-03-31
-- [Open Call: MRC Impact Acceleration Awards (United Kingdom)](https://www2.fundsforngos.org/fellowships/open-call-mrc-impact-acceleration-awards-united-kingdom) — FundsforNGOs (2) — جائزة — دولة: بريطانيا (منخفضة)
-- [Submit Applications: Disability Smart Impact Awards for Technology](https://www2.fundsforngos.org/fellowships/submit-applications-disability-smart-impact-awards-for-technology) — FundsforNGOs (2) — جائزة — عالمي (منخفضة)
-- [CFAs: Disability Smart Impact Award Global Disability Inclusion](https://www2.fundsforngos.org/fellowships/cfas-disability-smart-impact-award-global-disability-inclusion) — FundsforNGOs (2) — جائزة — عالمي (منخفضة)
-- [Trade Up Environmental Enterprise Growth (United Kingdom)](https://www2.fundsforngos.org/individuals/trade-up-environmental-enterprise-growth-united-kingdom) — FundsforNGOs (2) — فرصة تمويل — دولة: بريطانيا (منخفضة) — آخر موعد: 2027-01-29
-- [Scale Up Environmental Enterprise Growth Grant (United Kingdom)](https://www2.fundsforngos.org/individuals/scale-up-environmental-enterprise-growth-grant-united-kingdom) — FundsforNGOs (2) — منحة تمويل — دولة: بريطانيا (منخفضة) — آخر موعد: 2027-01-29
+- [Open Call: European and International Governance Programme 2027–2028 (South Africa)](https://www2.fundsforngos.org/individuals/open-call-european-and-international-governance-programme-2027-2028-south-africa) — FundsforNGOs (2) — برنامج تدريب — أفريقيا (عالية) — آخر موعد: 2026-12-20
+- [The Acumen Green RISE Africa (Resilient Impact through Sustainable Entrepreneurship) Fellowship West Africa Fellowship 2027 for green Entrepreneurs (Fully Funded)](https://www.opportunitiesforafricans.com/the-acumen-green-rise-africa-resilient-impact-through-sustainable-entrepreneurship-fellowship-west-africa-fellowship-2027) — Opportunities for Africans — زمالة — أفريقيا (عالية) — آخر موعد: 2026-12-22
+- [NOFO: Cultural Cooperation between the Netherlands and South Africa Project](https://www2.fundsforngos.org/fellowships/nofo-cultural-cooperation-between-the-netherlands-and-south-africa-project) — FundsforNGOs (2) — فرصة تمويل — أفريقيا (عالية)
+- [Applications Open for OpenAI Nonprofit AI Engineering Fellowship](https://www2.fundsforngos.org/fellowships/applications-open-for-openai-nonprofit-ai-engineering-fellowship) — FundsforNGOs (2) — زمالة — عالمي (متوسطة) — آخر موعد: 2027-01-06
+- [Call for Proposals: Anticipate the Local Impact of Geopolitical, Demographic and Technological Changes (Italy)](https://www2.fundsforngos.org/fellowships/call-for-proposals-anticipate-the-local-impact-of-geopolitical-demographic-and-technological-changes-italy) — FundsforNGOs (2) — فرصة تمويل — عالمي (منخفضة) — آخر موعد: 2027-03-01
+- [UKRI Engineering Biology Programme: Mission Hubs Funding Opportunity](https://www2.fundsforngos.org/fellowships/ukri-engineering-biology-programme-mission-hubs-funding-opportunity) — FundsforNGOs (2) — منحة تمويل — دولة: بريطانيا (منخفضة) — آخر موعد: 2027-03-16
+- [7 Questions to Ask Before Applying for an International Human Rights Grant](https://www2.fundsforngos.org/cat/7-questions-to-ask-before-applying-for-an-international-human-rights-grant) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
+- [Open Call: Climate-Resilient Agriculture and Genomics Research (Ghana)](https://www2.fundsforngos.org/fellowships/open-call-climate-resilient-agriculture-and-genomics-research-ghana) — FundsforNGOs (2) — فرصة تمويل — دولة: غانا (منخفضة)
+- [Request for Proposals: Entrepreneurship and Skills Referral Portal in Malawi](https://www2.fundsforngos.org/fellowships/request-for-proposals-entrepreneurship-and-skills-referral-portal-in-malawi) — FundsforNGOs (2) — فرصة تمويل — عالمي (منخفضة) — آخر موعد: 2027-01-15
 
 ## أقرب مواعيد تقديم
 

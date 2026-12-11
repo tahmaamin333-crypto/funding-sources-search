@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-11T06:54:06Z",
- "count": 180,
- "new_count": 0,
+ "updated_at": "2026-12-11T08:55:17Z",
+ "count": 189,
+ "new_count": 3,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -573,6 +573,74 @@
    "duplicate_of": "762c70db497f9354"
   },
   {
+   "id": "ee6c4e1196f8989c",
+   "title": "Open Call: European and International Governance Programme 2027–2028 (South Africa)",
+   "url": "https://www2.fundsforngos.org/individuals/open-call-european-and-international-governance-programme-2027-2028-south-africa",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "برنامج تدريب",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-11",
+   "deadline": "2026-12-20",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "The University of Geneva, in collaboration with the United Nations Office at Geneva, invites South African nationals to apply for the Master of Advanced Studies in European and International Governance (MEIG Programme) for the 2027/2028 academic year. Scholarships are available for applicants from Official Development Assistance (ODA) recipient countries, including South Africa, who demonstrate financial need. The application deadline for scholarships is 20 December 2026. The post Open Call: European and International Governance Programme 2027–2028 (South Africa) first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-11",
+   "first_seen": "2026-12-11 08:55",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
+   "id": "55cf07f6a3463ebf",
+   "title": "The Acumen Green RISE Africa (Resilient Impact through Sustainable Entrepreneurship) Fellowship West Africa Fellowship 2027 for green Entrepreneurs (Fully Funded)",
+   "url": "https://www.opportunitiesforafricans.com/the-acumen-green-rise-africa-resilient-impact-through-sustainable-entrepreneurship-fellowship-west-africa-fellowship-2027",
+   "source": "Opportunities for Africans",
+   "org": "Opportunities for Africans",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": "فرد",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-11",
+   "deadline": "2026-12-22",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Application Deadline: December 22nd, 2026 Applications are now open for the 2027 Acumen Green RISE West Africa Fellowship. The Green RISE Africa (Resilient Impact through Sustainable Entrepreneurship) Fellowship delivered by… The post The Acumen Green RISE Africa (Resilient Impact through Sustainable Entrepreneurship) Fellowship West Africa Fellowship 2027 for green Entrepreneurs (Fully Funded) appeared first on Opportunities For Africans .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-11",
+   "first_seen": "2026-12-11 08:55",
+   "is_new": true,
+   "escalatable": true
+  },
+  {
    "id": "41e560f0760a1202",
    "title": "Acumen Academy — East Africa Fellowship for Climate-Focused Enterprises",
    "url": "https://www.terravivagrants.org/east-africa-fellowship-for-climate-focused-enterprises",
@@ -977,6 +1045,40 @@
    "escalatable": false
   },
   {
+   "id": "703cbd33e82742a8",
+   "title": "Applications Open for OpenAI Nonprofit AI Engineering Fellowship",
+   "url": "https://www2.fundsforngos.org/fellowships/applications-open-for-openai-nonprofit-ai-engineering-fellowship",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-11",
+   "deadline": "2027-01-06",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "جغرافيا"
+   ],
+   "summary": "The OpenAI Foundation Fellowship offers a unique, two-year paid opportunity for software engineers with applied AI skills to work with leading nonprofits worldwide. As a Fellow, you'll be a full-time employee of a nonprofit, leveraging your technical skills to advance the organization's mission and impact. The application period opens on 3 December 2026 and closes on 6 January 2027, giving interested candidates ample time to apply. The post Applications Open for OpenAI Nonprofit AI Engineering Fellowship first appeared on fundsforNGOs .",
+   "score": 7,
+   "priority": "متوسطة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-11",
+   "first_seen": "2026-12-11 08:55",
+   "is_new": true,
+   "escalatable": true
+  },
+  {
    "id": "c624d5a7e0fe3176",
    "title": "Applications Invited for Eva West Memorial Scholarship Fund (Australia)",
    "url": "https://www2.fundsforngos.org/fellowships/applications-invited-for-eva-west-memorial-scholarship-fund-australia",
@@ -1207,7 +1309,7 @@
    "link_code": 403,
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 06:54",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -1411,6 +1513,39 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
+   "escalatable": true
+  },
+  {
+   "id": "ae25ccd62734bee7",
+   "title": "Request for Proposals: Entrepreneurship and Skills Referral Portal in Malawi",
+   "url": "https://www2.fundsforngos.org/fellowships/request-for-proposals-entrepreneurship-and-skills-referral-portal-in-malawi",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-11",
+   "deadline": "2027-01-15",
+   "tags": [
+    "تمويل",
+    "تعليم"
+   ],
+   "summary": "The United Nations Development Programme (UNDP) in Malawi is seeking proposals from qualified organizations or consortia to develop and manage an Entrepreneurship and Skills Referral Portal. This initiative is part of the CATALYZE Malawi Programme and builds on the Zantchito Skills for Jobs Programme funded by the European Union. The portal aims to connect entrepreneurs, micro, small, and medium-sized enterprises (MSMEs), and graduates from Technical, Entrepreneurial, and Vocational Education and Training (TEVET) programs with critical business development services. The deadline for submissions is 15 January 2027, at 17:00 Malawi time. The post Request for Proposals: Entrepreneurship and Ski",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-11",
+   "first_seen": "2026-12-11 08:55",
+   "is_new": true,
    "escalatable": true
   },
   {
@@ -1837,7 +1972,7 @@
    "link_code": 403,
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 06:54",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -1870,7 +2005,7 @@
    "link_code": 403,
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 06:54",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2065,7 +2200,7 @@
    "link_code": 403,
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 06:54",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2331,6 +2466,40 @@
    "escalatable": false
   },
   {
+   "id": "512217c31319d25c",
+   "title": "Call for Proposals: Anticipate the Local Impact of Geopolitical, Demographic and Technological Changes (Italy)",
+   "url": "https://www2.fundsforngos.org/fellowships/call-for-proposals-anticipate-the-local-impact-of-geopolitical-demographic-and-technological-changes-italy",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-11",
+   "deadline": "2027-03-01",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "The \"Bando per l’Anticipazione degli Effetti sui Territori delle Trasformazioni Geopolitiche, Demografiche e Tecnologiche\" is an initiative by the Fondazione Compagnia di San Paolo. This opportunity seeks to foster multidisciplinary collaborations to address and anticipate the impacts of global transformations on local territories. It invites applications from eligible non-profit entities in Italy and abroad, organized in partnerships. The deadline for submission is 1 March 2027. The post Call for Proposals: Anticipate the Local Impact of Geopolitical, Demographic and Technological Changes (Italy) first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-11",
+   "first_seen": "2026-12-11 08:55",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
    "id": "86f44e27ffdd0d61",
    "title": "International Transport Forum Young Researcher Award 2027 (EUR 5,000 prize)",
    "url": "https://opportunitydesk.org/2026/12/11/international-transport-forum-young-researcher-award-2027",
@@ -2360,7 +2529,7 @@
    "link_code": 200,
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 06:54",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2496,6 +2665,39 @@
    "escalatable": true
   },
   {
+   "id": "3b915cd066fb043a",
+   "title": "UKRI Engineering Biology Programme: Mission Hubs Funding Opportunity",
+   "url": "https://www2.fundsforngos.org/fellowships/ukri-engineering-biology-programme-mission-hubs-funding-opportunity",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دولة: بريطانيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-11",
+   "deadline": "2027-03-16",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "The UK Research and Innovation (UKRI) is inviting applications for its Engineering Biology Programme: Mission Hubs. This grant opportunity supports flagship applied research and innovation aimed at using engineering biology to tackle major industrial and societal challenges. The funding opportunity opens on 8 December 2026, with a submission deadline of 16 March 2027. Successful projects can receive up to £15 million, covering 80% of the full economic cost. The post UKRI Engineering Biology Programme: Mission Hubs Funding Opportunity first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-11",
+   "first_seen": "2026-12-11 08:55",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
    "id": "b89169fc93d88e65",
    "title": "Applications Invited for Chips JU Quantum Chip Development Initiative (Denmark)",
    "url": "https://www2.fundsforngos.org/innovation/applications-invited-for-chips-ju-quantum-chip-development-initiative-denmark",
@@ -2525,7 +2727,7 @@
    "link_code": 403,
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 06:54",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2632,6 +2834,106 @@
    "escalatable": true
   },
   {
+   "id": "1b1007d9ed03df81",
+   "title": "7 Questions to Ask Before Applying for an International Human Rights Grant",
+   "url": "https://www2.fundsforngos.org/cat/7-questions-to-ask-before-applying-for-an-international-human-rights-grant",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-11",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا"
+   ],
+   "summary": "Navigating the landscape of international human rights grants can be a daunting yet rewarding endeavor for grassroots organizations. These grants offer vital resources to fuel impactful work, but the application process itself requires careful consideration and strategic planning. To maximize your chances of success and ensure your project is a strong fit, asking the right... [Read More] The post 7 Questions to Ask Before Applying for an International Human Rights Grant first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-11",
+   "first_seen": "2026-12-11 08:55",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
+   "id": "312c6005b2d1cb25",
+   "title": "NOFO: Cultural Cooperation between the Netherlands and South Africa Project",
+   "url": "https://www2.fundsforngos.org/fellowships/nofo-cultural-cooperation-between-the-netherlands-and-south-africa-project",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-11",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "The Netherlands offers funding for cultural projects that foster collaboration between Dutch and South African partners. This initiative supports projects addressing democratization, colonial legacy, climate awareness, gender and LGBTIQIA+ rights, and contributes to the Sustainable Development Goals. Applications are open until 20 January 2027 for projects starting between 1 March 2027 and 28 February 2028. The post NOFO: Cultural Cooperation between the Netherlands and South Africa Project first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-11",
+   "first_seen": "2026-12-11 08:55",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
+   "id": "d26e4aed21b3bf23",
+   "title": "Open Call: Climate-Resilient Agriculture and Genomics Research (Ghana)",
+   "url": "https://www2.fundsforngos.org/fellowships/open-call-climate-resilient-agriculture-and-genomics-research-ghana",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دولة: غانا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-11",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "The Ghana National Research Fund (GNRF) announces the 2026 Research and Innovation Grant focused on Climate-Resilient Agriculture and Genomics for Biodiversity Conservation. This opportunity seeks interdisciplinary research proposals that address critical national challenges in agriculture and genomics. Applications must be submitted by 20 January 2027. The post Open Call: Climate-Resilient Agriculture and Genomics Research (Ghana) first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-11",
+   "first_seen": "2026-12-11 08:55",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
    "id": "62f9a1824de2f6eb",
    "title": "Open Call: MRC Impact Acceleration Awards (United Kingdom)",
    "url": "https://www2.fundsforngos.org/fellowships/open-call-mrc-impact-acceleration-awards-united-kingdom",
@@ -2661,7 +2963,7 @@
    "link_code": 403,
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 06:54",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2695,7 +2997,7 @@
    "link_code": 403,
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 06:54",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2729,7 +3031,7 @@
    "link_code": 403,
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 06:54",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2762,7 +3064,7 @@
    "link_code": 403,
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 06:54",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2796,7 +3098,7 @@
    "link_code": 403,
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 06:54",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -5979,5 +6281,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 15
+ "escalatable_count": 18
 }
