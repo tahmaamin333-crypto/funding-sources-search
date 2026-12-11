@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-11T08:55:17Z",
- "count": 189,
- "new_count": 3,
+ "updated_at": "2026-12-11T12:57:26Z",
+ "count": 191,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -603,7 +603,7 @@
    "link_code": 403,
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 08:55",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -637,8 +637,9 @@
    "link_code": 200,
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 08:55",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "مقصورة على غرب أفريقيا (نيجيريا/غانا/ليبيريا/سيراليون/غامبيا) + لازم بيدير مشروع أخضر — مصر مش مؤهلة"
   },
   {
    "id": "41e560f0760a1202",
@@ -771,6 +772,39 @@
    "verified_at": "2026-12-09",
    "first_seen": "2026-12-09 06:45",
    "is_new": false,
+   "escalatable": false
+  },
+  {
+   "id": "e592a6524e9d7f1f",
+   "title": "Food Security & Agriculture: New Grants for Innovation, Nutrition and Rural Development",
+   "url": "https://www2.fundsforngos.org/listing/food-security-agriculture-new-grants-for-innovation-nutrition-and-rural-development",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-11",
+   "deadline": "2026-12-31",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "[December 2026] Is your organisation working to improve food security or agricultural livelihoods? New grants support sustainable farming, nutrition, rural development and food innovation. Find opportunities for NGOs, researchers, farmers’ cooperatives and agricultural organisations. Applications Open for FAO Award for Achievement Deadline: 31 December 2026 The Food and Agriculture Organization (FAO) of the United Nations... [Read More] The post Food Security & Agriculture: New Grants for Innovation, Nutrition and Rural Development first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-11",
+   "first_seen": "2026-12-11 12:57",
+   "is_new": true,
    "escalatable": false
   },
   {
@@ -1075,8 +1109,9 @@
    "link_code": 403,
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 08:55",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "duplicate_of": "befe143e7a9cc284"
   },
   {
    "id": "c624d5a7e0fe3176",
@@ -1545,8 +1580,9 @@
    "link_code": 403,
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 08:55",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "محتاجة كيان: طلب مقترحات من منظمات/كونسورتيوم لتنفيذ بوابة في مالاوي، مش فرصة فردية"
   },
   {
    "id": "17add19a56a4bbfe",
@@ -2496,7 +2532,7 @@
    "link_code": 403,
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 08:55",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2694,7 +2730,7 @@
    "link_code": 403,
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 08:55",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2834,6 +2870,39 @@
    "escalatable": true
   },
   {
+   "id": "5bc1f2d1dcf88937",
+   "title": "7 Questions to Ask Before Applying for an International Human Rights Grant",
+   "url": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/7-questions-to-ask-before-applying-for-an-international-human-rights-grant",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-11",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا"
+   ],
+   "summary": "Navigating the landscape of international human rights grants can be a daunting yet rewarding endeavor for grassroots organizations. These grants offer vital resources to fuel impactful work, but the application process itself requires careful consideration and strategic planning. To maximize your chances of success and ensure your project is a strong fit, asking the right... [Read More] The post 7 Questions to Ask Before Applying for an International Human Rights Grant first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-11",
+   "first_seen": "2026-12-11 12:57",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
    "id": "1b1007d9ed03df81",
    "title": "7 Questions to Ask Before Applying for an International Human Rights Grant",
    "url": "https://www2.fundsforngos.org/cat/7-questions-to-ask-before-applying-for-an-international-human-rights-grant",
@@ -2863,8 +2932,9 @@
    "link_code": 403,
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 08:55",
-   "is_new": true,
-   "escalatable": false
+   "is_new": false,
+   "escalatable": false,
+   "duplicate_of": "5bc1f2d1dcf88937"
   },
   {
    "id": "312c6005b2d1cb25",
@@ -2897,7 +2967,7 @@
    "link_code": 403,
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 08:55",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2930,7 +3000,7 @@
    "link_code": 403,
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 08:55",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -6281,5 +6351,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 18
+ "escalatable_count": 15
 }
