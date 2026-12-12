@@ -1,5 +1,41 @@
 {
- "updated_at": "2026-12-12T07:22:04Z",
- "count": 0,
- "items": []
+ "updated_at": "2026-12-12T10:18:46Z",
+ "count": 1,
+ "items": [
+  {
+   "id": "2444ec640a43ecc7",
+   "title": "FCDO Senior Research Fellowships 2027",
+   "url": "https://opportunitydesk.org/2026/12/12/fcdo-senior-research-fellowships-2027",
+   "source": "Opportunity Desk",
+   "org": "Opportunity Desk",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-12",
+   "deadline": "2027-01-18",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Deadline: January 18, 2027 Applications are open for the FCDO Senior Research Fellowships 2027. On behalf of the Foreign, Commonwealth & Development Office (FCDO), the Global Research and Technology Development (GRTD) Research Commissioning Centre (RCC) invites applicants to submit their applications for two Senior Research Fellowships at the FCDO in the fields of (1) Hybrid [...]",
+   "score": 7,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-12",
+   "first_seen": "2026-12-12 10:18",
+   "is_new": true,
+   "escalatable": true
+  }
+ ]
 }
