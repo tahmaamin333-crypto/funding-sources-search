@@ -1,14 +1,10 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-12 13:23 UTC
+- الوقت: 2026-12-12 17:14 UTC
 - إجمالي الفرص المتاحة: **195**
-- جديد في التشغيل ده: **1**
-- مصادر اتقرأت: 16/17 (فشل: AfriLabs)
+- جديد في التشغيل ده: **0**
+- مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
-
-## كل الجديد
-
-- [Food Security & Agriculture: New Grants for Innovation, Nutrition and Rural Development](https://www.fundsforngos.org/how-to-apply/food-security-agriculture-new-grants-for-innovation-nutrition-and-rural-development) — FundsforNGOs — منحة تمويل — عالمي (منخفضة) — آخر موعد: 2026-12-31
 
 ## أقرب مواعيد تقديم
 
