@@ -1,14 +1,14 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-12 10:18 UTC
-- إجمالي الفرص المتاحة: **194**
+- الوقت: 2026-12-12 13:23 UTC
+- إجمالي الفرص المتاحة: **195**
 - جديد في التشغيل ده: **1**
-- مصادر اتقرأت: 17/17
+- مصادر اتقرأت: 16/17 (فشل: AfriLabs)
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
 ## كل الجديد
 
-- [FCDO Senior Research Fellowships 2027](https://opportunitydesk.org/2026/12/12/fcdo-senior-research-fellowships-2027) — Opportunity Desk — زمالة — عالمي (متوسطة) — آخر موعد: 2027-01-18
+- [Food Security & Agriculture: New Grants for Innovation, Nutrition and Rural Development](https://www.fundsforngos.org/how-to-apply/food-security-agriculture-new-grants-for-innovation-nutrition-and-rural-development) — FundsforNGOs — منحة تمويل — عالمي (منخفضة) — آخر موعد: 2026-12-31
 
 ## أقرب مواعيد تقديم
 

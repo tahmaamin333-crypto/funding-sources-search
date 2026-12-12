@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-12T10:18:46Z",
- "count": 194,
- "new_count": 1,
+ "updated_at": "2026-12-12T13:23:50Z",
+ "count": 195,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -809,6 +809,39 @@
    "escalatable": false
   },
   {
+   "id": "5bc0e82bfa9f43ed",
+   "title": "Food Security & Agriculture: New Grants for Innovation, Nutrition and Rural Development",
+   "url": "https://www.fundsforngos.org/how-to-apply/food-security-agriculture-new-grants-for-innovation-nutrition-and-rural-development",
+   "source": "FundsforNGOs",
+   "org": "FundsforNGOs",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-11",
+   "deadline": "2026-12-31",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "[December 2026] Is your organisation working to improve food security or agricultural livelihoods? New grants support sustainable farming, nutrition, rural development and food innovation. Find opportunities for NGOs, researchers, farmers’ cooperatives and agricultural organisations. Applications Open for FAO Award for Achievement Deadline: 31 December 2026 The Food and Agriculture Organization (FAO) of the United Nations… [Read More]... [Read More] The post Food Security & Agriculture: New Grants for Innovation, Nutrition and Rural Development first appeared on fundsforNGOs - Grants and Resources for Sustainability .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-12",
+   "first_seen": "2026-12-12 13:23",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
    "id": "e592a6524e9d7f1f",
    "title": "Food Security & Agriculture: New Grants for Innovation, Nutrition and Rural Development",
    "url": "https://www2.fundsforngos.org/listing/food-security-agriculture-new-grants-for-innovation-nutrition-and-rural-development",
@@ -839,7 +872,8 @@
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 12:57",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "duplicate_of": "5bc0e82bfa9f43ed"
   },
   {
    "id": "dc85ca227b9144e7",
@@ -1949,8 +1983,9 @@
    "link_code": 200,
    "verified_at": "2026-12-12",
    "first_seen": "2026-12-12 10:18",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "محتاجة كيان: مطلوب مستوى أستاذ مشارك وموظف في جامعة بريطانية، والزمالة داخل FCDO في لندن أو إيست كيلبرايد"
   },
   {
    "id": "b035b6a3773b219a",
@@ -6455,5 +6490,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 16
+ "escalatable_count": 15
 }
