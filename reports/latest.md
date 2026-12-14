@@ -1,14 +1,10 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-14 17:20 UTC
+- الوقت: 2026-12-14 20:15 UTC
 - إجمالي الفرص المتاحة: **215**
-- جديد في التشغيل ده: **1**
+- جديد في التشغيل ده: **0**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
-
-## كل الجديد
-
-- [Top 10+ Scholarships in the Netherlands for International Students](https://www.scholars4dev.com/scholarships-in-netherlandsfor-international-students) — Scholars4Dev — منحة دراسية — عالمي (متوسطة) — آخر موعد: 2027-05-01
 
 ## أقرب مواعيد تقديم
 

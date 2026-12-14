@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T17:20:39Z",
+ "updated_at": "2026-12-14T20:15:04Z",
  "count": 215,
  "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
@@ -3344,8 +3344,9 @@
    "link_code": 200,
    "verified_at": "2026-12-14",
    "first_seen": "2026-12-14 17:20",
-   "is_new": true,
-   "escalatable": false
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "صفحة تجميع (لستة \"Top 10+ Scholarships in the Netherlands\") — مش فرصة واحدة بتقديم وموعد"
   },
   {
    "id": "b8daa96bf1fbf321",
