@@ -1,19 +1,10 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-14 08:56 UTC
+- الوقت: 2026-12-14 11:19 UTC
 - إجمالي الفرص المتاحة: **212**
-- جديد في التشغيل ده: **6**
-- مصادر اتقرأت: 16/17 (فشل: AfriLabs)
+- جديد في التشغيل ده: **0**
+- مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
-
-## كل الجديد
-
-- [New Scholarships in the Netherlands, Korea, Singapore and Sweden](https://www.scholars4dev.com/new-scholarships-in-the-netherlands-korea-singapore-and-sweden) — Scholars4Dev — منحة دراسية — عالمي (متوسطة) — آخر موعد: 2026-12-14
-- [Applications Open for Global Mine Action Programme 4 GMAP4](https://www2.fundsforngos.org/fellowships/applications-open-for-global-mine-action-programme-4-gmap4) — FundsforNGOs (2) — برنامج تدريب — عالمي (متوسطة)
-- [Request for Proposals: Arts Projects for Organisations (Australia)](https://www2.fundsforngos.org/arts-culture-2/request-for-proposals-arts-projects-for-organisations-australia) — FundsforNGOs (2) — فرصة تمويل — عالمي (منخفضة) — آخر موعد: 2027-03-02
-- [Nominations Open for MacRobert Award (United Kingdom)](https://www2.fundsforngos.org/fellowships/nominations-open-for-macrobert-award-united-kingdom) — FundsforNGOs (2) — جائزة — دولة: بريطانيا (منخفضة)
-- [Apply Now: Digital Devices Grant Scheme (United Kingdom)](https://www2.fundsforngos.org/equipment/apply-now-digital-devices-grant-scheme-united-kingdom) — FundsforNGOs (2) — منحة تمويل — دولة: بريطانيا (منخفضة)
-- [Request for Proposals: VAC CAN Respiratory Disease Prevention IME for Adult Vaccination (Canada)](https://www2.fundsforngos.org/community-development-2/request-for-proposals-vac-can-respiratory-disease-prevention-ime-for-adult-vaccination-canada) — FundsforNGOs (2) — فرصة تمويل — دولة: كندا (منخفضة) — آخر موعد: 2027-02-03
 
 ## أقرب مواعيد تقديم
 

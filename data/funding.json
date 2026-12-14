@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-14T08:56:29Z",
+ "updated_at": "2026-12-14T11:19:33Z",
  "count": 212,
- "new_count": 1,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -239,8 +239,9 @@
    "link_code": 200,
    "verified_at": "2026-12-14",
    "first_seen": "2026-12-14 08:56",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "صفحة تجميع/لستة منح في 4 دول (Netherlands/Korea/Singapore/Sweden) — مش فرصة واحدة بموعد وتقديم، والكود بقى يستبعد النوع ده"
   },
   {
    "id": "49140dbaa9094cb2",
@@ -1685,7 +1686,7 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false
   },
   {
    "id": "ae25ccd62734bee7",
@@ -2052,7 +2053,7 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false
   },
   {
    "id": "ccfcd53633498f9a",
@@ -2610,8 +2611,9 @@
    "link_code": 403,
    "verified_at": "2026-12-14",
    "first_seen": "2026-12-14 08:56",
-   "is_new": true,
-   "escalatable": false
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "محتاجة كيان: طلب مقترحات لمنظمات في كندا، مش فرصة فردية — في تاب «محتاجة كيان»"
   },
   {
    "id": "700334b7bf86cea0",
@@ -3041,7 +3043,7 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false
   },
   {
    "id": "944d0eb3c398e1cd",
@@ -3073,8 +3075,9 @@
    "link_code": 403,
    "verified_at": "2026-12-14",
    "first_seen": "2026-12-14 08:56",
-   "is_new": true,
-   "escalatable": false
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "محتاجة كيان: منح لمؤسسات/منظمات (Arts Projects for Organisations) في أستراليا — في تاب «محتاجة كيان»"
   },
   {
    "id": "7e50b7ae5b39496d",
@@ -3239,7 +3242,7 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false
   },
   {
    "id": "921b07c2caeb7f89",
@@ -3340,7 +3343,7 @@
    "link_code": 403,
    "verified_at": "2026-12-14",
    "first_seen": "2026-12-14 08:56",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -3373,7 +3376,7 @@
    "link_code": 403,
    "verified_at": "2026-12-14",
    "first_seen": "2026-12-14 08:56",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -3408,7 +3411,7 @@
    "link_code": 403,
    "verified_at": "2026-12-14",
    "first_seen": "2026-12-14 08:56",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -7062,5 +7065,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 16
+ "escalatable_count": 11
 }
