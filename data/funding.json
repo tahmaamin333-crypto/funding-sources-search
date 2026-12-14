@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-14T11:19:33Z",
- "count": 212,
+ "updated_at": "2026-12-14T14:18:22Z",
+ "count": 214,
  "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
@@ -1686,7 +1686,7 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": true
   },
   {
    "id": "ae25ccd62734bee7",
@@ -2053,7 +2053,7 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": true
   },
   {
    "id": "ccfcd53633498f9a",
@@ -3043,7 +3043,7 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": true
   },
   {
    "id": "944d0eb3c398e1cd",
@@ -3242,7 +3242,7 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": true
   },
   {
    "id": "921b07c2caeb7f89",
@@ -3314,6 +3314,72 @@
    "escalatable": true
   },
   {
+   "id": "b8daa96bf1fbf321",
+   "title": "Apply for India Delegation for New Zealand Agri-tech and Agri-innovation Entrepreneurs and Business Leaders",
+   "url": "https://www.fundsforngos.org/how-to-apply/apply-for-india-delegation-for-new-zealand-agri-tech-and-agri-innovation-entrepreneurs-and-business-leaders",
+   "source": "FundsforNGOs",
+   "org": "FundsforNGOs",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دولة: الهند",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-14",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "The Asia New Zealand Foundation Te Whītau Tūhono invites up to ten young New Zealand agribusiness entrepreneurs and business leaders to participate in a week-long delegation to India. This program aims to enhance participants’ understanding of India’s agriculture, agri-tech, and agri-innovation sectors while offering networking opportunities with fellow entrepreneurs. Applications are due by 4pm on... [Read More] The post Apply for India Delegation for New Zealand Agri-tech and Agri-innovation Entrepreneurs and Business Leaders first appeared on fundsforNGOs - Grants and Resources for Sustainability .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-14",
+   "first_seen": "2026-12-14 14:18",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
+   "id": "09fafd415615c5c2",
+   "title": "Nominations Open for MacRobert Award (United Kingdom)",
+   "url": "https://www.fundsforngos.org/how-to-apply/nominations-open-for-macrobert-award-united-kingdom",
+   "source": "FundsforNGOs",
+   "org": "FundsforNGOs",
+   "support_type": "جائزة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دولة: بريطانيا",
+   "applicant_type": "فرد",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-14",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "The MacRobert Award, presented by the Royal Academy of Engineering, is a prestigious accolade recognizing outstanding engineering innovation in the UK. The award honors groundbreaking achievements with significant potential for commercial success and societal impact. Applications are currently open, offering the winning team or individual a substantial prize to support further innovation. The post Nominations... [Read More] The post Nominations Open for MacRobert Award (United Kingdom) first appeared on fundsforNGOs - Grants and Resources for Sustainability .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-14",
+   "first_seen": "2026-12-14 14:18",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
    "id": "c0c1ec0ea4f45036",
    "title": "Nominations Open for MacRobert Award (United Kingdom)",
    "url": "https://www2.fundsforngos.org/fellowships/nominations-open-for-macrobert-award-united-kingdom",
@@ -3344,7 +3410,8 @@
    "verified_at": "2026-12-14",
    "first_seen": "2026-12-14 08:56",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "duplicate_of": "09fafd415615c5c2"
   },
   {
    "id": "7b4682a60b2dbc7d",
@@ -7065,5 +7132,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 11
+ "escalatable_count": 15
 }

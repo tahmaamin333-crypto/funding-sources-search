@@ -1,10 +1,15 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-14 11:19 UTC
-- إجمالي الفرص المتاحة: **212**
-- جديد في التشغيل ده: **0**
+- الوقت: 2026-12-14 14:18 UTC
+- إجمالي الفرص المتاحة: **214**
+- جديد في التشغيل ده: **2**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
+
+## كل الجديد
+
+- [Apply for India Delegation for New Zealand Agri-tech and Agri-innovation Entrepreneurs and Business Leaders](https://www.fundsforngos.org/how-to-apply/apply-for-india-delegation-for-new-zealand-agri-tech-and-agri-innovation-entrepreneurs-and-business-leaders) — FundsforNGOs — فرصة تمويل — دولة: الهند (منخفضة)
+- [Nominations Open for MacRobert Award (United Kingdom)](https://www.fundsforngos.org/how-to-apply/nominations-open-for-macrobert-award-united-kingdom) — FundsforNGOs — جائزة — دولة: بريطانيا (منخفضة)
 
 ## أقرب مواعيد تقديم
 
