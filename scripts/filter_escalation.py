@@ -65,7 +65,7 @@ LISTICLE = re.compile(
     r"قائمة|أفضل\s*\d+|دليل\s+(المنح|الفرص)|لستة)", re.I)
 
 ARTICLE_URL = re.compile(
-    r"(scholars4dev\.com|/how-to-apply/|/how-to-write/|/category/|/cat/|/tag/|/author/|/page/\d+|"
+    r"(/how-to-apply/|/how-to-write/|/category/|/cat/|/tag/|/author/|/page/\d+|"
     r"/articles?-|\?s=)", re.I)
 
 ORG_ONLY = re.compile(
