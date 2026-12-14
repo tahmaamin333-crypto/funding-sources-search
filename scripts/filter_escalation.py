@@ -56,14 +56,16 @@ OFF_FIELD = re.compile(
     r"sport|athlet|biodiversity|conservation|wildlife|heritage|archaeolog|theolog|"
     r"agricultur|farming|livestock|sanitation|water supply)", re.I)
 LISTICLE = re.compile(
-    r"(\btop\s*\d+\+?|\bbest\s+\d+|\b\d+\+\s*(scholarships?|grants?|fellowships?|opportunit)|"
+    r"(\bnew\s+(scholarships?|grants?|fellowships?|opportunit\w*)\b|"
+    r"(scholarships?|grants?|fellowships?)\s+in\s+[^.]{0,60}(?:,\s*[^,.]{2,25}){1,}|"
+    r"\btop\s*\d+\+?|\bbest\s+\d+|\b\d+\+\s*(scholarships?|grants?|fellowships?|opportunit)|"
     r"(scholarships?|grants?|fellowships?)\s+in\s+[a-z ]{2,25}\s+for\s+international\s+students|"
     r"\b(list of|roundup|directory of|guide to|how to apply)\b|"
     r"\b\d+\s+(international|global|best|top)\b|"
     r"قائمة|أفضل\s*\d+|دليل\s+(المنح|الفرص)|لستة)", re.I)
 
 ARTICLE_URL = re.compile(
-    r"(/how-to-apply/|/how-to-write/|/category/|/cat/|/tag/|/author/|/page/\d+|"
+    r"(scholars4dev\.com|/how-to-apply/|/how-to-write/|/category/|/cat/|/tag/|/author/|/page/\d+|"
     r"/articles?-|\?s=)", re.I)
 
 ORG_ONLY = re.compile(
