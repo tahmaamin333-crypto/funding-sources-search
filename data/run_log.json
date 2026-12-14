@@ -1,6 +1,18 @@
 {
  "runs": [
   {
+   "at": "2026-12-14T08:56:29Z",
+   "items_total": 212,
+   "new": 6,
+   "sources_ok": 16,
+   "sources_failed": [
+    "AfriLabs"
+   ],
+   "dropped_dead_links": 0,
+   "dropped_unverified": 0,
+   "duration_s": 113.3
+  },
+  {
    "at": "2026-12-14T05:58:58Z",
    "items_total": 206,
    "new": 11,
@@ -612,16 +624,6 @@
    "dropped_dead_links": 0,
    "dropped_unverified": 1,
    "duration_s": 32.6
-  },
-  {
-   "at": "2026-12-08T06:59:10Z",
-   "items_total": 98,
-   "new": 3,
-   "sources_ok": 17,
-   "sources_failed": [],
-   "dropped_dead_links": 0,
-   "dropped_unverified": 1,
-   "duration_s": 37.3
   }
  ]
 }

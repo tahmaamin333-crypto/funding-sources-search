@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-14T05:58:58Z",
- "count": 206,
- "new_count": 2,
+ "updated_at": "2026-12-14T08:56:29Z",
+ "count": 212,
+ "new_count": 1,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -207,6 +207,40 @@
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
    "escalatable": false
+  },
+  {
+   "id": "6712f0b83b4a30c6",
+   "title": "New Scholarships in the Netherlands, Korea, Singapore and Sweden",
+   "url": "https://www.scholars4dev.com/new-scholarships-in-the-netherlands-korea-singapore-and-sweden",
+   "source": "Scholars4Dev",
+   "org": "Scholars4Dev",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "developing",
+   "published": "2026-12-14",
+   "deadline": "2026-12-14",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم"
+   ],
+   "summary": "The latest scholarships added or updated on Scholars4Dev, with the most generous and most widely open first. UNICAF Scholarships for Online Degrees at UK Universities UNICAF Bachelors/Masters/PhD Degree. Study online with UK university partners. Several start dates each year. Sponsored Start dates Several each year Top 10+ Scholarships in the Netherlands for International Students Scholarship […] The post New Scholarships in the Netherlands, Korea, Singapore and Sweden first appeared on Scholars4DeV .",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-14",
+   "first_seen": "2026-12-14 08:56",
+   "is_new": true,
+   "escalatable": true
   },
   {
    "id": "49140dbaa9094cb2",
@@ -2050,7 +2084,7 @@
    "link_code": 403,
    "verified_at": "2026-12-14",
    "first_seen": "2026-12-14 05:58",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2083,7 +2117,7 @@
    "link_code": 403,
    "verified_at": "2026-12-14",
    "first_seen": "2026-12-14 05:58",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2117,7 +2151,7 @@
    "link_code": 403,
    "verified_at": "2026-12-14",
    "first_seen": "2026-12-14 05:58",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2547,6 +2581,39 @@
    "blocked_reason": "منح لفرق صحافة استقصائية عابرة للحدود في أوروبا — مجال إعلامي ومش فردي"
   },
   {
+   "id": "54591704870c7b3c",
+   "title": "Request for Proposals: VAC CAN Respiratory Disease Prevention IME for Adult Vaccination (Canada)",
+   "url": "https://www2.fundsforngos.org/community-development-2/request-for-proposals-vac-can-respiratory-disease-prevention-ime-for-adult-vaccination-canada",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دولة: كندا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-14",
+   "deadline": "2027-02-03",
+   "tags": [
+    "تمويل",
+    "تعليم"
+   ],
+   "summary": "Pfizer is inviting proposals for its Independent Medical Education Grant Program aimed at improving the prevention of respiratory diseases in at-risk Canadian adults under 65. This initiative focuses on enhancing healthcare professionals’ education regarding vaccinations against respiratory diseases such as RSV, Pneumococcal disease, and COVID-19. The submission deadline for proposals is 3 February 2027. The post Request for Proposals: VAC CAN Respiratory Disease Prevention IME for Adult Vaccination (Canada) first appeared on fundsforNGOs .",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-14",
+   "first_seen": "2026-12-14 08:56",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
    "id": "700334b7bf86cea0",
    "title": "Apply for Jean Monnet Actions for Other Fields of Education and Training – Teacher Training",
    "url": "https://www.fundsforngos.org/how-to-apply/apply-for-jean-monnet-actions-for-other-fields-of-education-and-training-teacher-training",
@@ -2610,8 +2677,9 @@
    "link_code": 403,
    "verified_at": "2026-12-14",
    "first_seen": "2026-12-14 05:58",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "محتاجة كيان: الترشيح من جامعة/مؤسسة بحثية بريطانية مضيفة — اتنقلت لتاب «محتاجة كيان»"
   },
   {
    "id": "f48596f049642220",
@@ -2643,8 +2711,9 @@
    "link_code": 403,
    "verified_at": "2026-12-14",
    "first_seen": "2026-12-14 05:58",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "محتاجة كيان: زيارة 12 شهر في جامعة بريطانية بترشيح من الجهة المضيفة — في تاب «محتاجة كيان»"
   },
   {
    "id": "9cc7f2d8ec5fb1d1",
@@ -2773,7 +2842,7 @@
    "link_code": 403,
    "verified_at": "2026-12-14",
    "first_seen": "2026-12-14 05:58",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2973,6 +3042,39 @@
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
    "escalatable": true
+  },
+  {
+   "id": "944d0eb3c398e1cd",
+   "title": "Request for Proposals: Arts Projects for Organisations (Australia)",
+   "url": "https://www2.fundsforngos.org/arts-culture-2/request-for-proposals-arts-projects-for-organisations-australia",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-14",
+   "deadline": "2027-03-02",
+   "tags": [
+    "تمويل",
+    "جغرافيا"
+   ],
+   "summary": "Creative Australia offers the \"Arts Projects for Organisations\" grant, providing financial support between $20,000 and $100,000 for diverse arts activities. This initiative aims to benefit national and international audiences by supporting organisations involved in arts programs and projects. The application deadline is 2 March 2027 at 3pm (AEDT). The post Request for Proposals: Arts Projects for Organisations (Australia) first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-14",
+   "first_seen": "2026-12-14 08:56",
+   "is_new": true,
+   "escalatable": false
   },
   {
    "id": "7e50b7ae5b39496d",
@@ -3209,6 +3311,107 @@
    "escalatable": true
   },
   {
+   "id": "c0c1ec0ea4f45036",
+   "title": "Nominations Open for MacRobert Award (United Kingdom)",
+   "url": "https://www2.fundsforngos.org/fellowships/nominations-open-for-macrobert-award-united-kingdom",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "جائزة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دولة: بريطانيا",
+   "applicant_type": "فرد",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-14",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "The MacRobert Award, presented by the Royal Academy of Engineering, is a prestigious accolade recognizing outstanding engineering innovation in the UK. The award honors groundbreaking achievements with significant potential for commercial success and societal impact. Applications are currently open, offering the winning team or individual a substantial prize to support further innovation. The post Nominations Open for MacRobert Award (United Kingdom) first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-14",
+   "first_seen": "2026-12-14 08:56",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
+   "id": "7b4682a60b2dbc7d",
+   "title": "Apply Now: Digital Devices Grant Scheme (United Kingdom)",
+   "url": "https://www2.fundsforngos.org/equipment/apply-now-digital-devices-grant-scheme-united-kingdom",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دولة: بريطانيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-14",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "The Digital Devices Grant Scheme by Connecting Cambridgeshire offers financial assistance to local community organizations in Cambridgeshire and Peterborough, aiming to enhance digital inclusion by providing digital devices to those in need. Organizations can apply for grants ranging from £500 to £5,000 to support projects that facilitate access to digital services. Applications are open until 5pm on 5 February 2027. The post Apply Now: Digital Devices Grant Scheme (United Kingdom) first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-14",
+   "first_seen": "2026-12-14 08:56",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
+   "id": "2751aa0a480a219b",
+   "title": "Applications Open for Global Mine Action Programme 4 GMAP4",
+   "url": "https://www2.fundsforngos.org/fellowships/applications-open-for-global-mine-action-programme-4-gmap4",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "برنامج تدريب",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-14",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "The Foreign, Commonwealth & Development Office (FCDO) invites proposals for the Global Mine Action Programme 4 (GMAP4) to support humanitarian mine action efforts. This initiative, with a total funding pool of up to £20.75 million, aims to enhance landmine clearance, explosive ordnance risk education, and localization in selected countries. Applications are due by 22 January 2027. The post Applications Open for Global Mine Action Programme 4 GMAP4 first appeared on fundsforNGOs .",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-14",
+   "first_seen": "2026-12-14 08:56",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
    "id": "4913a143e51a6214",
    "title": "Applications Open: AI Research Fellowship for Inclusive Finance Governance",
    "url": "https://www2.fundsforngos.org/fellowships/applications-open-ai-research-fellowship-for-inclusive-finance-governance",
@@ -3240,7 +3443,7 @@
    "link_code": 403,
    "verified_at": "2026-12-14",
    "first_seen": "2026-12-14 05:58",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -3274,7 +3477,7 @@
    "link_code": 403,
    "verified_at": "2026-12-14",
    "first_seen": "2026-12-14 05:58",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -3307,7 +3510,7 @@
    "link_code": 403,
    "verified_at": "2026-12-14",
    "first_seen": "2026-12-14 05:58",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -3340,7 +3543,7 @@
    "link_code": 403,
    "verified_at": "2026-12-14",
    "first_seen": "2026-12-14 05:58",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -3374,7 +3577,7 @@
    "link_code": 403,
    "verified_at": "2026-12-14",
    "first_seen": "2026-12-14 05:58",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -6859,5 +7062,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 17
+ "escalatable_count": 16
 }
