@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-14T14:18:22Z",
- "count": 214,
+ "updated_at": "2026-12-14T17:20:39Z",
+ "count": 215,
  "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
@@ -3314,6 +3314,40 @@
    "escalatable": true
   },
   {
+   "id": "bbf45fc6ad41df4c",
+   "title": "Top 10+ Scholarships in the Netherlands for International Students",
+   "url": "https://www.scholars4dev.com/scholarships-in-netherlandsfor-international-students",
+   "source": "Scholars4Dev",
+   "org": "Scholars4Dev",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "developing",
+   "published": "2026-12-14",
+   "deadline": "2027-05-01",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم"
+   ],
+   "summary": "Do you want to study in the Netherlands in 2027? Know more about the top 10+ scholarships in the Netherlands for international students, from the Dutch government, international programmes and Dutch universities. Read more » The post Top 10+ Scholarships in the Netherlands for International Students first appeared on Scholars4DeV .",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-14",
+   "first_seen": "2026-12-14 17:20",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
    "id": "b8daa96bf1fbf321",
    "title": "Apply for India Delegation for New Zealand Agri-tech and Agri-innovation Entrepreneurs and Business Leaders",
    "url": "https://www.fundsforngos.org/how-to-apply/apply-for-india-delegation-for-new-zealand-agri-tech-and-agri-innovation-entrepreneurs-and-business-leaders",
@@ -3343,7 +3377,7 @@
    "link_code": 403,
    "verified_at": "2026-12-14",
    "first_seen": "2026-12-14 14:18",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -3376,7 +3410,7 @@
    "link_code": 403,
    "verified_at": "2026-12-14",
    "first_seen": "2026-12-14 14:18",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
