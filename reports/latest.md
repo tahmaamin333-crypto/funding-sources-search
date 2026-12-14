@@ -1,10 +1,28 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-14 03:45 UTC
-- إجمالي الفرص المتاحة: **195**
-- جديد في التشغيل ده: **0**
+- الوقت: 2026-12-14 05:58 UTC
+- إجمالي الفرص المتاحة: **206**
+- جديد في التشغيل ده: **11**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
+
+## جديد مناسب لك
+
+- [CFPs: LSE-Kuwait Academic Research Collaborations (Kuwait)](https://www2.fundsforngos.org/fellowships/cfps-lse-kuwait-academic-research-collaborations-kuwait) — FundsforNGOs (2) — فرصة تمويل — الشرق الأوسط
+
+## كل الجديد
+
+- [CFPs: LSE-Kuwait Academic Research Collaborations (Kuwait)](https://www2.fundsforngos.org/fellowships/cfps-lse-kuwait-academic-research-collaborations-kuwait) — FundsforNGOs (2) — فرصة تمويل — الشرق الأوسط (عالية)
+- [Applications Open for Royal Society Wolfson Fellowship](https://www2.fundsforngos.org/fellowships/applications-open-for-royal-society-wolfson-fellowship) — FundsforNGOs (2) — زمالة — عالمي (متوسطة) — آخر موعد: 2027-02-10
+- [Applications Open: AI Research Fellowship for Inclusive Finance Governance](https://www2.fundsforngos.org/fellowships/applications-open-ai-research-fellowship-for-inclusive-finance-governance) — FundsforNGOs (2) — زمالة — عالمي (متوسطة)
+- [Call for Proposals: Sports Visitor Program (United States)](https://www2.fundsforngos.org/fellowships/call-for-proposals-sports-visitor-program-united-states) — FundsforNGOs (2) — برنامج تدريب — عالمي (متوسطة)
+- [Applications Open for CJF-CBC Indigenous Journalism Fellowship (Canada)](https://www2.fundsforngos.org/hiv-and-aids/applications-open-for-cjf-cbc-indigenous-journalism-fellowship-canada) — FundsforNGOs (2) — زمالة — دولة: كندا (منخفضة) — آخر موعد: 2027-01-22
+- [Nominations Open for CJF Lifetime Achievement Award in Journalism (Canada)](https://www2.fundsforngos.org/fellowships/nominations-open-for-cjf-lifetime-achievement-award-in-journalism-canada) — FundsforNGOs (2) — جائزة — دولة: كندا (منخفضة) — آخر موعد: 2027-01-22
+- [Apply Now: CJF Edward Burtynsky Award for Climate Photojournalism (Canada)](https://www2.fundsforngos.org/fellowships/apply-now-cjf-edward-burtynsky-award-for-climate-photojournalism-canada) — FundsforNGOs (2) — جائزة — عالمي (منخفضة) — آخر موعد: 2027-01-22
+- [Apply Now: Royal Society Wolfson Visiting Fellowship](https://www2.fundsforngos.org/fellowships/apply-now-royal-society-wolfson-visiting-fellowship) — FundsforNGOs (2) — زمالة — عالمي (منخفضة) — آخر موعد: 2027-02-10
+- [Call for Applications: Shifting Grounds Design Project](https://www2.fundsforngos.org/fellowships/call-for-applications-shifting-grounds-design-project) — FundsforNGOs (2) — فرصة تمويل — عالمي (منخفضة) — آخر موعد: 2027-02-25
+- [Nominations Open for Victor K. McElheny Award (US)](https://www2.fundsforngos.org/fellowships/nominations-open-for-victor-k-mcelheny-award-us) — FundsforNGOs (2) — جائزة — عالمي (منخفضة)
+- [Apply for Biodiversity and Climate Change Resilience Research Grant Program in Australia](https://www2.fundsforngos.org/fellowships/apply-for-biodiversity-and-climate-change-resilience-research-grant-program-in-australia) — FundsforNGOs (2) — منحة تمويل — دولة: أستراليا (منخفضة)
 
 ## أقرب مواعيد تقديم
 
