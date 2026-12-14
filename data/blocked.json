@@ -1,113 +1,121 @@
 {
- "note": "حجب يدوي للتصعيد: الفرص اللي مش مناسبة لأمين نهائيًا (مش فردية أو مقصورة على منطقة تانية) مع السبب والتاريخ.",
- "blocked": {
-  "https://www2.fundsforngos.org/fellowships/apply-now-advancing-open-source-digital-public-infrastructure": {
-   "reason": "مخصص لجامعات في آسيا والمحيط الهادئ فقط (10 دول)، مش أفراد ومصر مش مؤهلة",
-   "date": "2026-12-08"
-  },
-  "https://opportunitydesk.org/2026/12/07/wipo-young-experts-program-2027": {
-   "reason": "سقف السن 30 سنة، وأمين 43",
-   "date": "2026-12-08"
-  },
-  "https://opportunitydesk.org/2026/11/20/nivea-connect-gen-z-research-grant-program-2026": {
-   "reason": "محتاجة كيان: بيطلب انتماء جامعة أو مؤسسة بحثية معتمدة تدير المنحة — اتنقلت لتاب «محتاجة كيان»",
-   "date": "2026-12-08"
-  },
-  "https://opportunitydesk.org/2026/11/25/gsma-innovation-fund-for-ai-enabled-financial-health-2027": {
-   "reason": "محتاجة كيان: شركة خاصة مسجلة بإيرادات تجارية — اتنقلت لتاب «محتاجة كيان»",
-   "date": "2026-12-08"
-  },
-  "https://opportunitydesk.org/2026/12/09/un-desa-fellowships-programme-for-technical-cooperation-capacity-building-human-resources-development-2026": {
-   "reason": "شرط السن: لازم مولود في 1 يناير 1998 أو بعده (يعني 29 سنة أو أقل)، وأمين 43",
-   "date": "2026-12-09"
-  },
-  "https://opportunitydesk.org/2026/12/09/synapse-youth-facilitator": {
-   "reason": "شرط السن: من 18 لـ35 سنة، وأمين 43",
-   "date": "2026-12-09"
-  },
-  "https://www2.fundsforngos.org/individuals/call-for-applications-for-the-pama-fellowship-programme-palestine": {
-   "reason": "مقصورة على الفلسطينيين + مجال طبي (رعاية حرجة/جراحة قلب)، مش مناسب لأمين",
-   "date": "2026-12-09"
-  },
-  "https://www.opportunitiesforafricans.com/the-world-press-photo-contest-2027": {
-   "reason": "مسابقة تصوير صحفي (World Press Photo)، خارج مجالات أمين (تكنولوجيا/تعليم/طاقة/ريادة)",
-   "date": "2026-12-09"
-  },
-  "https://www.opportunitiesforafricans.com/the-university-of-pretoria-postdoctoral-research-fellowship-2027": {
-   "reason": "لازم دكتوراه في القانون (دستوري/عام/حقوق إنسان) — مش مجال أمين",
-   "date": "2026-12-09"
-  },
-  "https://opportunitydesk.org/2026/12/02/aspire-coronation-trust-foundation-grant-cycle-2027": {
-   "reason": "محتاجة كيان: منظمة غير ربحية أو NGO أو مشروع اجتماعي مسجل في أفريقيا — في تاب «محتاجة كيان»",
-   "date": "2026-12-08"
-  },
-  "https://opportunitydesk.org/2026/11/20/cambridge-africa-climate-collaborative-research-fund-2026-2027": {
-   "reason": "محتاجة كيان: باحثين موظفين في جامعة كامبريدج وجامعة أفريقية — في تاب «محتاجة كيان»",
-   "date": "2026-12-08"
-  },
-  "https://opportunitydesk.org/2026/12/10/iaps-congressional-ai-fellowship-2027": {
-   "reason": "مقصورة على موظفي الكونجرس الأمريكي (House/Senate staff) — أمين مش مؤهل",
-   "date": "2026-12-10"
-  },
-  "https://opportunitydesk.org/2026/12/10/aip-policy-innovation-fellowship-2027-2028": {
-   "reason": "لحديثي التخرج مع تدريب داخل مكاتب الكونجرس في واشنطن (محتاج تصريح عمل أمريكي) — مش مناسب لأمين",
-   "date": "2026-12-10"
-  },
-  "https://www.terravivagrants.org/startup-competition-student-led-climate-and-energy-ventures": {
-   "reason": "لازم فريق من شخصين على الأقل ونصفهم طلبة أو باحثي دكتوراه — أمين مش طالب",
-   "date": "2026-12-10"
-  },
-  "https://www.terravivagrants.org/earth-prize-schools-competition": {
-   "reason": "مسابقة مدارس لطلبة 13-19 سنة — مش مناسب لأمين",
-   "date": "2026-12-10"
-  },
-  "https://www.fundsforngos.org/how-to-apply/bhumi-fellowship-for-education-change-leaders-india": {
-   "reason": "مقصورة على الهند + سقف السن 20–30 سنة، وأمين 43",
-   "date": "2026-12-10"
-  },
-  "https://www.fundsforngos.org/how-to-apply/ij4eu-grants-for-cross-border-investigative-journalism-in-europe": {
-   "reason": "منح لفرق صحافة استقصائية عابرة للحدود في أوروبا — مجال إعلامي ومش فردي",
-   "date": "2026-12-10"
-  },
-  "https://www.fundsforngos.org/how-to-apply/apply-for-jean-monnet-actions-for-other-fields-of-education-and-training-teacher-training": {
-   "reason": "محتاجة كيان: مؤسسات تعليم عالي وجهات تدريب معلمين فقط، مش أفراد",
-   "date": "2026-12-10"
-  },
-  "https://www.opportunitiesforafricans.com/the-twas-fapesp-postdoctoral-fellowship-programme-2027-for-developing-countries": {
-   "reason": "محتاجة كيان: زمالة ما بعد الدكتوراه — مطلوب دكتوراه ومؤسسة بحثية مضيفة في ساو باولو",
-   "date": "2026-12-10"
-  },
-  "https://www.terravivagrants.org/east-africa-fellowship-for-climate-focused-enterprises": {
-   "reason": "مقصورة على شرق أفريقيا (كينيا/أوغندا/تنزانيا/رواندا/إثيوبيا/بوروندي/جنوب السودان/الصومال) + لازم يكون بيدير مشروع أخضر — أمين في مصر ومن غير كيان",
-   "date": "2026-12-10"
-  },
-  "https://opportunitydesk.org/2026/12/08/undp-seoul-policy-centre-internship-applied-innovation-and-technologies-unit": {
-   "reason": "تدريب سيول: مطلوب قيد في دراسات عليا أو تخرج خلال سنة + إجادة كورية + تأشيرة وإقامة في كوريا، والموعد مش منشور على صفحة UNDP نفسها",
-   "date": "2026-12-10"
-  },
-  "https://opportunitydesk.org/2026/12/11/techleaders-critical-emerging-technologies-exchange-2027": {
-   "reason": "مقصورة على 16 دولة محددة (مصر مش منهم) + السن 25–40 سنة، وأمين 43",
-   "date": "2026-12-11"
-  },
-  "https://opportunitydesk.org/2026/12/11/icla-postdoctoral-research-fellowship-2027": {
-   "reason": "زمالة ما بعد الدكتوراه في القانون الدولي/المقارن — مطلوب دكتوراه في القانون ومؤسسة جامعية",
-   "date": "2026-12-11"
-  },
-  "https://www.opportunitiesforafricans.com/the-acumen-green-rise-africa-resilient-impact-through-sustainable-entrepreneurship-fellowship-west-africa-fellowship-2027": {
-   "reason": "مقصورة على غرب أفريقيا (نيجيريا/غانا/ليبيريا/سيراليون/غامبيا) + لازم بيدير مشروع أخضر — مصر مش مؤهلة",
-   "date": "2026-12-11"
-  },
-  "https://www2.fundsforngos.org/fellowships/request-for-proposals-entrepreneurship-and-skills-referral-portal-in-malawi": {
-   "reason": "محتاجة كيان: طلب مقترحات من منظمات/كونسورتيوم لتنفيذ بوابة في مالاوي، مش فرصة فردية",
-   "date": "2026-12-11"
-  },
-  "https://www.opportunitiesforafricans.com/the-sasria-bursary-scheme-2027": {
-   "reason": "منحة دراسية لجنوب أفريقيين فقط: مواطن ببطاقة هوية جنوب أفريقية + السن 16–20 + أول بكالوريوس",
-   "date": "2026-12-11"
-  },
-  "https://opportunitydesk.org/2026/12/12/fcdo-senior-research-fellowships-2027": {
-   "reason": "محتاجة كيان: مطلوب مستوى أستاذ مشارك وموظف في جامعة بريطانية، والزمالة داخل FCDO في لندن أو إيست كيلبرايد",
-   "date": "2026-12-12"
+  "note": "حجب يدوي للتصعيد: الفرص اللي مش مناسبة لأمين نهائيًا (مش فردية أو مقصورة على منطقة تانية) مع السبب والتاريخ.",
+  "blocked": {
+    "https://www2.fundsforngos.org/fellowships/apply-now-advancing-open-source-digital-public-infrastructure": {
+      "reason": "مخصص لجامعات في آسيا والمحيط الهادئ فقط (10 دول)، مش أفراد ومصر مش مؤهلة",
+      "date": "2026-12-08"
+    },
+    "https://opportunitydesk.org/2026/12/07/wipo-young-experts-program-2027": {
+      "reason": "سقف السن 30 سنة، وأمين 43",
+      "date": "2026-12-08"
+    },
+    "https://opportunitydesk.org/2026/11/20/nivea-connect-gen-z-research-grant-program-2026": {
+      "reason": "محتاجة كيان: بيطلب انتماء جامعة أو مؤسسة بحثية معتمدة تدير المنحة — اتنقلت لتاب «محتاجة كيان»",
+      "date": "2026-12-08"
+    },
+    "https://opportunitydesk.org/2026/11/25/gsma-innovation-fund-for-ai-enabled-financial-health-2027": {
+      "reason": "محتاجة كيان: شركة خاصة مسجلة بإيرادات تجارية — اتنقلت لتاب «محتاجة كيان»",
+      "date": "2026-12-08"
+    },
+    "https://opportunitydesk.org/2026/12/09/un-desa-fellowships-programme-for-technical-cooperation-capacity-building-human-resources-development-2026": {
+      "reason": "شرط السن: لازم مولود في 1 يناير 1998 أو بعده (يعني 29 سنة أو أقل)، وأمين 43",
+      "date": "2026-12-09"
+    },
+    "https://opportunitydesk.org/2026/12/09/synapse-youth-facilitator": {
+      "reason": "شرط السن: من 18 لـ35 سنة، وأمين 43",
+      "date": "2026-12-09"
+    },
+    "https://www2.fundsforngos.org/individuals/call-for-applications-for-the-pama-fellowship-programme-palestine": {
+      "reason": "مقصورة على الفلسطينيين + مجال طبي (رعاية حرجة/جراحة قلب)، مش مناسب لأمين",
+      "date": "2026-12-09"
+    },
+    "https://www.opportunitiesforafricans.com/the-world-press-photo-contest-2027": {
+      "reason": "مسابقة تصوير صحفي (World Press Photo)، خارج مجالات أمين (تكنولوجيا/تعليم/طاقة/ريادة)",
+      "date": "2026-12-09"
+    },
+    "https://www.opportunitiesforafricans.com/the-university-of-pretoria-postdoctoral-research-fellowship-2027": {
+      "reason": "لازم دكتوراه في القانون (دستوري/عام/حقوق إنسان) — مش مجال أمين",
+      "date": "2026-12-09"
+    },
+    "https://opportunitydesk.org/2026/12/02/aspire-coronation-trust-foundation-grant-cycle-2027": {
+      "reason": "محتاجة كيان: منظمة غير ربحية أو NGO أو مشروع اجتماعي مسجل في أفريقيا — في تاب «محتاجة كيان»",
+      "date": "2026-12-08"
+    },
+    "https://opportunitydesk.org/2026/11/20/cambridge-africa-climate-collaborative-research-fund-2026-2027": {
+      "reason": "محتاجة كيان: باحثين موظفين في جامعة كامبريدج وجامعة أفريقية — في تاب «محتاجة كيان»",
+      "date": "2026-12-08"
+    },
+    "https://opportunitydesk.org/2026/12/10/iaps-congressional-ai-fellowship-2027": {
+      "reason": "مقصورة على موظفي الكونجرس الأمريكي (House/Senate staff) — أمين مش مؤهل",
+      "date": "2026-12-10"
+    },
+    "https://opportunitydesk.org/2026/12/10/aip-policy-innovation-fellowship-2027-2028": {
+      "reason": "لحديثي التخرج مع تدريب داخل مكاتب الكونجرس في واشنطن (محتاج تصريح عمل أمريكي) — مش مناسب لأمين",
+      "date": "2026-12-10"
+    },
+    "https://www.terravivagrants.org/startup-competition-student-led-climate-and-energy-ventures": {
+      "reason": "لازم فريق من شخصين على الأقل ونصفهم طلبة أو باحثي دكتوراه — أمين مش طالب",
+      "date": "2026-12-10"
+    },
+    "https://www.terravivagrants.org/earth-prize-schools-competition": {
+      "reason": "مسابقة مدارس لطلبة 13-19 سنة — مش مناسب لأمين",
+      "date": "2026-12-10"
+    },
+    "https://www.fundsforngos.org/how-to-apply/bhumi-fellowship-for-education-change-leaders-india": {
+      "reason": "مقصورة على الهند + سقف السن 20–30 سنة، وأمين 43",
+      "date": "2026-12-10"
+    },
+    "https://www.fundsforngos.org/how-to-apply/ij4eu-grants-for-cross-border-investigative-journalism-in-europe": {
+      "reason": "منح لفرق صحافة استقصائية عابرة للحدود في أوروبا — مجال إعلامي ومش فردي",
+      "date": "2026-12-10"
+    },
+    "https://www.fundsforngos.org/how-to-apply/apply-for-jean-monnet-actions-for-other-fields-of-education-and-training-teacher-training": {
+      "reason": "محتاجة كيان: مؤسسات تعليم عالي وجهات تدريب معلمين فقط، مش أفراد",
+      "date": "2026-12-10"
+    },
+    "https://www.opportunitiesforafricans.com/the-twas-fapesp-postdoctoral-fellowship-programme-2027-for-developing-countries": {
+      "reason": "محتاجة كيان: زمالة ما بعد الدكتوراه — مطلوب دكتوراه ومؤسسة بحثية مضيفة في ساو باولو",
+      "date": "2026-12-10"
+    },
+    "https://www.terravivagrants.org/east-africa-fellowship-for-climate-focused-enterprises": {
+      "reason": "مقصورة على شرق أفريقيا (كينيا/أوغندا/تنزانيا/رواندا/إثيوبيا/بوروندي/جنوب السودان/الصومال) + لازم يكون بيدير مشروع أخضر — أمين في مصر ومن غير كيان",
+      "date": "2026-12-10"
+    },
+    "https://opportunitydesk.org/2026/12/08/undp-seoul-policy-centre-internship-applied-innovation-and-technologies-unit": {
+      "reason": "تدريب سيول: مطلوب قيد في دراسات عليا أو تخرج خلال سنة + إجادة كورية + تأشيرة وإقامة في كوريا، والموعد مش منشور على صفحة UNDP نفسها",
+      "date": "2026-12-10"
+    },
+    "https://opportunitydesk.org/2026/12/11/techleaders-critical-emerging-technologies-exchange-2027": {
+      "reason": "مقصورة على 16 دولة محددة (مصر مش منهم) + السن 25–40 سنة، وأمين 43",
+      "date": "2026-12-11"
+    },
+    "https://opportunitydesk.org/2026/12/11/icla-postdoctoral-research-fellowship-2027": {
+      "reason": "زمالة ما بعد الدكتوراه في القانون الدولي/المقارن — مطلوب دكتوراه في القانون ومؤسسة جامعية",
+      "date": "2026-12-11"
+    },
+    "https://www.opportunitiesforafricans.com/the-acumen-green-rise-africa-resilient-impact-through-sustainable-entrepreneurship-fellowship-west-africa-fellowship-2027": {
+      "reason": "مقصورة على غرب أفريقيا (نيجيريا/غانا/ليبيريا/سيراليون/غامبيا) + لازم بيدير مشروع أخضر — مصر مش مؤهلة",
+      "date": "2026-12-11"
+    },
+    "https://www2.fundsforngos.org/fellowships/request-for-proposals-entrepreneurship-and-skills-referral-portal-in-malawi": {
+      "reason": "محتاجة كيان: طلب مقترحات من منظمات/كونسورتيوم لتنفيذ بوابة في مالاوي، مش فرصة فردية",
+      "date": "2026-12-11"
+    },
+    "https://www.opportunitiesforafricans.com/the-sasria-bursary-scheme-2027": {
+      "reason": "منحة دراسية لجنوب أفريقيين فقط: مواطن ببطاقة هوية جنوب أفريقية + السن 16–20 + أول بكالوريوس",
+      "date": "2026-12-11"
+    },
+    "https://opportunitydesk.org/2026/12/12/fcdo-senior-research-fellowships-2027": {
+      "reason": "محتاجة كيان: مطلوب مستوى أستاذ مشارك وموظف في جامعة بريطانية، والزمالة داخل FCDO في لندن أو إيست كيلبرايد",
+      "date": "2026-12-12"
+    },
+    "https://www2.fundsforngos.org/fellowships/applications-open-for-royal-society-wolfson-fellowship": {
+      "reason": "محتاجة كيان: الترشيح من جامعة/مؤسسة بحثية بريطانية مضيفة — اتنقلت لتاب «محتاجة كيان»",
+      "date": "2026-12-14"
+    },
+    "https://www2.fundsforngos.org/fellowships/apply-now-royal-society-wolfson-visiting-fellowship": {
+      "reason": "محتاجة كيان: زيارة 12 شهر في جامعة بريطانية بترشيح من الجهة المضيفة — في تاب «محتاجة كيان»",
+      "date": "2026-12-14"
+    }
   }
- }
 }
