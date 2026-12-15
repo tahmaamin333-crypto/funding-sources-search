@@ -1,29 +1,19 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-15 08:00 UTC
-- إجمالي الفرص المتاحة: **230**
-- جديد في التشغيل ده: **10**
+- الوقت: 2026-12-15 10:58 UTC
+- إجمالي الفرص المتاحة: **232**
+- جديد في التشغيل ده: **2**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
 ## جديد مناسب لك
 
-- [Call for Proposals: Master’s and PhD Scholarships in Public Health](https://www2.fundsforngos.org/fellowships/call-for-proposals-masters-and-phd-scholarships-in-public-health) — FundsforNGOs (2) — منحة دراسية — أفريقيا — آخر موعد: 2026-12-31
-- [Nominations Open: Seed Award for Emerging Artists and Cultural Practitioners](https://www2.fundsforngos.org/fellowships/nominations-open-seed-award-for-emerging-artists-and-cultural-practitioners) — FundsforNGOs (2) — جائزة — دول نامية — آخر موعد: 2027-01-11
-- [CFPs: MARM Partnership Grants for Mathematics Collaboration](https://www2.fundsforngos.org/fellowships/cfps-marm-partnership-grants-for-mathematics-collaboration) — FundsforNGOs (2) — منحة تمويل — أفريقيا
+- [Canada Fund for Local Initiatives – Sri Lanka and Maldives 2027](https://opportunitydesk.org/2026/12/15/canada-fund-for-local-initiatives-sri-lanka-and-maldives-2027) — Opportunity Desk — منحة تمويل — دول نامية — آخر موعد: 2026-12-24
 
 ## كل الجديد
 
-- [Call for Proposals: Master’s and PhD Scholarships in Public Health](https://www2.fundsforngos.org/fellowships/call-for-proposals-masters-and-phd-scholarships-in-public-health) — FundsforNGOs (2) — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2026-12-31
-- [Nominations Open: Seed Award for Emerging Artists and Cultural Practitioners](https://www2.fundsforngos.org/fellowships/nominations-open-seed-award-for-emerging-artists-and-cultural-practitioners) — FundsforNGOs (2) — جائزة — دول نامية (عالية) — آخر موعد: 2027-01-11
-- [CFPs: MARM Partnership Grants for Mathematics Collaboration](https://www2.fundsforngos.org/fellowships/cfps-marm-partnership-grants-for-mathematics-collaboration) — FundsforNGOs (2) — منحة تمويل — أفريقيا (عالية)
-- [Apply now for Social Cohesion Communities that Support, Remember and Recover Grant (Ukraine)](https://www2.fundsforngos.org/fellowships/apply-now-for-social-cohesion-communities-that-support-remember-and-recover-grant-ukraine) — FundsforNGOs (2) — منحة تمويل — عالمي (متوسطة) — آخر موعد: 2027-01-14
-- [RFAs: UKRI R/D Missions Accelerator Programme Local Opportunity Lab for NEET Young People (United Kingdom)](https://www2.fundsforngos.org/fellowships/rfas-ukri-r-d-missions-accelerator-programme-local-opportunity-lab-for-neet-young-people-united-kingdom) — FundsforNGOs (2) — مسرعة أعمال — دولة: بريطانيا (منخفضة) — آخر موعد: 2027-03-03
-- [CFAs: Women IDPs Voice, Participation, Recovery Grant Competition (Ukraine)](https://www2.fundsforngos.org/fellowships/cfas-women-idps-voice-participation-recovery-grant-competition-ukraine) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة) — آخر موعد: 2027-01-11
-- [Entries Open: SSF EU Horizon Europe Application Support (Sweden)](https://www2.fundsforngos.org/fellowships/entries-open-ssf-eu-horizon-europe-application-support-sweden) — FundsforNGOs (2) — فرصة تمويل — عالمي (منخفضة) — آخر موعد: 2027-03-02
-- [Call for Nominations: Astronomy Solar and Planetary Small Awards (United Kingdom)](https://www2.fundsforngos.org/fellowships/call-for-nominations-astronomy-solar-and-planetary-small-awards-united-kingdom) — FundsforNGOs (2) — جائزة — دولة: بريطانيا (منخفضة) — آخر موعد: 2027-03-09
-- [Call for Nominations: Astronomy Observation and Theory Small Awards (United Kingdom)](https://www2.fundsforngos.org/fellowships/call-for-nominations-astronomy-observation-and-theory-small-awards-united-kingdom) — FundsforNGOs (2) — جائزة — دولة: بريطانيا (منخفضة)
-- [Open Call: Nadara A’Chruach Wind Farm Community Fund (United Kingdom)](https://www2.fundsforngos.org/fellowships/open-call-nadara-achruach-wind-farm-community-fund-united-kingdom) — FundsforNGOs (2) — منحة تمويل — دولة: بريطانيا (منخفضة)
+- [Canada Fund for Local Initiatives – Sri Lanka and Maldives 2027](https://opportunitydesk.org/2026/12/15/canada-fund-for-local-initiatives-sri-lanka-and-maldives-2027) — Opportunity Desk — منحة تمويل — دول نامية (عالية) — آخر موعد: 2026-12-24
+- [MIT Climate & Energy Prize 2027 ($100,000+ in prize money)](https://opportunitydesk.org/2026/12/15/mit-climate-energy-prize-2027) — Opportunity Desk — جائزة — عالمي (منخفضة) — آخر موعد: 2027-01-04
 
 ## أقرب مواعيد تقديم
 
