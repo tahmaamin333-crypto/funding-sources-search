@@ -1,5 +1,72 @@
 {
- "updated_at": "2026-12-15T02:05:23Z",
- "count": 0,
- "items": []
+ "updated_at": "2026-12-15T05:01:34Z",
+ "count": 2,
+ "items": [
+  {
+   "id": "e2f98e3ba50a8d87",
+   "title": "NOFO: Fixed Premium Auction for RFNBO Hydrogen Production",
+   "url": "https://www2.fundsforngos.org/fellowships/nofo-fixed-premium-auction-for-rfnbo-hydrogen-production",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-15",
+   "deadline": "2027-02-18",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "The European Commission invites proposals for the Fixed Premium Auction for RFNBO (Renewable Fuels of Non-Biological Origin) Hydrogen Production under the Innovation Fund 2026. This funding opportunity supports projects that advance hydrogen production from renewable sources. The application deadline is 18 February 2027. The post NOFO: Fixed Premium Auction for RFNBO Hydrogen Production first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-15",
+   "first_seen": "2026-12-15 05:01",
+   "is_new": true,
+   "escalatable": true
+  },
+  {
+   "id": "c883d7f85764379a",
+   "title": "CFPs: Innovation Fund Net Zero Technologies General Decarbonisation Small and Medium-Scale Projects",
+   "url": "https://www2.fundsforngos.org/fellowships/innovation-fund-2026-net-zero-technologies-for-small-and-medium-scale",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-15",
+   "deadline": "2027-04-22",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "The European Commission's Innovation Fund 2026 is calling for proposals under the \"Net Zero Technologies - General Decarbonisation\" initiative. This opportunity provides funding for small and medium-scale projects aimed at reducing greenhouse gas emissions through innovative technologies. The application window opens on 4 December 2026 and closes on 22 April 2027. The post CFPs: Innovation Fund Net Zero Technologies General Decarbonisation Small and Medium-Scale Projects first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-15",
+   "first_seen": "2026-12-15 05:01",
+   "is_new": true,
+   "escalatable": true
+  }
+ ]
 }

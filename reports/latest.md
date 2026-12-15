@@ -1,10 +1,18 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-15 02:05 UTC
-- إجمالي الفرص المتاحة: **215**
-- جديد في التشغيل ده: **0**
+- الوقت: 2026-12-15 05:01 UTC
+- إجمالي الفرص المتاحة: **220**
+- جديد في التشغيل ده: **5**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
+
+## كل الجديد
+
+- [Apply for TechLeaders Critical Emerging Technologies Exchange Program](https://www2.fundsforngos.org/fellowships/apply-for-techleaders-critical-emerging-technologies-exchange-program) — FundsforNGOs (2) — برنامج تدريب — دول نامية (متوسطة)
+- [NOFO: Fixed Premium Auction for RFNBO Hydrogen Production](https://www2.fundsforngos.org/fellowships/nofo-fixed-premium-auction-for-rfnbo-hydrogen-production) — FundsforNGOs (2) — فرصة تمويل — عالمي (منخفضة) — آخر موعد: 2027-02-18
+- [CFPs: Innovation Fund Net Zero Technologies General Decarbonisation Small and Medium-Scale Projects](https://www2.fundsforngos.org/fellowships/innovation-fund-2026-net-zero-technologies-for-small-and-medium-scale) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة) — آخر موعد: 2027-04-22
+- [Call for Applications: Pillar II Talent Ecosystems for Attractive Early Research Careers](https://www2.fundsforngos.org/fellowships/call-for-applications-pillar-ii-talent-ecosystems-for-attractive-early-research-careers) — FundsforNGOs (2) — فرصة تمويل — عالمي (منخفضة)
+- [Call for Participation: Youth Human Rights Challenge on Child Protection](https://www2.fundsforngos.org/fellowships/call-for-participation-youth-human-rights-challenge-on-child-protection) — FundsforNGOs (2) — فرصة تمويل — عالمي (منخفضة)
 
 ## أقرب مواعيد تقديم
 
