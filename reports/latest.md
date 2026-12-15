@@ -1,18 +1,29 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-15 05:01 UTC
-- إجمالي الفرص المتاحة: **220**
-- جديد في التشغيل ده: **5**
+- الوقت: 2026-12-15 08:00 UTC
+- إجمالي الفرص المتاحة: **230**
+- جديد في التشغيل ده: **10**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
+## جديد مناسب لك
+
+- [Call for Proposals: Master’s and PhD Scholarships in Public Health](https://www2.fundsforngos.org/fellowships/call-for-proposals-masters-and-phd-scholarships-in-public-health) — FundsforNGOs (2) — منحة دراسية — أفريقيا — آخر موعد: 2026-12-31
+- [Nominations Open: Seed Award for Emerging Artists and Cultural Practitioners](https://www2.fundsforngos.org/fellowships/nominations-open-seed-award-for-emerging-artists-and-cultural-practitioners) — FundsforNGOs (2) — جائزة — دول نامية — آخر موعد: 2027-01-11
+- [CFPs: MARM Partnership Grants for Mathematics Collaboration](https://www2.fundsforngos.org/fellowships/cfps-marm-partnership-grants-for-mathematics-collaboration) — FundsforNGOs (2) — منحة تمويل — أفريقيا
+
 ## كل الجديد
 
-- [Apply for TechLeaders Critical Emerging Technologies Exchange Program](https://www2.fundsforngos.org/fellowships/apply-for-techleaders-critical-emerging-technologies-exchange-program) — FundsforNGOs (2) — برنامج تدريب — دول نامية (متوسطة)
-- [NOFO: Fixed Premium Auction for RFNBO Hydrogen Production](https://www2.fundsforngos.org/fellowships/nofo-fixed-premium-auction-for-rfnbo-hydrogen-production) — FundsforNGOs (2) — فرصة تمويل — عالمي (منخفضة) — آخر موعد: 2027-02-18
-- [CFPs: Innovation Fund Net Zero Technologies General Decarbonisation Small and Medium-Scale Projects](https://www2.fundsforngos.org/fellowships/innovation-fund-2026-net-zero-technologies-for-small-and-medium-scale) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة) — آخر موعد: 2027-04-22
-- [Call for Applications: Pillar II Talent Ecosystems for Attractive Early Research Careers](https://www2.fundsforngos.org/fellowships/call-for-applications-pillar-ii-talent-ecosystems-for-attractive-early-research-careers) — FundsforNGOs (2) — فرصة تمويل — عالمي (منخفضة)
-- [Call for Participation: Youth Human Rights Challenge on Child Protection](https://www2.fundsforngos.org/fellowships/call-for-participation-youth-human-rights-challenge-on-child-protection) — FundsforNGOs (2) — فرصة تمويل — عالمي (منخفضة)
+- [Call for Proposals: Master’s and PhD Scholarships in Public Health](https://www2.fundsforngos.org/fellowships/call-for-proposals-masters-and-phd-scholarships-in-public-health) — FundsforNGOs (2) — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2026-12-31
+- [Nominations Open: Seed Award for Emerging Artists and Cultural Practitioners](https://www2.fundsforngos.org/fellowships/nominations-open-seed-award-for-emerging-artists-and-cultural-practitioners) — FundsforNGOs (2) — جائزة — دول نامية (عالية) — آخر موعد: 2027-01-11
+- [CFPs: MARM Partnership Grants for Mathematics Collaboration](https://www2.fundsforngos.org/fellowships/cfps-marm-partnership-grants-for-mathematics-collaboration) — FundsforNGOs (2) — منحة تمويل — أفريقيا (عالية)
+- [Apply now for Social Cohesion Communities that Support, Remember and Recover Grant (Ukraine)](https://www2.fundsforngos.org/fellowships/apply-now-for-social-cohesion-communities-that-support-remember-and-recover-grant-ukraine) — FundsforNGOs (2) — منحة تمويل — عالمي (متوسطة) — آخر موعد: 2027-01-14
+- [RFAs: UKRI R/D Missions Accelerator Programme Local Opportunity Lab for NEET Young People (United Kingdom)](https://www2.fundsforngos.org/fellowships/rfas-ukri-r-d-missions-accelerator-programme-local-opportunity-lab-for-neet-young-people-united-kingdom) — FundsforNGOs (2) — مسرعة أعمال — دولة: بريطانيا (منخفضة) — آخر موعد: 2027-03-03
+- [CFAs: Women IDPs Voice, Participation, Recovery Grant Competition (Ukraine)](https://www2.fundsforngos.org/fellowships/cfas-women-idps-voice-participation-recovery-grant-competition-ukraine) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة) — آخر موعد: 2027-01-11
+- [Entries Open: SSF EU Horizon Europe Application Support (Sweden)](https://www2.fundsforngos.org/fellowships/entries-open-ssf-eu-horizon-europe-application-support-sweden) — FundsforNGOs (2) — فرصة تمويل — عالمي (منخفضة) — آخر موعد: 2027-03-02
+- [Call for Nominations: Astronomy Solar and Planetary Small Awards (United Kingdom)](https://www2.fundsforngos.org/fellowships/call-for-nominations-astronomy-solar-and-planetary-small-awards-united-kingdom) — FundsforNGOs (2) — جائزة — دولة: بريطانيا (منخفضة) — آخر موعد: 2027-03-09
+- [Call for Nominations: Astronomy Observation and Theory Small Awards (United Kingdom)](https://www2.fundsforngos.org/fellowships/call-for-nominations-astronomy-observation-and-theory-small-awards-united-kingdom) — FundsforNGOs (2) — جائزة — دولة: بريطانيا (منخفضة)
+- [Open Call: Nadara A’Chruach Wind Farm Community Fund (United Kingdom)](https://www2.fundsforngos.org/fellowships/open-call-nadara-achruach-wind-farm-community-fund-united-kingdom) — FundsforNGOs (2) — منحة تمويل — دولة: بريطانيا (منخفضة)
 
 ## أقرب مواعيد تقديم
 
