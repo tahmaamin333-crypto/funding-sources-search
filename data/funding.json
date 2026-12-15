@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-15T10:58:32Z",
- "count": 232,
- "new_count": 1,
+ "updated_at": "2026-12-15T13:54:47Z",
+ "count": 234,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -775,7 +775,7 @@
    "link_code": 200,
    "verified_at": "2026-12-15",
    "first_seen": "2026-12-15 10:58",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -1215,8 +1215,9 @@
    "link_code": 200,
    "verified_at": "2026-12-15",
    "first_seen": "2026-12-15 10:58",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "مسابقة شركات ناشئة طلابية: لازم فريق من شخصين على الأقل ونصف المؤسسين طلبة أو باحثي دكتوراه مقيدين بجامعة — أمين مش طالب"
   },
   {
    "id": "1bb933f4a182f76d",
@@ -3721,6 +3722,75 @@
    "is_new": false,
    "escalatable": false,
    "blocked_reason": "صفحة تجميع (لستة \"Top 10+ Scholarships in the Netherlands\") — مش فرصة واحدة بتقديم وموعد"
+  },
+  {
+   "id": "131cd3f6ab463d17",
+   "title": "CFAs: Women IDPs Voice, Participation, Recovery Grant Competition (Ukraine)",
+   "url": "https://www.fundsforngos.org/how-to-apply/cfas-women-idps-voice-participation-recovery-grant-competition-ukraine",
+   "source": "FundsforNGOs",
+   "org": "FundsforNGOs",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-15",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا"
+   ],
+   "summary": "The “Жінки ВПО: Голос, Участь, Відновлення” (Women IDPs: Voice, Participation, Recovery) grant is designed to support local and regional civic initiatives that enhance the participation, representation, and leadership of women with internally displaced person (IDP) experience in decision-making, community development, and recovery processes. Offered by the International Renaissance Foundation (IRF) in collaboration with the East... [Read More] The post CFAs: Women IDPs Voice, Participation, Recovery Grant Competition (Ukraine) first appeared on fundsforNGOs - Grants and Resources for Sustainability .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-15",
+   "first_seen": "2026-12-15 13:54",
+   "is_new": true,
+   "escalatable": false,
+   "duplicate_of": "a7f9221274e090d9"
+  },
+  {
+   "id": "7d8cb6b0129b2b6d",
+   "title": "Apply now for Social Cohesion Communities that Support, Remember and Recover Grant (Ukraine)",
+   "url": "https://www.fundsforngos.org/how-to-apply/apply-now-for-social-cohesion-communities-that-support-remember-and-recover-grant-ukraine",
+   "source": "FundsforNGOs",
+   "org": "FundsforNGOs",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-15",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم"
+   ],
+   "summary": "The International Renaissance Foundation, in collaboration with the Eastern Europe Foundation and supported by Norway (Norad) and Sweden (Sida), is calling for applications for the “Social Cohesion: Communities that Support, Remember, and Restore” contest. This initiative aims to strengthen social cohesion in Ukrainian communities by supporting projects that foster mutual learning, experience exchange, and community... [Read More] The post Apply now for Social Cohesion Communities that Support, Remember and Recover Grant (Ukraine) first appeared on fundsforNGOs - Grants and Resources for Sustainability .",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-15",
+   "first_seen": "2026-12-15 13:54",
+   "is_new": true,
+   "escalatable": false,
+   "duplicate_of": "fda8c836d112e6bc"
   },
   {
    "id": "0f2af3c2205966c3",
@@ -7741,5 +7811,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 16
+ "escalatable_count": 15
 }

@@ -1,19 +1,15 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-15 10:58 UTC
-- إجمالي الفرص المتاحة: **232**
+- الوقت: 2026-12-15 13:54 UTC
+- إجمالي الفرص المتاحة: **234**
 - جديد في التشغيل ده: **2**
-- مصادر اتقرأت: 17/17
+- مصادر اتقرأت: 16/17 (فشل: AfriLabs)
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
-
-## جديد مناسب لك
-
-- [Canada Fund for Local Initiatives – Sri Lanka and Maldives 2027](https://opportunitydesk.org/2026/12/15/canada-fund-for-local-initiatives-sri-lanka-and-maldives-2027) — Opportunity Desk — منحة تمويل — دول نامية — آخر موعد: 2026-12-24
 
 ## كل الجديد
 
-- [Canada Fund for Local Initiatives – Sri Lanka and Maldives 2027](https://opportunitydesk.org/2026/12/15/canada-fund-for-local-initiatives-sri-lanka-and-maldives-2027) — Opportunity Desk — منحة تمويل — دول نامية (عالية) — آخر موعد: 2026-12-24
-- [MIT Climate & Energy Prize 2027 ($100,000+ in prize money)](https://opportunitydesk.org/2026/12/15/mit-climate-energy-prize-2027) — Opportunity Desk — جائزة — عالمي (منخفضة) — آخر موعد: 2027-01-04
+- [Apply now for Social Cohesion Communities that Support, Remember and Recover Grant (Ukraine)](https://www.fundsforngos.org/how-to-apply/apply-now-for-social-cohesion-communities-that-support-remember-and-recover-grant-ukraine) — FundsforNGOs — منحة تمويل — عالمي (متوسطة)
+- [CFAs: Women IDPs Voice, Participation, Recovery Grant Competition (Ukraine)](https://www.fundsforngos.org/how-to-apply/cfas-women-idps-voice-participation-recovery-grant-competition-ukraine) — FundsforNGOs — منحة تمويل — عالمي (منخفضة)
 
 ## أقرب مواعيد تقديم
 
