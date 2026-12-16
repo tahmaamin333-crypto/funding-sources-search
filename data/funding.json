@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-16T07:20:57Z",
+ "updated_at": "2026-12-16T10:17:49Z",
  "count": 250,
- "new_count": 1,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -909,7 +909,7 @@
    "link_code": 403,
    "verified_at": "2026-12-16",
    "first_seen": "2026-12-16 07:20",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -1994,7 +1994,7 @@
    "link_code": 403,
    "verified_at": "2026-12-16",
    "first_seen": "2026-12-16 07:20",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2325,8 +2325,9 @@
    "link_code": 200,
    "verified_at": "2026-12-16",
    "first_seen": "2026-12-16 07:20",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "محتاجة كيان: لازم تكون قائد منظمة غير ربحية أو شركة ناشئة في مراحلها المبكرة — أمين مفيش عنده كيان مسجل. الموعد 17 يناير 2027"
   },
   {
    "id": "2444ec640a43ecc7",
@@ -2428,7 +2429,7 @@
    "link_code": 403,
    "verified_at": "2026-12-16",
    "first_seen": "2026-12-16 07:20",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2725,7 +2726,7 @@
    "link_code": 403,
    "verified_at": "2026-12-16",
    "first_seen": "2026-12-16 07:20",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2920,7 +2921,7 @@
    "link_code": 200,
    "verified_at": "2026-12-16",
    "first_seen": "2026-12-16 07:20",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -3321,7 +3322,7 @@
    "link_code": 403,
    "verified_at": "2026-12-16",
    "first_seen": "2026-12-16 07:20",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -3785,7 +3786,7 @@
    "link_code": 403,
    "verified_at": "2026-12-16",
    "first_seen": "2026-12-16 07:20",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -4057,7 +4058,7 @@
    "link_code": 403,
    "verified_at": "2026-12-16",
    "first_seen": "2026-12-16 07:20",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -4090,7 +4091,7 @@
    "link_code": 403,
    "verified_at": "2026-12-16",
    "first_seen": "2026-12-16 07:20",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -4123,7 +4124,7 @@
    "link_code": 403,
    "verified_at": "2026-12-16",
    "first_seen": "2026-12-16 07:20",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -4156,7 +4157,7 @@
    "link_code": 403,
    "verified_at": "2026-12-16",
    "first_seen": "2026-12-16 07:20",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -4189,7 +4190,7 @@
    "link_code": 403,
    "verified_at": "2026-12-16",
    "first_seen": "2026-12-16 07:20",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -4223,7 +4224,7 @@
    "link_code": 403,
    "verified_at": "2026-12-16",
    "first_seen": "2026-12-16 07:20",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -4256,7 +4257,7 @@
    "link_code": 403,
    "verified_at": "2026-12-16",
    "first_seen": "2026-12-16 07:20",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -8347,5 +8348,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 15
+ "escalatable_count": 14
 }
