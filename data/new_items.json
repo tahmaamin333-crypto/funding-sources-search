@@ -1,15 +1,15 @@
 {
- "updated_at": "2026-12-16T04:25:02Z",
+ "updated_at": "2026-12-16T07:20:57Z",
  "count": 1,
  "items": [
   {
-   "id": "3affc1d161074533",
-   "title": "Presidential Precinct Global Democracy Fellowship 2027 (Funded)",
-   "url": "https://opportunitydesk.org/2026/12/16/presidential-precinct-global-democracy-fellowship-2027",
+   "id": "dc719198afd109d7",
+   "title": "Little Big Fellowship 2027 for Nonprofit and Social Enterprise Leaders",
+   "url": "https://opportunitydesk.org/2026/12/16/little-big-fellowship-2027",
    "source": "Opportunity Desk",
    "org": "Opportunity Desk",
    "support_type": "زمالة",
-   "eligible": "التفاصيل على اللينك",
+   "eligible": "Eligibility Application Be specific and concise",
    "requirements": "",
    "how_to_apply": "خطوات التقديم على اللينك",
    "kind": "فرصة",
@@ -20,19 +20,18 @@
    "min_age": null,
    "region_hint": "global",
    "published": "2026-12-16",
-   "deadline": "2027-01-08",
+   "deadline": "2027-01-17",
    "tags": [
     "تمويل",
-    "جغرافيا",
-    "منطقة_مناسبة"
+    "تعليم"
    ],
-   "summary": "Deadline: January 8, 2027 Applications are invited for the Presidential Precinct Global Democracy Fellowship 2027. The Global Democracy Fellowship brings together leaders working to strengthen civil society and democratic institutions in their home countries. Through workshops, simulations, site visits, and exchanges with faculty and practitioners, Fellows explore how to advance representation, protect rights, strengthen the [...]",
-   "score": 5,
+   "summary": "Deadline: January 17, 2027 Are you leading a social impact organization in its early stages? Applications are open for the Little Big Fellowship 2027. Join this 8-month fellowship, February to September 2027, for funder readiness training and mentorship. As part if the fellowship, you will: Eligibility Application Be specific and concise. They value clear, short [...]",
+   "score": 4,
    "priority": "منخفضة",
    "link_state": "شغال",
    "link_code": 200,
    "verified_at": "2026-12-16",
-   "first_seen": "2026-12-16 04:25",
+   "first_seen": "2026-12-16 07:20",
    "is_new": true,
    "escalatable": true
   }
