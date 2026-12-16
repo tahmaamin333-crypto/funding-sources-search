@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-16T01:33:15Z",
- "count": 234,
- "new_count": 0,
+ "updated_at": "2026-12-16T04:25:02Z",
+ "count": 235,
+ "new_count": 1,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -1553,6 +1553,40 @@
    "is_new": false,
    "escalatable": false,
    "blocked_reason": "شرط السن: لازم مولود في 1 يناير 1998 أو بعده (يعني 29 سنة أو أقل)، وأمين 43"
+  },
+  {
+   "id": "3affc1d161074533",
+   "title": "Presidential Precinct Global Democracy Fellowship 2027 (Funded)",
+   "url": "https://opportunitydesk.org/2026/12/16/presidential-precinct-global-democracy-fellowship-2027",
+   "source": "Opportunity Desk",
+   "org": "Opportunity Desk",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-16",
+   "deadline": "2027-01-08",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Deadline: January 8, 2027 Applications are invited for the Presidential Precinct Global Democracy Fellowship 2027. The Global Democracy Fellowship brings together leaders working to strengthen civil society and democratic institutions in their home countries. Through workshops, simulations, site visits, and exchanges with faculty and practitioners, Fellows explore how to advance representation, protect rights, strengthen the [...]",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-16",
+   "first_seen": "2026-12-16 04:25",
+   "is_new": true,
+   "escalatable": true
   },
   {
    "id": "057697678e94da00",
@@ -7811,5 +7845,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 14
+ "escalatable_count": 15
 }
