@@ -1,15 +1,18 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-16 13:15 UTC
-- إجمالي الفرص المتاحة: **252**
-- جديد في التشغيل ده: **2**
+- الوقت: 2026-12-16 16:06 UTC
+- إجمالي الفرص المتاحة: **253**
+- جديد في التشغيل ده: **1**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
+## جديد مناسب لك
+
+- [The CERI 2027 Advanced and Translational Training (ATT) Fellowship for early-career scientists (Fully Funded)](https://www.opportunitiesforafricans.com/the-ceri-2027-advanced-and-translational-training-att-fellowship-for-early-career-scientists) — Opportunities for Africans — زمالة — أفريقيا — آخر موعد: 2027-02-15
+
 ## كل الجديد
 
-- [Open Call: Rome Residency in Drawing, Painting, and Sculpture (UK)](https://www.fundsforngos.org/how-to-apply/open-call-rome-residency-in-drawing-painting-and-sculpture-uk) — FundsforNGOs — فرصة تمويل — دولة: بريطانيا (منخفضة) — آخر موعد: 2027-01-15
-- [CFAs: Rebecca Scott Rome Residency for Artists in North West England (UK)](https://www.fundsforngos.org/how-to-apply/cfas-rebecca-scott-rome-residency-for-artists-in-north-west-england-uk) — FundsforNGOs — فرصة تمويل — دولة: بريطانيا (منخفضة)
+- [The CERI 2027 Advanced and Translational Training (ATT) Fellowship for early-career scientists (Fully Funded)](https://www.opportunitiesforafricans.com/the-ceri-2027-advanced-and-translational-training-att-fellowship-for-early-career-scientists) — Opportunities for Africans — زمالة — أفريقيا (عالية) — آخر موعد: 2027-02-15
 
 ## أقرب مواعيد تقديم
 

@@ -1,5 +1,40 @@
 {
- "updated_at": "2026-12-16T13:15:19Z",
- "count": 0,
- "items": []
+ "updated_at": "2026-12-16T16:06:36Z",
+ "count": 1,
+ "items": [
+  {
+   "id": "402677c2e9e66916",
+   "title": "The CERI 2027 Advanced and Translational Training (ATT) Fellowship for early-career scientists (Fully Funded)",
+   "url": "https://www.opportunitiesforafricans.com/the-ceri-2027-advanced-and-translational-training-att-fellowship-for-early-career-scientists",
+   "source": "Opportunities for Africans",
+   "org": "Opportunities for Africans",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-16",
+   "deadline": "2027-02-15",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "تعليم"
+   ],
+   "summary": "Application Deadline: 15 February 2027, 23:59 SAST Applications are now open for the 2027 CERI Advanced and Translational Training (ATT) Fellowship. The Centre for Epidemic Response and Innovation (CERI) at… The post The CERI 2027 Advanced and Translational Training (ATT) Fellowship for early-career scientists (Fully Funded) appeared first on Opportunities For Africans .",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-16",
+   "first_seen": "2026-12-16 16:06",
+   "is_new": true,
+   "escalatable": true
+  }
+ ]
 }
