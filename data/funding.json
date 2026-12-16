@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-16T16:06:36Z",
+ "updated_at": "2026-12-16T19:03:00Z",
  "count": 253,
- "new_count": 1,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -3259,8 +3259,9 @@
    "link_code": 200,
    "verified_at": "2026-12-16",
    "first_seen": "2026-12-16 16:06",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "شرط السن 35 سنة أو أقل (وأمين 43) + مطلوب مؤهل دراسات عليا وخبرة 3 سنين في الجينوميكس/التشخيص/اللقاحات — خارج مجال أمين"
   },
   {
    "id": "dca3526ef506fd4c",
@@ -8450,5 +8451,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 15
+ "escalatable_count": 14
 }

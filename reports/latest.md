@@ -1,18 +1,10 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-16 16:06 UTC
+- الوقت: 2026-12-16 19:03 UTC
 - إجمالي الفرص المتاحة: **253**
-- جديد في التشغيل ده: **1**
-- مصادر اتقرأت: 17/17
+- جديد في التشغيل ده: **0**
+- مصادر اتقرأت: 16/17 (فشل: AfriLabs)
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
-
-## جديد مناسب لك
-
-- [The CERI 2027 Advanced and Translational Training (ATT) Fellowship for early-career scientists (Fully Funded)](https://www.opportunitiesforafricans.com/the-ceri-2027-advanced-and-translational-training-att-fellowship-for-early-career-scientists) — Opportunities for Africans — زمالة — أفريقيا — آخر موعد: 2027-02-15
-
-## كل الجديد
-
-- [The CERI 2027 Advanced and Translational Training (ATT) Fellowship for early-career scientists (Fully Funded)](https://www.opportunitiesforafricans.com/the-ceri-2027-advanced-and-translational-training-att-fellowship-for-early-career-scientists) — Opportunities for Africans — زمالة — أفريقيا (عالية) — آخر موعد: 2027-02-15
 
 ## أقرب مواعيد تقديم
 
