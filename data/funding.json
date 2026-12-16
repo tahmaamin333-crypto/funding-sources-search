@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-16T10:17:49Z",
- "count": 250,
+ "updated_at": "2026-12-16T13:15:19Z",
+ "count": 252,
  "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
@@ -1965,6 +1965,39 @@
    "blocked_reason": "منظمات غير حكومية وخيرية أوكرانية بخبرة سنتين+ في مناطق أوكرانية محددة — مش أفراد ومصر مش مؤهلة"
   },
   {
+   "id": "177065610168a1c9",
+   "title": "Open Call: Rome Residency in Drawing, Painting, and Sculpture (UK)",
+   "url": "https://www.fundsforngos.org/how-to-apply/open-call-rome-residency-in-drawing-painting-and-sculpture-uk",
+   "source": "FundsforNGOs",
+   "org": "FundsforNGOs",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دولة: بريطانيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-16",
+   "deadline": "2027-01-15",
+   "tags": [
+    "تمويل",
+    "تعليم"
+   ],
+   "summary": "The British School at Rome is offering a range of fellowships and residencies for 2027-8, targeting researchers and artists from various backgrounds. These opportunities are designed to foster creative and academic excellence in a dynamic interdisciplinary environment. The application deadlines for these programs vary, with the earliest being 15 January 2027. The post Open Call:... [Read More] The post Open Call: Rome Residency in Drawing, Painting, and Sculpture (UK) first appeared on fundsforNGOs - Grants and Resources for Sustainability .",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-16",
+   "first_seen": "2026-12-16 13:15",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
    "id": "b5a5769f7a1d0256",
    "title": "Open Call: Rome Residency in Drawing, Painting, and Sculpture (UK)",
    "url": "https://www2.fundsforngos.org/fellowships/british-school-at-rome-fellowships-and-residencies-for-2027-8",
@@ -1995,7 +2028,8 @@
    "verified_at": "2026-12-16",
    "first_seen": "2026-12-16 07:20",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "duplicate_of": "177065610168a1c9"
   },
   {
    "id": "ae25ccd62734bee7",
@@ -4095,6 +4129,39 @@
    "escalatable": false
   },
   {
+   "id": "0ba090f2a3e581c7",
+   "title": "CFAs: Rebecca Scott Rome Residency for Artists in North West England (UK)",
+   "url": "https://www.fundsforngos.org/how-to-apply/cfas-rebecca-scott-rome-residency-for-artists-in-north-west-england-uk",
+   "source": "FundsforNGOs",
+   "org": "FundsforNGOs",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دولة: بريطانيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-16",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تعليم"
+   ],
+   "summary": "The British School at Rome (BSR) offers an array of fellowships and residencies for the 2027-8 academic year, targeting researchers and artists from the UK and Commonwealth countries. These opportunities provide a unique space for interdisciplinary research and artistic practice in Rome. Applications are due by January 2027 and March 2027, depending on the specific... [Read More] The post CFAs: Rebecca Scott Rome Residency for Artists in North West England (UK) first appeared on fundsforNGOs - Grants and Resources for Sustainability .",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-16",
+   "first_seen": "2026-12-16 13:15",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
    "id": "692fcfed0467ac3b",
    "title": "CFAs: Rebecca Scott Rome Residency for Artists in North West England (UK)",
    "url": "https://www2.fundsforngos.org/fellowships/british-school-at-rome-fellowships-and-residencies-2027-8",
@@ -4125,7 +4192,8 @@
    "verified_at": "2026-12-16",
    "first_seen": "2026-12-16 07:20",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "duplicate_of": "0ba090f2a3e581c7"
   },
   {
    "id": "943c8040357ee06d",
