@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-17T09:36:30Z",
- "count": 263,
- "new_count": 0,
+ "updated_at": "2026-12-17T12:35:31Z",
+ "count": 269,
+ "new_count": 3,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -509,6 +509,39 @@
    "blocked_reason": "محتاجة كيان: شركة خاصة مسجلة بإيرادات تجارية — اتنقلت لتاب «محتاجة كيان»"
   },
   {
+   "id": "121e96b28a077403",
+   "title": "AIM Safety Fellowship 2027",
+   "url": "https://opportunitydesk.org/2026/12/17/aim-safety-fellowship-2027",
+   "source": "Opportunity Desk",
+   "org": "Opportunity Desk",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": "فرد",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-17",
+   "deadline": "2026-12-18",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "Deadline: December 18, 2026 Applications are open for the AIM Safety Fellowship 2027. This 3-month research program offers the opportunity to work alongside AI researchers and contribute to AI safety and security research. AIM Intelligence studies how AI systems fail and builds tools to improve their safety. Stinger tests for vulnerabilities, while Starfort monitors risks [...]",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-17",
+   "first_seen": "2026-12-17 12:35",
+   "is_new": true,
+   "escalatable": true
+  },
+  {
    "id": "afca35ab4b0c4738",
    "title": "The Sasria Bursary Scheme 2027 for young South Africans (Fully Funded)",
    "url": "https://www.opportunitiesforafricans.com/the-sasria-bursary-scheme-2027",
@@ -674,6 +707,40 @@
    "first_seen": "2026-12-11 08:55",
    "is_new": false,
    "escalatable": false
+  },
+  {
+   "id": "f441de55bccb0091",
+   "title": "Hot Job: Global Resilience Partnership Programme Officer",
+   "url": "https://opportunitydesk.org/2026/12/17/global-resilience-partnership-programme-officer",
+   "source": "Opportunity Desk",
+   "org": "Opportunity Desk",
+   "support_type": "برنامج تدريب",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-17",
+   "deadline": "2026-12-21",
+   "tags": [
+    "تكنولوجيا",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Deadline: December 21, 2026 Applications are open for the Global Resilience Partnership Programme Officer position. GRP is recruiting a Programme Officer to join the Secretariat and support their Innovation work. This is a full-time, remote position on a nine-month independent contractor agreement, starting 1 April 2027, with the possibility of renewal. The Programme Officer will [...]",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-17",
+   "first_seen": "2026-12-17 12:35",
+   "is_new": true,
+   "escalatable": true
   },
   {
    "id": "55cf07f6a3463ebf",
@@ -2993,6 +3060,41 @@
    "escalatable": false
   },
   {
+   "id": "c3922329033fcad6",
+   "title": "The Atlantic Fellows for Racial Equity (AFRE) Programme 2027 for young Changemakers ($10,000 in Funding plus Fully Funded in-person convening in Accra, Ghana, and a two-week residency in South Africa)",
+   "url": "https://www.opportunitiesforafricans.com/the-atlantic-fellows-for-racial-equity-afre-programme-2027-for-young-changemakers",
+   "source": "Opportunities for Africans",
+   "org": "Opportunities for Africans",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": "فرد",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-17",
+   "deadline": "2027-02-01",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Application Deadline: February 1st, 2027 Applications are now open for the 2027 Atlantic Fellows for Racial Equity (AFRE) Programme. The Fellowship Experience is a journey of learning, imagination and growth.… The post The Atlantic Fellows for Racial Equity (AFRE) Programme 2027 for young Changemakers ($10,000 in Funding plus Fully Funded in-person convening in Accra, Ghana, and a two-week residency in South Africa)e appeared first on Opportunities For Africans .",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-17",
+   "first_seen": "2026-12-17 12:35",
+   "is_new": true,
+   "escalatable": true
+  },
+  {
    "id": "86335e0e5e4bfa1a",
    "title": "Atlantic Fellows for Racial Equity (AFRE) Programme 2027 (Up to $10,000)",
    "url": "https://opportunitydesk.org/2026/12/17/atlantic-fellows-for-racial-equity-programme-2027",
@@ -4371,6 +4473,108 @@
    "escalatable": false
   },
   {
+   "id": "c6600960c873ea61",
+   "title": "Applications Open for KWI International Fellowships",
+   "url": "https://www.fundsforngos.org/how-to-apply/applications-open-for-kwi-international-fellowships",
+   "source": "FundsforNGOs",
+   "org": "FundsforNGOs",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-17",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "جغرافيا"
+   ],
+   "summary": "The KWI International Fellowships offer a six-month research opportunity for scholars in the humanities, cultural studies, and social sciences at the Institute for Advanced Study in the Humanities (KWI) in Essen, Germany. The fellowship runs from 1 October 2027 to 30 March 2028, providing a platform for interdisciplinary research and collaboration. Applications are due by... [Read More] The post Applications Open for KWI International Fellowships first appeared on fundsforNGOs - Grants and Resources for Sustainability .",
+   "score": 7,
+   "priority": "متوسطة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-17",
+   "first_seen": "2026-12-17 12:35",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
+   "id": "2fbe56b221257d3e",
+   "title": "Open Call for Thyssen KWI Fellowship Program",
+   "url": "https://www.fundsforngos.org/how-to-apply/open-call-for-thyssen-kwi-fellowship-program",
+   "source": "FundsforNGOs",
+   "org": "FundsforNGOs",
+   "support_type": "زمالة",
+   "eligible": "open to outstanding researchers from the humanities, cultural studies, and the social sciences, both international and German, provided they have substantial international research experience",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-17",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا"
+   ],
+   "summary": "The Thyssen @KWI Fellowship offers a six-month research opportunity at the Kulturwissenschaftliches Institut (KWI) in Essen, generously funded by the Fritz Thyssen Foundation. This prestigious fellowship is open to outstanding researchers from the humanities, cultural studies, and the social sciences, both international and German, provided they have substantial international research experience. The fellowship runs from... [Read More] The post Open Call for Thyssen KWI Fellowship Program first appeared on fundsforNGOs - Grants and Resources for Sustainability .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-17",
+   "first_seen": "2026-12-17 12:35",
+   "is_new": true,
+   "escalatable": false,
+   "duplicate_of": "71f90ab297197061"
+  },
+  {
+   "id": "5b4e5011138e855b",
+   "title": "Applications Invited for Thriving Girls Fellowship",
+   "url": "https://www.fundsforngos.org/how-to-apply/applications-invited-for-thriving-girls-fellowship",
+   "source": "FundsforNGOs",
+   "org": "FundsforNGOs",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-17",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "The Thriving Girls Fellowship Program 2027, organized by AMPLIFY Girls, seeks to support early- to mid-career African women researchers. This fellowship aims to generate critical knowledge around issues affecting adolescent girls across Africa. Each fellow will receive a USD 5,000 research grant, mentorship, and opportunities to present their findings. Applications are due by 11 January... [Read More] The post Applications Invited for Thriving Girls Fellowship first appeared on fundsforNGOs - Grants and Resources for Sustainability .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-17",
+   "first_seen": "2026-12-17 12:35",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
    "id": "b3ab4dbd527ce29d",
    "title": "Applications Open for KWI International Fellowships",
    "url": "https://www2.fundsforngos.org/fellowships/applications-open-for-kwi-international-fellowships",
@@ -4402,7 +4606,8 @@
    "verified_at": "2026-12-17",
    "first_seen": "2026-12-17 06:42",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "duplicate_of": "c6600960c873ea61"
   },
   {
    "id": "03527a85a9d3eb13",
@@ -4436,7 +4641,8 @@
    "verified_at": "2026-12-17",
    "first_seen": "2026-12-17 06:42",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "duplicate_of": "5b4e5011138e855b"
   },
   {
    "id": "20534d049c624741",
@@ -8792,5 +8998,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 14
+ "escalatable_count": 17
 }

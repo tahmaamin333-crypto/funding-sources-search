@@ -1,10 +1,24 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-17 09:36 UTC
-- إجمالي الفرص المتاحة: **263**
-- جديد في التشغيل ده: **0**
-- مصادر اتقرأت: 16/17 (فشل: Opportunity Desk)
+- الوقت: 2026-12-17 12:35 UTC
+- إجمالي الفرص المتاحة: **269**
+- جديد في التشغيل ده: **6**
+- مصادر اتقرأت: 16/17 (فشل: AfriLabs)
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
+
+## جديد مناسب لك
+
+- [The Atlantic Fellows for Racial Equity (AFRE) Programme 2027 for young Changemakers ($10,000 in Funding plus Fully Funded in-person convening in Accra, Ghana, and a two-week residency in South Africa)](https://www.opportunitiesforafricans.com/the-atlantic-fellows-for-racial-equity-afre-programme-2027-for-young-changemakers) — Opportunities for Africans — منحة تمويل — أفريقيا — آخر موعد: 2027-02-01
+- [Applications Invited for Thriving Girls Fellowship](https://www.fundsforngos.org/how-to-apply/applications-invited-for-thriving-girls-fellowship) — FundsforNGOs — زمالة — أفريقيا
+
+## كل الجديد
+
+- [The Atlantic Fellows for Racial Equity (AFRE) Programme 2027 for young Changemakers ($10,000 in Funding plus Fully Funded in-person convening in Accra, Ghana, and a two-week residency in South Africa)](https://www.opportunitiesforafricans.com/the-atlantic-fellows-for-racial-equity-afre-programme-2027-for-young-changemakers) — Opportunities for Africans — منحة تمويل — أفريقيا (عالية) — آخر موعد: 2027-02-01
+- [Applications Invited for Thriving Girls Fellowship](https://www.fundsforngos.org/how-to-apply/applications-invited-for-thriving-girls-fellowship) — FundsforNGOs — زمالة — أفريقيا (عالية)
+- [Applications Open for KWI International Fellowships](https://www.fundsforngos.org/how-to-apply/applications-open-for-kwi-international-fellowships) — FundsforNGOs — زمالة — عالمي (متوسطة)
+- [AIM Safety Fellowship 2027](https://opportunitydesk.org/2026/12/17/aim-safety-fellowship-2027) — Opportunity Desk — زمالة — عالمي (منخفضة) — آخر موعد: 2026-12-18
+- [Open Call for Thyssen KWI Fellowship Program](https://www.fundsforngos.org/how-to-apply/open-call-for-thyssen-kwi-fellowship-program) — FundsforNGOs — زمالة — عالمي (منخفضة)
+- [Hot Job: Global Resilience Partnership Programme Officer](https://opportunitydesk.org/2026/12/17/global-resilience-partnership-programme-officer) — Opportunity Desk — برنامج تدريب — عالمي (منخفضة) — آخر موعد: 2026-12-21
 
 ## أقرب مواعيد تقديم
 
