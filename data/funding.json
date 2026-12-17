@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-17T06:42:34Z",
+ "updated_at": "2026-12-17T09:36:30Z",
  "count": 263,
- "new_count": 3,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -1859,7 +1859,7 @@
    "link_code": 403,
    "verified_at": "2026-12-17",
    "first_seen": "2026-12-17 06:42",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2028,7 +2028,7 @@
    "link_code": 403,
    "verified_at": "2026-12-17",
    "first_seen": "2026-12-17 06:42",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -3024,8 +3024,9 @@
    "link_code": 200,
    "verified_at": "2026-12-17",
    "first_seen": "2026-12-17 06:42",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "خارج مجالات أمين: زمالة قيادة في العدالة العرقية (racial equity/racial justice) وبتطلب 5 سنين خبرة في المجال"
   },
   {
    "id": "ff07b13ce579d39f",
@@ -3363,8 +3364,9 @@
    "link_code": 200,
    "verified_at": "2026-12-17",
    "first_seen": "2026-12-17 06:42",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "duplicate_of": "402677c2e9e66916"
   },
   {
    "id": "402677c2e9e66916",
@@ -3529,8 +3531,9 @@
    "link_code": 403,
    "verified_at": "2026-12-17",
    "first_seen": "2026-12-17 06:42",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "خارج مجالات أمين: زمالة بحث ما بعد الدكتوراه في العلوم الإنسانية والاجتماعية (مطلوب دكتوراه وخبرة بحثية دولية)"
   },
   {
    "id": "b0b432b33a039be8",
@@ -4228,7 +4231,7 @@
    "link_code": 403,
    "verified_at": "2026-12-17",
    "first_seen": "2026-12-17 06:42",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -4398,7 +4401,7 @@
    "link_code": 403,
    "verified_at": "2026-12-17",
    "first_seen": "2026-12-17 06:42",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -4432,7 +4435,7 @@
    "link_code": 403,
    "verified_at": "2026-12-17",
    "first_seen": "2026-12-17 06:42",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -4465,7 +4468,7 @@
    "link_code": 403,
    "verified_at": "2026-12-17",
    "first_seen": "2026-12-17 06:42",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -4498,7 +4501,7 @@
    "link_code": 403,
    "verified_at": "2026-12-17",
    "first_seen": "2026-12-17 06:42",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -8789,5 +8792,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 17
+ "escalatable_count": 14
 }
