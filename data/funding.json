@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-17T12:35:31Z",
+ "updated_at": "2026-12-17T15:32:27Z",
  "count": 269,
- "new_count": 3,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -538,7 +538,7 @@
    "link_code": 200,
    "verified_at": "2026-12-17",
    "first_seen": "2026-12-17 12:35",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -739,8 +739,9 @@
    "link_code": 200,
    "verified_at": "2026-12-17",
    "first_seen": "2026-12-17 12:35",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "وظيفة (Programme Officer) مش فرصة تمويل — خارج هدف الأداة"
   },
   {
    "id": "55cf07f6a3463ebf",
@@ -3091,8 +3092,9 @@
    "link_code": 200,
    "verified_at": "2026-12-17",
    "first_seen": "2026-12-17 12:35",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "duplicate_of": "86335e0e5e4bfa1a"
   },
   {
    "id": "86335e0e5e4bfa1a",
@@ -4503,7 +4505,7 @@
    "link_code": 403,
    "verified_at": "2026-12-17",
    "first_seen": "2026-12-17 12:35",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -4536,7 +4538,7 @@
    "link_code": 403,
    "verified_at": "2026-12-17",
    "first_seen": "2026-12-17 12:35",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "duplicate_of": "71f90ab297197061"
   },
@@ -4571,7 +4573,7 @@
    "link_code": 403,
    "verified_at": "2026-12-17",
    "first_seen": "2026-12-17 12:35",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -8998,5 +9000,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 17
+ "escalatable_count": 15
 }
