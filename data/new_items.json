@@ -1,41 +1,5 @@
 {
- "updated_at": "2026-12-18T11:29:47Z",
- "count": 1,
- "items": [
-  {
-   "id": "4f9bd39b81a58129",
-   "title": "Africa AiPreneur Prize 2027 ($200,000 grand prize)",
-   "url": "https://opportunitydesk.org/2026/12/18/africa-aipreneur-prize-2027",
-   "source": "Opportunity Desk",
-   "org": "Opportunity Desk",
-   "support_type": "جائزة",
-   "eligible": "التفاصيل على اللينك",
-   "requirements": "",
-   "how_to_apply": "خطوات التقديم على اللينك",
-   "kind": "فرصة",
-   "region": "أفريقيا",
-   "applicant_type": null,
-   "restricted_to": null,
-   "age_limit": null,
-   "min_age": null,
-   "region_hint": "global",
-   "published": "2026-12-18",
-   "deadline": "2027-01-22",
-   "tags": [
-    "تمويل",
-    "تكنولوجيا",
-    "جغرافيا",
-    "منطقة_مناسبة"
-   ],
-   "summary": "Deadline: January 22, 2027 Applications are invited for the Africa AiPreneur Prize 2027. The Africa AiPreneur Prize is a flagship annual competition powered by Cassava Technologies and AISCA. Cassava Technologies is an open platform where Africa’s AI builders build and grow on African infrastructure. AISCA is a catalyst for Africa’s AI ecosystem, providing compute grants and [...]",
-   "score": 7,
-   "priority": "متوسطة",
-   "link_state": "شغال",
-   "link_code": 200,
-   "verified_at": "2026-12-18",
-   "first_seen": "2026-12-18 11:29",
-   "is_new": true,
-   "escalatable": true
-  }
- ]
+ "updated_at": "2026-12-18T14:23:41Z",
+ "count": 0,
+ "items": []
 }

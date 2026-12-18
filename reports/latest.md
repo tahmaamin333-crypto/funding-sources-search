@@ -1,19 +1,20 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-18 11:29 UTC
-- إجمالي الفرص المتاحة: **289**
-- جديد في التشغيل ده: **2**
+- الوقت: 2026-12-18 14:23 UTC
+- إجمالي الفرص المتاحة: **292**
+- جديد في التشغيل ده: **3**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
 ## جديد مناسب لك
 
-- [Africa AiPreneur Prize 2027 ($200,000 grand prize)](https://opportunitydesk.org/2026/12/18/africa-aipreneur-prize-2027) — Opportunity Desk — جائزة — أفريقيا — آخر موعد: 2027-01-22
+- [Entries Open: International Bursary for Film and TV Postgraduate Studies (South Africa)](https://www.fundsforngos.org/how-to-apply/entries-open-international-bursary-for-film-and-tv-postgraduate-studies-south-africa) — FundsforNGOs — منحة دراسية — أفريقيا — آخر موعد: 2027-01-06
 
 ## كل الجديد
 
-- [Africa AiPreneur Prize 2027 ($200,000 grand prize)](https://opportunitydesk.org/2026/12/18/africa-aipreneur-prize-2027) — Opportunity Desk — جائزة — أفريقيا (عالية) — آخر موعد: 2027-01-22
-- [Coasted Code STEM Educators Fellowship 2027](https://opportunitydesk.org/2026/12/18/coasted-code-stem-educators-fellowship-2027) — Opportunity Desk — زمالة — عالمي (متوسطة)
+- [Entries Open: International Bursary for Film and TV Postgraduate Studies (South Africa)](https://www.fundsforngos.org/how-to-apply/entries-open-international-bursary-for-film-and-tv-postgraduate-studies-south-africa) — FundsforNGOs — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-01-06
+- [Apply Now: Voice Talent Scholarship Program](https://www.fundsforngos.org/how-to-apply/apply-now-voice-talent-scholarship-program) — FundsforNGOs — منحة دراسية — عالمي (متوسطة) — آخر موعد: 2027-04-30
+- [Applications Open for COLOURS Cultural Heritage Pilot Projects](https://www.fundsforngos.org/how-to-apply/applications-open-for-colours-cultural-heritage-pilot-projects) — FundsforNGOs — فرصة تمويل — منطقة: أوروبا (منخفضة)
 
 ## أقرب مواعيد تقديم
 
