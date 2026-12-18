@@ -1,20 +1,10 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-18 14:23 UTC
+- الوقت: 2026-12-18 17:20 UTC
 - إجمالي الفرص المتاحة: **292**
-- جديد في التشغيل ده: **3**
+- جديد في التشغيل ده: **0**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
-
-## جديد مناسب لك
-
-- [Entries Open: International Bursary for Film and TV Postgraduate Studies (South Africa)](https://www.fundsforngos.org/how-to-apply/entries-open-international-bursary-for-film-and-tv-postgraduate-studies-south-africa) — FundsforNGOs — منحة دراسية — أفريقيا — آخر موعد: 2027-01-06
-
-## كل الجديد
-
-- [Entries Open: International Bursary for Film and TV Postgraduate Studies (South Africa)](https://www.fundsforngos.org/how-to-apply/entries-open-international-bursary-for-film-and-tv-postgraduate-studies-south-africa) — FundsforNGOs — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-01-06
-- [Apply Now: Voice Talent Scholarship Program](https://www.fundsforngos.org/how-to-apply/apply-now-voice-talent-scholarship-program) — FundsforNGOs — منحة دراسية — عالمي (متوسطة) — آخر موعد: 2027-04-30
-- [Applications Open for COLOURS Cultural Heritage Pilot Projects](https://www.fundsforngos.org/how-to-apply/applications-open-for-colours-cultural-heritage-pilot-projects) — FundsforNGOs — فرصة تمويل — منطقة: أوروبا (منخفضة)
 
 ## أقرب مواعيد تقديم
 
