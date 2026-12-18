@@ -1,6 +1,18 @@
 {
  "runs": [
   {
+   "at": "2026-12-18T22:44:23Z",
+   "items_total": 292,
+   "new": 0,
+   "sources_ok": 16,
+   "sources_failed": [
+    "Opportunity Desk"
+   ],
+   "dropped_dead_links": 0,
+   "dropped_unverified": 0,
+   "duration_s": 94.6
+  },
+  {
    "at": "2026-12-18T20:16:37Z",
    "items_total": 292,
    "new": 0,
@@ -612,16 +624,6 @@
    "dropped_dead_links": 0,
    "dropped_unverified": 0,
    "duration_s": 13.4
-  },
-  {
-   "at": "2026-12-11T17:29:25Z",
-   "items_total": 192,
-   "new": 1,
-   "sources_ok": 17,
-   "sources_failed": [],
-   "dropped_dead_links": 0,
-   "dropped_unverified": 0,
-   "duration_s": 21.7
   }
  ]
 }
