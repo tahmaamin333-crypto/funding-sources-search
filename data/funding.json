@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-18T09:05:15Z",
- "count": 287,
- "new_count": 7,
+ "updated_at": "2026-12-18T11:29:47Z",
+ "count": 289,
+ "new_count": 1,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -1318,7 +1318,7 @@
    "link_code": 403,
    "verified_at": "2026-12-18",
    "first_seen": "2026-12-18 09:05",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -1487,7 +1487,7 @@
    "link_code": 403,
    "verified_at": "2026-12-18",
    "first_seen": "2026-12-18 09:05",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -1928,8 +1928,9 @@
    "link_code": 200,
    "verified_at": "2026-12-18",
    "first_seen": "2026-12-18 09:05",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "مدفوعة: 5,000 دولار مصاريف + سفر وإقامة على المتقدم، وخارج مجالات أمين (قيادة/سياسات عالمية)"
   },
   {
    "id": "a7f9221274e090d9",
@@ -2669,6 +2670,41 @@
    "escalatable": true
   },
   {
+   "id": "4f9bd39b81a58129",
+   "title": "Africa AiPreneur Prize 2027 ($200,000 grand prize)",
+   "url": "https://opportunitydesk.org/2026/12/18/africa-aipreneur-prize-2027",
+   "source": "Opportunity Desk",
+   "org": "Opportunity Desk",
+   "support_type": "جائزة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-18",
+   "deadline": "2027-01-22",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Deadline: January 22, 2027 Applications are invited for the Africa AiPreneur Prize 2027. The Africa AiPreneur Prize is a flagship annual competition powered by Cassava Technologies and AISCA. Cassava Technologies is an open platform where Africa’s AI builders build and grow on African infrastructure. AISCA is a catalyst for Africa’s AI ecosystem, providing compute grants and [...]",
+   "score": 7,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-18",
+   "first_seen": "2026-12-18 11:29",
+   "is_new": true,
+   "escalatable": true
+  },
+  {
    "id": "d774b390e6337f8a",
    "title": "The Cassava Technologies/AISCA Africa AiPreneur Prize 2027 for African AI Entrepreneurs (US$330,000 cash prize)",
    "url": "https://www.opportunitiesforafricans.com/the-cassava-technologies-aisca-africa-aipreneur-prize-2027",
@@ -3032,8 +3068,9 @@
    "link_code": 403,
    "verified_at": "2026-12-18",
    "first_seen": "2026-12-18 09:05",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "خارج مجالات أمين: جائزة فن فيديو تجريبي"
   },
   {
    "id": "069d3d3b943ee15b",
@@ -3261,7 +3298,7 @@
    "link_code": 403,
    "verified_at": "2026-12-18",
    "first_seen": "2026-12-18 09:05",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -3567,7 +3604,7 @@
    "link_code": 403,
    "verified_at": "2026-12-18",
    "first_seen": "2026-12-18 09:05",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -3705,8 +3742,9 @@
    "link_code": 403,
    "verified_at": "2026-12-18",
    "first_seen": "2026-12-18 09:05",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "duplicate_of": "402677c2e9e66916"
   },
   {
    "id": "5703b9927979e04e",
@@ -4109,8 +4147,9 @@
    "link_code": 200,
    "verified_at": "2026-12-18",
    "first_seen": "2026-12-18 09:05",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "محتاجة كيان: الجوائز لمؤسسات ومراكز تدريب مهني (TVET) — اتنقلت لتاب «محتاجة كيان»"
   },
   {
    "id": "512217c31319d25c",
@@ -4746,8 +4785,9 @@
    "link_code": 403,
    "verified_at": "2026-12-18",
    "first_seen": "2026-12-18 09:05",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "لطلبة جامعات مسجلين فقط + تدوينة فيها باكلينك (Voice Talent Online) — أمين مش طالب"
   },
   {
    "id": "e6b9ddf699990bca",
@@ -4780,8 +4820,9 @@
    "link_code": 403,
    "verified_at": "2026-12-18",
    "first_seen": "2026-12-18 09:05",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "لطلبة جامعات مسجلين فقط (Voice Talent Online) — أمين مش طالب"
   },
   {
    "id": "c854c9715318de8e",
@@ -4814,8 +4855,9 @@
    "link_code": 403,
    "verified_at": "2026-12-18",
    "first_seen": "2026-12-18 09:05",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "لطلبة جامعات مسجلين فقط (Voice Talent Online) — أمين مش طالب"
   },
   {
    "id": "bbf45fc6ad41df4c",
@@ -4916,7 +4958,7 @@
    "link_code": 403,
    "verified_at": "2026-12-18",
    "first_seen": "2026-12-18 09:05",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -4953,6 +4995,40 @@
    "escalatable": false
   },
   {
+   "id": "f307e1dcb6b6afc6",
+   "title": "Coasted Code STEM Educators Fellowship 2027",
+   "url": "https://opportunitydesk.org/2026/12/18/coasted-code-stem-educators-fellowship-2027",
+   "source": "Opportunity Desk",
+   "org": "Opportunity Desk",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-18",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "تعليم"
+   ],
+   "summary": "Deadline: Ongoing Applications are open for the Coasted Code STEM Educators Fellowship 2027. A fellowship for teachers and early-career educators who want to bring coding, AI and STEM into their schools, with training and support from the Coasted Code team. Coasted Code is a STEM.org Accredited school teaching AI, coding and robotics to children aged [...]",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-18",
+   "first_seen": "2026-12-18 11:29",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
    "id": "593d550bb0718953",
    "title": "Applications Open for SPAR AI Safety Fellowship",
    "url": "https://www2.fundsforngos.org/individuals/applications-open-for-spar-ai-safety-fellowship",
@@ -4983,7 +5059,7 @@
    "link_code": 403,
    "verified_at": "2026-12-18",
    "first_seen": "2026-12-18 09:05",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -5016,7 +5092,7 @@
    "link_code": 403,
    "verified_at": "2026-12-18",
    "first_seen": "2026-12-18 09:05",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -9614,5 +9690,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 22
+ "escalatable_count": 16
 }
