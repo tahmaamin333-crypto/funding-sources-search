@@ -1,5 +1,41 @@
 {
- "updated_at": "2026-12-18T03:13:35Z",
- "count": 0,
- "items": []
+ "updated_at": "2026-12-18T06:09:11Z",
+ "count": 1,
+ "items": [
+  {
+   "id": "d774b390e6337f8a",
+   "title": "The Cassava Technologies/AISCA Africa AiPreneur Prize 2027 for African AI Entrepreneurs (US$330,000 cash prize)",
+   "url": "https://www.opportunitiesforafricans.com/the-cassava-technologies-aisca-africa-aipreneur-prize-2027",
+   "source": "Opportunities for Africans",
+   "org": "Opportunities for Africans",
+   "support_type": "جائزة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-18",
+   "deadline": "2027-01-22",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Application Deadline: 22 January 2027 Applications are now open for the 2027 Cassava Technologies/AISCA Africa AiPreneur Prize. The Africa AiPreneur Prize is a flagship annual competition powered by Cassava Technologies… The post The Cassava Technologies/AISCA Africa AiPreneur Prize 2027 for African AI Entrepreneurs (US$330,000 cash prize) appeared first on Opportunities For Africans .",
+   "score": 7,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-18",
+   "first_seen": "2026-12-18 06:09",
+   "is_new": true,
+   "escalatable": true
+  }
+ ]
 }

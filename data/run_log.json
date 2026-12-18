@@ -1,6 +1,16 @@
 {
  "runs": [
   {
+   "at": "2026-12-18T06:09:11Z",
+   "items_total": 273,
+   "new": 4,
+   "sources_ok": 17,
+   "sources_failed": [],
+   "dropped_dead_links": 0,
+   "dropped_unverified": 0,
+   "duration_s": 15.0
+  },
+  {
    "at": "2026-12-18T03:13:35Z",
    "items_total": 269,
    "new": 0,
@@ -613,16 +623,6 @@
    "dropped_dead_links": 0,
    "dropped_unverified": 0,
    "duration_s": 115.0
-  },
-  {
-   "at": "2026-12-10T21:52:01Z",
-   "items_total": 164,
-   "new": 2,
-   "sources_ok": 17,
-   "sources_failed": [],
-   "dropped_dead_links": 0,
-   "dropped_unverified": 0,
-   "duration_s": 10.7
   }
  ]
 }

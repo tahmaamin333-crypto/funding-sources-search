@@ -1,10 +1,22 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-18 03:13 UTC
-- إجمالي الفرص المتاحة: **269**
-- جديد في التشغيل ده: **0**
+- الوقت: 2026-12-18 06:09 UTC
+- إجمالي الفرص المتاحة: **273**
+- جديد في التشغيل ده: **4**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
+
+## جديد مناسب لك
+
+- [The Cassava Technologies/AISCA Africa AiPreneur Prize 2027 for African AI Entrepreneurs (US$330,000 cash prize)](https://www.opportunitiesforafricans.com/the-cassava-technologies-aisca-africa-aipreneur-prize-2027) — Opportunities for Africans — جائزة — أفريقيا — آخر موعد: 2027-01-22
+- [Apply for Package 2 – East Africa City Corridor – Secondary Cities and Migration Dynamics – Phase 3](https://www2.fundsforngos.org/fellowships/apply-for-package-2-east-africa-city-corridor-secondary-cities-and-migration-dynamics-phase-3) — FundsforNGOs (2) — فرصة تمويل — أفريقيا
+
+## كل الجديد
+
+- [The Cassava Technologies/AISCA Africa AiPreneur Prize 2027 for African AI Entrepreneurs (US$330,000 cash prize)](https://www.opportunitiesforafricans.com/the-cassava-technologies-aisca-africa-aipreneur-prize-2027) — Opportunities for Africans — جائزة — أفريقيا (عالية) — آخر موعد: 2027-01-22
+- [Apply for Package 2 – East Africa City Corridor – Secondary Cities and Migration Dynamics – Phase 3](https://www2.fundsforngos.org/fellowships/apply-for-package-2-east-africa-city-corridor-secondary-cities-and-migration-dynamics-phase-3) — FundsforNGOs (2) — فرصة تمويل — أفريقيا (عالية)
+- [RFAs: Indigenous Business Award Program (Canada)](https://www2.fundsforngos.org/fellowships/rfas-indigenous-business-award-program-canada) — FundsforNGOs (2) — جائزة — دولة: كندا (منخفضة) — آخر موعد: 2027-02-15
+- [Apply now for Lifelong Learning Council of Red Deer Adult Learning Grants (Canada)](https://www2.fundsforngos.org/fellowships/apply-now-for-lifelong-learning-council-of-red-deer-adult-learning-grants-canada) — FundsforNGOs (2) — منحة تمويل — دولة: كندا (منخفضة)
 
 ## أقرب مواعيد تقديم
 
