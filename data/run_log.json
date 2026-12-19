@@ -1,6 +1,19 @@
 {
  "runs": [
   {
+   "at": "2026-12-19T01:42:12Z",
+   "items_total": 292,
+   "new": 0,
+   "sources_ok": 15,
+   "sources_failed": [
+    "Opportunity Desk",
+    "AfriLabs"
+   ],
+   "dropped_dead_links": 0,
+   "dropped_unverified": 0,
+   "duration_s": 167.6
+  },
+  {
    "at": "2026-12-18T22:44:23Z",
    "items_total": 292,
    "new": 0,
@@ -614,16 +627,6 @@
    "dropped_dead_links": 0,
    "dropped_unverified": 0,
    "duration_s": 10.0
-  },
-  {
-   "at": "2026-12-11T19:36:25Z",
-   "items_total": 193,
-   "new": 1,
-   "sources_ok": 17,
-   "sources_failed": [],
-   "dropped_dead_links": 0,
-   "dropped_unverified": 0,
-   "duration_s": 13.4
   }
  ]
 }

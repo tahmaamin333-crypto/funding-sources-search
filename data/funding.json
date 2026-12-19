@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T22:44:23Z",
+ "updated_at": "2026-12-19T01:42:12Z",
  "count": 292,
  "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
@@ -539,7 +539,7 @@
    "verified_at": "2026-12-17",
    "first_seen": "2026-12-17 12:35",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false
   },
   {
    "id": "afca35ab4b0c4738",
@@ -9798,5 +9798,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 15
+ "escalatable_count": 14
 }
