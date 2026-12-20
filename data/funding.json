@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-20T06:35:30Z",
- "count": 292,
+ "updated_at": "2026-12-20T09:35:08Z",
+ "count": 293,
  "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
@@ -5065,6 +5065,39 @@
    "verified_at": "2026-12-16",
    "first_seen": "2026-12-16 07:20",
    "is_new": false,
+   "escalatable": false
+  },
+  {
+   "id": "bdfda80e7145ab96",
+   "title": "20+ Grants for Women’s Rights, Leadership & Gender Equality – Up to USD 50,000",
+   "url": "https://www2.fundsforngos.org/listing/20-grants-for-womens-rights-leadership-gender-equality-up-to-usd-50000",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-20",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تعليم"
+   ],
+   "summary": "[December 2026] Women’s empowerment goes beyond equal rights – it also means creating opportunities for women to lead, learn, earn and participate in decision-making. This collection brings together 20+ funding opportunities supporting initiatives focused on women’s rights, leadership, education, economic independence and gender equality. With grants of up to USD 50,000, these opportunities can help... [Read More] The post 20+ Grants for Women’s Rights, Leadership & Gender Equality – Up to USD 50,000 first appeared on fundsforNGOs .",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-20",
+   "first_seen": "2026-12-20 09:35",
+   "is_new": true,
    "escalatable": false
   },
   {
