@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T18:21:46Z",
+ "updated_at": "2026-12-20T21:22:52Z",
  "count": 294,
  "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
@@ -5100,7 +5100,8 @@
    "verified_at": "2026-12-20",
    "first_seen": "2026-12-20 18:19",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "صفحة تجميع (لستة 60 منحة ماجستير/دكتوراه) — مش فرصة واحدة بموعد وتقديم"
   },
   {
    "id": "bdfda80e7145ab96",
