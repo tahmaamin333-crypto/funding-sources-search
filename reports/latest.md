@@ -1,10 +1,18 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-20 15:29 UTC
-- إجمالي الفرص المتاحة: **293**
-- جديد في التشغيل ده: **0**
+- الوقت: 2026-12-20 18:19 UTC
+- إجمالي الفرص المتاحة: **294**
+- جديد في التشغيل ده: **1**
 - مصادر اتقرأت: 14/17 (فشل: FundsforNGOs (2), AfterSchoolAfrica, AfriLabs)
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
+
+## جديد مناسب لك
+
+- [60 Master’s, PhD Scholarships and Fellowship Opportunities Currently Open – December 20, 2026.](https://opportunitydesk.org/2026/12/20/60-masters-phd-scholarships-and-fellowship-opportunities) — Opportunity Desk — زمالة — أفريقيا
+
+## كل الجديد
+
+- [60 Master’s, PhD Scholarships and Fellowship Opportunities Currently Open – December 20, 2026.](https://opportunitydesk.org/2026/12/20/60-masters-phd-scholarships-and-fellowship-opportunities) — Opportunity Desk — زمالة — أفريقيا (عالية)
 
 ## أقرب مواعيد تقديم
 

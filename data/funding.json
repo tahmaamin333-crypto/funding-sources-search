@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-20T15:29:33Z",
- "count": 293,
+ "updated_at": "2026-12-20T18:19:18Z",
+ "count": 294,
  "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
@@ -5065,6 +5065,41 @@
    "verified_at": "2026-12-16",
    "first_seen": "2026-12-16 07:20",
    "is_new": false,
+   "escalatable": false
+  },
+  {
+   "id": "a810445577d560a5",
+   "title": "60 Master’s, PhD Scholarships and Fellowship Opportunities Currently Open – December 20, 2026.",
+   "url": "https://opportunitydesk.org/2026/12/20/60-masters-phd-scholarships-and-fellowship-opportunities",
+   "source": "Opportunity Desk",
+   "org": "Opportunity Desk",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-20",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "1. University of Nottingham Developing Solutions Masters Scholarship 2027-2028The University of Nottingham Developing Solutions Masters Scholarship supports international students from Africa, India and selected Commonwealth countries who want to pursue a full-time master’s degree in the United Kingdom and contribute to the development of their home countries. The scholarship covers either 50% or 100% of [...]",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-20",
+   "first_seen": "2026-12-20 18:19",
+   "is_new": true,
    "escalatable": false
   },
   {

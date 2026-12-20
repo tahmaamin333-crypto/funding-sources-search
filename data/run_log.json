@@ -1,6 +1,20 @@
 {
  "runs": [
   {
+   "at": "2026-12-20T18:19:18Z",
+   "items_total": 294,
+   "new": 1,
+   "sources_ok": 14,
+   "sources_failed": [
+    "FundsforNGOs (2)",
+    "AfterSchoolAfrica",
+    "AfriLabs"
+   ],
+   "dropped_dead_links": 0,
+   "dropped_unverified": 0,
+   "duration_s": 115.6
+  },
+  {
    "at": "2026-12-20T15:29:33Z",
    "items_total": 293,
    "new": 0,
@@ -618,16 +632,6 @@
    "dropped_dead_links": 0,
    "dropped_unverified": 0,
    "duration_s": 11.4
-  },
-  {
-   "at": "2026-12-13T13:49:22Z",
-   "items_total": 195,
-   "new": 0,
-   "sources_ok": 17,
-   "sources_failed": [],
-   "dropped_dead_links": 0,
-   "dropped_unverified": 0,
-   "duration_s": 14.4
   }
  ]
 }
