@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T09:35:08Z",
+ "updated_at": "2026-12-20T12:34:43Z",
  "count": 293,
  "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
@@ -5097,8 +5097,9 @@
    "link_code": 403,
    "verified_at": "2026-12-20",
    "first_seen": "2026-12-20 09:35",
-   "is_new": true,
-   "escalatable": false
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "صفحة تجميع (لستة 20+ منحة) — مش فرصة واحدة بموعد وتقديم"
   },
   {
    "id": "d38535738795f334",

@@ -1,14 +1,10 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-20 09:35 UTC
+- الوقت: 2026-12-20 12:34 UTC
 - إجمالي الفرص المتاحة: **293**
-- جديد في التشغيل ده: **1**
-- مصادر اتقرأت: 17/17
+- جديد في التشغيل ده: **0**
+- مصادر اتقرأت: 15/17 (فشل: FundsforNGOs (2), AfterSchoolAfrica)
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
-
-## كل الجديد
-
-- [20+ Grants for Women’s Rights, Leadership & Gender Equality – Up to USD 50,000](https://www2.fundsforngos.org/listing/20-grants-for-womens-rights-leadership-gender-equality-up-to-usd-50000) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
 
 ## أقرب مواعيد تقديم
 
