@@ -1,10 +1,31 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-21 03:19 UTC
-- إجمالي الفرص المتاحة: **294**
-- جديد في التشغيل ده: **0**
-- مصادر اتقرأت: 15/17 (فشل: FundsforNGOs (2), AfterSchoolAfrica)
+- الوقت: 2026-12-21 06:19 UTC
+- إجمالي الفرص المتاحة: **305**
+- جديد في التشغيل ده: **11**
+- مصادر اتقرأت: 16/17 (فشل: AfterSchoolAfrica)
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
+
+## جديد مناسب لك
+
+- [Submissions Open for Innovation Transfer Grants in Sustainable Food Systems](https://www2.fundsforngos.org/fellowships/submissions-open-for-innovation-transfer-grants-in-sustainable-food-systems) — FundsforNGOs (2) — منحة تمويل — أفريقيا
+- [Call for Proposals: Research Grants on University Ecosystems](https://www2.fundsforngos.org/fellowships/call-for-proposals-research-grants-on-university-ecosystems) — FundsforNGOs (2) — منحة تمويل — أفريقيا — آخر موعد: 2027-01-16
+- [Rosalynn Carter Fellowships for Mental Health Journalism 2027-2028 ($10,000 stipend)](https://opportunitydesk.org/2026/12/21/rosalynn-carter-fellowships-for-mental-health-journalism-2027-2028) — Opportunity Desk — زمالة — الشرق الأوسط — آخر موعد: 2027-03-01
+- [Call for Proposals: Supporting New Art and Health Projects (Ireland)](https://www2.fundsforngos.org/fellowships/call-for-proposals-supporting-new-art-and-health-projects-ireland) — FundsforNGOs (2) — فرصة تمويل — دول نامية
+
+## كل الجديد
+
+- [Submissions Open for Innovation Transfer Grants in Sustainable Food Systems](https://www2.fundsforngos.org/fellowships/submissions-open-for-innovation-transfer-grants-in-sustainable-food-systems) — FundsforNGOs (2) — منحة تمويل — أفريقيا (عالية)
+- [Call for Proposals: Research Grants on University Ecosystems](https://www2.fundsforngos.org/fellowships/call-for-proposals-research-grants-on-university-ecosystems) — FundsforNGOs (2) — منحة تمويل — أفريقيا (عالية) — آخر موعد: 2027-01-16
+- [Rosalynn Carter Fellowships for Mental Health Journalism 2027-2028 ($10,000 stipend)](https://opportunitydesk.org/2026/12/21/rosalynn-carter-fellowships-for-mental-health-journalism-2027-2028) — Opportunity Desk — زمالة — الشرق الأوسط (عالية) — آخر موعد: 2027-03-01
+- [Call for Proposals: Supporting New Art and Health Projects (Ireland)](https://www2.fundsforngos.org/fellowships/call-for-proposals-supporting-new-art-and-health-projects-ireland) — FundsforNGOs (2) — فرصة تمويل — دول نامية (عالية)
+- [Apply for PIKSH Scientific Research Infrastructure Program (Albania)](https://www2.fundsforngos.org/fellowships/apply-for-piksh-scientific-research-infrastructure-program-albania) — FundsforNGOs (2) — برنامج تدريب — عالمي (متوسطة) — آخر موعد: 2027-02-05
+- [Australia-India Cyber and Critical Technology Partnership Grant](https://www2.fundsforngos.org/fellowships/australia-india-cyber-and-critical-technology-partnership-grant) — FundsforNGOs (2) — منحة تمويل — دولة: الهند (منخفضة) — آخر موعد: 2027-01-27
+- [Call for Applications: Upward Bound Grant Program (United States)](https://www2.fundsforngos.org/fellowships/call-for-applications-upward-bound-grant-program-united-states) — FundsforNGOs (2) — منحة تمويل — دولة: أمريكا (منخفضة) — آخر موعد: 2027-02-01
+- [CFPs: Arts in Education Portal Documentation Award (Ireland)](https://www2.fundsforngos.org/individuals/cfps-arts-in-education-portal-documentation-award-ireland) — FundsforNGOs (2) — جائزة — دولة: أيرلندا (منخفضة) — آخر موعد: 2027-02-15
+- [CFAs: AnimaLingo Language Grant for Underfunded Schools (US)](https://www2.fundsforngos.org/individuals/cfas-animalingo-language-grant-for-underfunded-schools-us) — FundsforNGOs (2) — منحة تمويل — دولة: أمريكا (منخفضة)
+- [Nominations Open for Graduate Study Programme](https://www2.fundsforngos.org/fellowships/nominations-open-for-graduate-study-programme) — FundsforNGOs (2) — برنامج تدريب — عالمي (منخفضة)
+- [CFAs: School and Early Childhood Centre Playground Funding (New Zealand)](https://www2.fundsforngos.org/cat/cfas-school-and-early-childhood-centre-playground-funding-new-zealand) — FundsforNGOs (2) — منحة تمويل — دولة: نيوزيلندا (منخفضة)
 
 ## أقرب مواعيد تقديم
 

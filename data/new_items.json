@@ -1,5 +1,75 @@
 {
- "updated_at": "2026-12-21T03:19:20Z",
- "count": 0,
- "items": []
+ "updated_at": "2026-12-21T06:19:55Z",
+ "count": 2,
+ "items": [
+  {
+   "id": "d974950b82f69d30",
+   "title": "Call for Proposals: Research Grants on University Ecosystems",
+   "url": "https://www2.fundsforngos.org/fellowships/call-for-proposals-research-grants-on-university-ecosystems",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-21",
+   "deadline": "2027-01-16",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "The Council for the Development of Social Science Research in Africa (CODESRIA) invites African researchers to submit proposals for research grants on university ecosystems. This initiative, funded by the Andrew Carnegie Foundation, supports research in higher education, gender, academic freedom, and associational life in African universities. The deadline for submission is 16 January 2027. The post Call for Proposals: Research Grants on University Ecosystems first appeared on fundsforNGOs .",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-21",
+   "first_seen": "2026-12-21 06:19",
+   "is_new": true,
+   "escalatable": true
+  },
+  {
+   "id": "a16c3f3a41270f5f",
+   "title": "Apply for PIKSH Scientific Research Infrastructure Program (Albania)",
+   "url": "https://www2.fundsforngos.org/fellowships/apply-for-piksh-scientific-research-infrastructure-program-albania",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "برنامج تدريب",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-21",
+   "deadline": "2027-02-05",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "تعليم"
+   ],
+   "summary": "The Ministry of Education and the National Agency of Scientific Research and Innovation (NASRI) in Albania have announced a call for funding under the Scientific Research Infrastructure Program (PIKSH) 2027. This initiative aims to support projects that develop, upgrade, expand, integrate, or operationalize scientific research infrastructure within public higher education institutions in Albania. The application deadline is 5 February 2027. The post Apply for PIKSH Scientific Research Infrastructure Program (Albania) first appeared on fundsforNGOs .",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-21",
+   "first_seen": "2026-12-21 06:19",
+   "is_new": true,
+   "escalatable": true
+  }
+ ]
 }
