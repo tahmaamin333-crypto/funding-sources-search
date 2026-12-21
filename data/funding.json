@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-21T09:14:23Z",
- "count": 316,
- "new_count": 1,
+ "updated_at": "2026-12-21T12:09:05Z",
+ "count": 318,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -1965,8 +1965,9 @@
    "link_code": 200,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 09:14",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "لطلبة البكالوريوس فقط — أمين 43 ومش طالب"
   },
   {
    "id": "7e5320ee68e2ea47",
@@ -2134,7 +2135,7 @@
    "link_code": 403,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 09:14",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2302,8 +2303,9 @@
    "link_code": 200,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 09:14",
-   "is_new": true,
-   "escalatable": false
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "صفحة تجميع/لستة منح في 4 دول — مش فرصة واحدة بموعد وتقديم"
   },
   {
    "id": "b5a3cac0ac89778a",
@@ -2336,8 +2338,9 @@
    "link_code": 200,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 09:14",
-   "is_new": true,
-   "escalatable": false
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "صفحة تجميع (Top 10 منح في الدنمارك) — مش فرصة واحدة بموعد وتقديم"
   },
   {
    "id": "2d8f22128460c231",
@@ -4289,7 +4292,7 @@
    "link_code": 403,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 09:14",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -4797,6 +4800,72 @@
    "escalatable": false
   },
   {
+   "id": "ad90562a502eadf9",
+   "title": "RFAs: Coordination of Transition Labs for Future Living Environments Grant (Sweden)",
+   "url": "https://www.fundsforngos.org/how-to-apply/rfas-coordination-of-transition-labs-for-future-living-environments-grant-sweden",
+   "source": "FundsforNGOs",
+   "org": "FundsforNGOs",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دولة: السويد",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-21",
+   "deadline": "2027-03-08",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "The Swedish innovation agency Vinnova invites proposals for coordinating transition labs under the ShiftSweden program. This initiative aims to develop methodologies for lab coordination, enhancing innovation and sustainability in Sweden’s living environments. The application deadline is 8 March 2027, at 14:00. The post RFAs: Coordination of Transition Labs for Future Living Environments Grant (Sweden) first... [Read More] The post RFAs: Coordination of Transition Labs for Future Living Environments Grant (Sweden) first appeared on fundsforNGOs - Grants and Resources for Sustainability .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-21",
+   "first_seen": "2026-12-21 12:09",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
+   "id": "220d55ff8e35d1cc",
+   "title": "Apply now for Innovation in Transition Labs for Future Living Environments in Sweden",
+   "url": "https://www.fundsforngos.org/how-to-apply/apply-now-for-innovation-in-transition-labs-for-future-living-environments-in-sweden",
+   "source": "FundsforNGOs",
+   "org": "FundsforNGOs",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دولة: السويد",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-21",
+   "deadline": "2027-03-08",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "Vinnova, in collaboration with the Swedish Energy Agency and Formas, is inviting project proposals for its funding call “Innovation in Transition Labs for Future Living Environments” under the ShiftSweden program. This initiative aims to foster innovation in creating attractive, accessible, and sustainable living environments across Sweden. Applications close on 8 March 2027 at 2 PM.... [Read More] The post Apply now for Innovation in Transition Labs for Future Living Environments in Sweden first appeared on fundsforNGOs - Grants and Resources for Sustainability .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-21",
+   "first_seen": "2026-12-21 12:09",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
    "id": "7e199ed4cfa05b8d",
    "title": "RFAs: Coordination of Transition Labs for Future Living Environments Grant (Sweden)",
    "url": "https://www2.fundsforngos.org/fellowships/rfas-coordination-of-transition-labs-for-future-living-environments-grant-sweden",
@@ -4826,8 +4895,9 @@
    "link_code": 403,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 09:14",
-   "is_new": true,
-   "escalatable": false
+   "is_new": false,
+   "escalatable": false,
+   "duplicate_of": "ad90562a502eadf9"
   },
   {
    "id": "9e5a4902ac450ed7",
@@ -4859,8 +4929,9 @@
    "link_code": 403,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 09:14",
-   "is_new": true,
-   "escalatable": false
+   "is_new": false,
+   "escalatable": false,
+   "duplicate_of": "220d55ff8e35d1cc"
   },
   {
    "id": "c4d4dcb42ec1f322",
@@ -5535,7 +5606,7 @@
    "link_code": 403,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 09:14",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -5570,7 +5641,7 @@
    "link_code": 403,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 09:14",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -5604,7 +5675,7 @@
    "link_code": 403,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 09:14",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -5639,7 +5710,7 @@
    "link_code": 403,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 09:14",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -10611,5 +10682,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 15
+ "escalatable_count": 14
 }

@@ -1,24 +1,15 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-21 09:14 UTC
-- إجمالي الفرص المتاحة: **316**
-- جديد في التشغيل ده: **11**
-- مصادر اتقرأت: 14/17 (فشل: Opportunity Desk, AfterSchoolAfrica, AfriLabs)
+- الوقت: 2026-12-21 12:09 UTC
+- إجمالي الفرص المتاحة: **318**
+- جديد في التشغيل ده: **2**
+- مصادر اتقرأت: 14/17 (فشل: Opportunity Desk, Opportunity Desk - Grants, AfterSchoolAfrica)
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
 ## كل الجديد
 
-- [Applications Open for Sustainable Tourism Product Accelerator in Uganda](https://www2.fundsforngos.org/fellowships/applications-open-for-sustainable-tourism-product-accelerator-in-uganda) — FundsforNGOs (2) — مسرعة أعمال — عالمي (متوسطة)
-- [Global Undergraduate Exchange Program (Global UGRAD)](https://www.scholars4dev.com/global-undergraduate-exchange-program-global-ugrad) — Scholars4Dev — برنامج تدريب — عالمي (متوسطة) — آخر موعد: 2027-01-11
-- [Top 10 Scholarships in Denmark for International Students](https://www.scholars4dev.com/scholarships-in-denmark-for-international-students) — Scholars4Dev — منحة دراسية — عالمي (متوسطة) — آخر موعد: 2027-01-15
-- [Call for Nominations: WRI Ross Center Prize for Cities](https://www2.fundsforngos.org/fellowships/call-for-nominations-wri-ross-center-prize-for-cities) — FundsforNGOs (2) — جائزة — عالمي (منخفضة) — آخر موعد: 2027-01-13
-- [Call for Proposals: Mobilising Innovation Collaboration with Ukraine (Sweden)](https://www2.fundsforngos.org/fellowships/call-for-proposals-mobilising-innovation-collaboration-with-ukraine-sweden) — FundsforNGOs (2) — فرصة تمويل — دولة: السويد (منخفضة) — آخر موعد: 2027-02-16
-- [RFAs: Coordination of Transition Labs for Future Living Environments Grant (Sweden)](https://www2.fundsforngos.org/fellowships/rfas-coordination-of-transition-labs-for-future-living-environments-grant-sweden) — FundsforNGOs (2) — منحة تمويل — دولة: السويد (منخفضة) — آخر موعد: 2027-03-08
-- [Apply now for Innovation in Transition Labs for Future Living Environments in Sweden](https://www2.fundsforngos.org/fellowships/apply-now-for-innovation-in-transition-labs-for-future-living-environments-in-sweden) — FundsforNGOs (2) — فرصة تمويل — دولة: السويد (منخفضة) — آخر موعد: 2027-03-08
-- [Call for Applications: IOTPD Philippe Braunschweig Grant](https://www2.fundsforngos.org/employment-labor-2/call-for-applications-iotpd-philippe-braunschweig-grant) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
-- [Nominations Open for GCSP Prize for Transformative Futures in Peace and Security](https://www2.fundsforngos.org/fellowships/nominations-open-for-gcsp-prize-for-transformative-futures-in-peace-and-security) — FundsforNGOs (2) — جائزة — عالمي (منخفضة)
-- [New Scholarships in the USA, Denmark, Taiwan and Japan](https://www.scholars4dev.com/new-scholarships-in-the-usa-denmark-taiwan-and-japan) — Scholars4Dev — منحة دراسية — دولة: بريطانيا (منخفضة) — آخر موعد: 2027-01-15
-- [Call for Project Proposals: European Solidarity Corps](https://www2.fundsforngos.org/fellowships/call-for-project-proposals-european-solidarity-corps) — FundsforNGOs (2) — فرصة تمويل — منطقة: أوروبا (منخفضة)
+- [RFAs: Coordination of Transition Labs for Future Living Environments Grant (Sweden)](https://www.fundsforngos.org/how-to-apply/rfas-coordination-of-transition-labs-for-future-living-environments-grant-sweden) — FundsforNGOs — منحة تمويل — دولة: السويد (منخفضة) — آخر موعد: 2027-03-08
+- [Apply now for Innovation in Transition Labs for Future Living Environments in Sweden](https://www.fundsforngos.org/how-to-apply/apply-now-for-innovation-in-transition-labs-for-future-living-environments-in-sweden) — FundsforNGOs — فرصة تمويل — دولة: السويد (منخفضة) — آخر موعد: 2027-03-08
 
 ## أقرب مواعيد تقديم
 

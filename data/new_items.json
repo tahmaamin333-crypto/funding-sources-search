@@ -1,41 +1,5 @@
 {
- "updated_at": "2026-12-21T09:14:23Z",
- "count": 1,
- "items": [
-  {
-   "id": "d6e5fb311ba50e59",
-   "title": "Global Undergraduate Exchange Program (Global UGRAD)",
-   "url": "https://www.scholars4dev.com/global-undergraduate-exchange-program-global-ugrad",
-   "source": "Scholars4Dev",
-   "org": "Scholars4Dev",
-   "support_type": "برنامج تدريب",
-   "eligible": "open to undergraduate students from participating countries",
-   "requirements": "",
-   "how_to_apply": "خطوات التقديم على اللينك",
-   "kind": "فرصة",
-   "region": "عالمي",
-   "applicant_type": null,
-   "restricted_to": null,
-   "age_limit": null,
-   "min_age": 18,
-   "region_hint": "developing",
-   "published": "2026-12-21",
-   "deadline": "2027-01-11",
-   "tags": [
-    "تمويل",
-    "جغرافيا",
-    "تعليم",
-    "منطقة_مناسبة"
-   ],
-   "summary": "Global UGRAD scholarships for 2027-28 are open to undergraduate students from participating countries. The scholarships cover one semester of non-degree study at a US college or university, with travel, tuition, room and board, insurance and a stipend. Deadline is 11 January 2027. Read more » The post Global Undergraduate Exchange Program (Global UGRAD) first appeared on Scholars4DeV .",
-   "score": 6,
-   "priority": "متوسطة",
-   "link_state": "شغال",
-   "link_code": 200,
-   "verified_at": "2026-12-21",
-   "first_seen": "2026-12-21 09:14",
-   "is_new": true,
-   "escalatable": true
-  }
- ]
+ "updated_at": "2026-12-21T12:09:05Z",
+ "count": 0,
+ "items": []
 }
