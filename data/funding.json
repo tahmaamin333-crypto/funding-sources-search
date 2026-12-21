@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-21T20:28:50Z",
+ "updated_at": "2026-12-21T23:00:33Z",
  "count": 329,
- "new_count": 2,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -944,8 +944,9 @@
    "link_code": 200,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 20:28",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "لطلبة البكالوريوس المسجلين فقط (18+) — أمين 43 ومش طالب"
   },
   {
    "id": "af83a2919ee46df4",
@@ -1354,7 +1355,7 @@
    "link_code": 200,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 20:28",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2034,7 +2035,7 @@
    "link_code": 200,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 20:28",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -3120,7 +3121,7 @@
    "link_code": 200,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 20:28",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -3558,7 +3559,7 @@
    "link_code": 200,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 20:28",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -5888,8 +5889,9 @@
    "link_code": 200,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 20:28",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "محتاجة كيان: منح عينية لمنظمات لتطوير سوفتوير — اتنقلت لتاب «محتاجة كيان»"
   },
   {
    "id": "a2ee94f4debdb911",
@@ -5922,7 +5924,7 @@
    "link_code": 200,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 20:28",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -5955,7 +5957,7 @@
    "link_code": 200,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 20:28",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -11064,5 +11066,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 16
+ "escalatable_count": 14
 }
