@@ -1,6 +1,20 @@
 {
  "runs": [
   {
+   "at": "2026-12-21T09:14:23Z",
+   "items_total": 316,
+   "new": 11,
+   "sources_ok": 14,
+   "sources_failed": [
+    "Opportunity Desk",
+    "AfterSchoolAfrica",
+    "AfriLabs"
+   ],
+   "dropped_dead_links": 0,
+   "dropped_unverified": 0,
+   "duration_s": 203.4
+  },
+  {
    "at": "2026-12-21T06:19:55Z",
    "items_total": 305,
    "new": 11,
@@ -634,16 +648,6 @@
    "dropped_dead_links": 0,
    "dropped_unverified": 0,
    "duration_s": 113.3
-  },
-  {
-   "at": "2026-12-14T05:58:58Z",
-   "items_total": 206,
-   "new": 11,
-   "sources_ok": 17,
-   "sources_failed": [],
-   "dropped_dead_links": 0,
-   "dropped_unverified": 0,
-   "duration_s": 8.3
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-21T06:19:55Z",
- "count": 305,
- "new_count": 2,
+ "updated_at": "2026-12-21T09:14:23Z",
+ "count": 316,
+ "new_count": 1,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -1934,6 +1934,41 @@
    "blocked_reason": "مسابقة مدارس لطلبة 13-19 سنة — مش مناسب لأمين"
   },
   {
+   "id": "d6e5fb311ba50e59",
+   "title": "Global Undergraduate Exchange Program (Global UGRAD)",
+   "url": "https://www.scholars4dev.com/global-undergraduate-exchange-program-global-ugrad",
+   "source": "Scholars4Dev",
+   "org": "Scholars4Dev",
+   "support_type": "برنامج تدريب",
+   "eligible": "open to undergraduate students from participating countries",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": 18,
+   "region_hint": "developing",
+   "published": "2026-12-21",
+   "deadline": "2027-01-11",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Global UGRAD scholarships for 2027-28 are open to undergraduate students from participating countries. The scholarships cover one semester of non-degree study at a US college or university, with travel, tuition, room and board, insurance and a stipend. Deadline is 11 January 2027. Read more » The post Global Undergraduate Exchange Program (Global UGRAD) first appeared on Scholars4DeV .",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-21",
+   "first_seen": "2026-12-21 09:14",
+   "is_new": true,
+   "escalatable": true
+  },
+  {
    "id": "7e5320ee68e2ea47",
    "title": "AILA International Fellowship 2027",
    "url": "https://opportunitydesk.org/2026/12/18/aila-international-fellowship-2027",
@@ -2066,6 +2101,40 @@
    "verified_at": "2026-12-17",
    "first_seen": "2026-12-17 06:42",
    "is_new": false,
+   "escalatable": false
+  },
+  {
+   "id": "9c9787947f957969",
+   "title": "Call for Nominations: WRI Ross Center Prize for Cities",
+   "url": "https://www2.fundsforngos.org/fellowships/call-for-nominations-wri-ross-center-prize-for-cities",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "جائزة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": "منظمة",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-21",
+   "deadline": "2027-01-13",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "The WRI Ross Center Prize for Cities invites organizations from the public, private, and not-for-profit sectors worldwide to apply for its prestigious award program. This opportunity provides global recognition, significant funding, and networking benefits for initiatives that address urban challenges. The application deadline is 13 January 2027, 11:59 p.m. Eastern Time. The post Call for Nominations: WRI Ross Center Prize for Cities first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-21",
+   "first_seen": "2026-12-21 09:14",
+   "is_new": true,
    "escalatable": false
   },
   {
@@ -2202,6 +2271,73 @@
    "is_new": false,
    "escalatable": false,
    "blocked_reason": "منظمات غير حكومية وخيرية أوكرانية بخبرة سنتين+ في مناطق أوكرانية محددة — مش أفراد ومصر مش مؤهلة"
+  },
+  {
+   "id": "f4fa881005b3c8f1",
+   "title": "New Scholarships in the USA, Denmark, Taiwan and Japan",
+   "url": "https://www.scholars4dev.com/new-scholarships-in-the-usa-denmark-taiwan-and-japan",
+   "source": "Scholars4Dev",
+   "org": "Scholars4Dev",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دولة: بريطانيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "developing",
+   "published": "2026-12-21",
+   "deadline": "2027-01-15",
+   "tags": [
+    "تمويل",
+    "تعليم"
+   ],
+   "summary": "The latest scholarships added or updated on Scholars4Dev, with the most generous and most widely open first. UNICAF Scholarships for Online Degrees at UK Universities UNICAF Do you want to pursue a UK Master’s degree online? More than $100 million worth of Unicaf scholarships have been awarded to over 80,000 students around the world so […] The post New Scholarships in the USA, Denmark, Taiwan and Japan first appeared on Scholars4DeV .",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-21",
+   "first_seen": "2026-12-21 09:14",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
+   "id": "b5a3cac0ac89778a",
+   "title": "Top 10 Scholarships in Denmark for International Students",
+   "url": "https://www.scholars4dev.com/scholarships-in-denmark-for-international-students",
+   "source": "Scholars4Dev",
+   "org": "Scholars4Dev",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "developing",
+   "published": "2026-12-21",
+   "deadline": "2027-01-15",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم"
+   ],
+   "summary": "Do you want to study in Denmark in 2027? Know more about the top 10 scholarships in Denmark for international students from outside the EU/EEA, which waive tuition fees and in many cases add a monthly grant for living costs. Read more » The post Top 10 Scholarships in Denmark for International Students first appeared on Scholars4DeV .",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-21",
+   "first_seen": "2026-12-21 09:14",
+   "is_new": true,
+   "escalatable": false
   },
   {
    "id": "2d8f22128460c231",
@@ -2634,8 +2770,9 @@
    "link_code": 403,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 06:19",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "محتاجة كيان: منح بحثية للجامعات ومنظومات التعليم العالي — اتنقلت لتاب «محتاجة كيان»"
   },
   {
    "id": "dc719198afd109d7",
@@ -3008,7 +3145,7 @@
    "link_code": 403,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 06:19",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -3403,7 +3540,7 @@
    "link_code": 403,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 06:19",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -3776,8 +3913,9 @@
    "link_code": 403,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 06:19",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "محتاجة كيان: بنية تحتية بحثية لمؤسسات بحثية في ألبانيا، مش فرصة فردية"
   },
   {
    "id": "fa0b2c90c5ebb521",
@@ -3911,7 +4049,7 @@
    "link_code": 403,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 06:19",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -4119,6 +4257,39 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
+   "escalatable": false
+  },
+  {
+   "id": "3c5a78ce0695a926",
+   "title": "Call for Proposals: Mobilising Innovation Collaboration with Ukraine (Sweden)",
+   "url": "https://www2.fundsforngos.org/fellowships/call-for-proposals-mobilising-innovation-collaboration-with-ukraine-sweden",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دولة: السويد",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-21",
+   "deadline": "2027-02-16",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "Vinnova invites applications for a collaborative hub aimed at fostering innovation between Sweden and Ukraine, focusing on breakthrough digital technologies. Organizations can apply for funding up to SEK 7 million over three years. Applications close on 16 February 2027. The post Call for Proposals: Mobilising Innovation Collaboration with Ukraine (Sweden) first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-21",
+   "first_seen": "2026-12-21 09:14",
+   "is_new": true,
    "escalatable": false
   },
   {
@@ -4386,7 +4557,7 @@
    "link_code": 200,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 06:19",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -4623,6 +4794,72 @@
    "verified_at": "2026-12-15",
    "first_seen": "2026-12-15 08:00",
    "is_new": false,
+   "escalatable": false
+  },
+  {
+   "id": "7e199ed4cfa05b8d",
+   "title": "RFAs: Coordination of Transition Labs for Future Living Environments Grant (Sweden)",
+   "url": "https://www2.fundsforngos.org/fellowships/rfas-coordination-of-transition-labs-for-future-living-environments-grant-sweden",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دولة: السويد",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-21",
+   "deadline": "2027-03-08",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "The Swedish innovation agency Vinnova invites proposals for coordinating transition labs under the ShiftSweden program. This initiative aims to develop methodologies for lab coordination, enhancing innovation and sustainability in Sweden's living environments. The application deadline is 8 March 2027, at 14:00. The post RFAs: Coordination of Transition Labs for Future Living Environments Grant (Sweden) first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-21",
+   "first_seen": "2026-12-21 09:14",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
+   "id": "9e5a4902ac450ed7",
+   "title": "Apply now for Innovation in Transition Labs for Future Living Environments in Sweden",
+   "url": "https://www2.fundsforngos.org/fellowships/apply-now-for-innovation-in-transition-labs-for-future-living-environments-in-sweden",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دولة: السويد",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-21",
+   "deadline": "2027-03-08",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "Vinnova, in collaboration with the Swedish Energy Agency and Formas, is inviting project proposals for its funding call \"Innovation in Transition Labs for Future Living Environments\" under the ShiftSweden program. This initiative aims to foster innovation in creating attractive, accessible, and sustainable living environments across Sweden. Applications close on 8 March 2027 at 2 PM. The post Apply now for Innovation in Transition Labs for Future Living Environments in Sweden first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-21",
+   "first_seen": "2026-12-21 09:14",
+   "is_new": true,
    "escalatable": false
   },
   {
@@ -5269,6 +5506,143 @@
    "escalatable": false
   },
   {
+   "id": "1934c728441fedbd",
+   "title": "Call for Applications: IOTPD Philippe Braunschweig Grant",
+   "url": "https://www2.fundsforngos.org/employment-labor-2/call-for-applications-iotpd-philippe-braunschweig-grant",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-21",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا"
+   ],
+   "summary": "The IOTPD Philippe Braunschweig Grant, offered by the International Organization for the Transition of Professional Dancers (IOTPD), provides financial support to professional dancers who are transitioning to a new career. Designed for dancers with international careers who do not qualify for retraining support in any single country, this annual grant offers up to €5,000. Applications are due by 31 March 2027. The post Call for Applications: IOTPD Philippe Braunschweig Grant first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-21",
+   "first_seen": "2026-12-21 09:14",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
+   "id": "7e26413c845ed24c",
+   "title": "Call for Project Proposals: European Solidarity Corps",
+   "url": "https://www2.fundsforngos.org/fellowships/call-for-project-proposals-european-solidarity-corps",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "منطقة: أوروبا",
+   "applicant_type": null,
+   "restricted_to": [
+    "أوروبا"
+   ],
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-21",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تعليم"
+   ],
+   "summary": "The European Solidarity Corps has announced its 2027 Call for Proposals, inviting organizations across Europe to apply for funding to support youth-focused volunteer and solidarity projects. This call is managed by the European Education and Culture Executive Agency and National Agencies, with various deadlines throughout the year. Applicants are encouraged to consult the official Programme Guide for comprehensive details. The post Call for Project Proposals: European Solidarity Corps first appeared on fundsforNGOs .",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-21",
+   "first_seen": "2026-12-21 09:14",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
+   "id": "44fdeca4c742bbd7",
+   "title": "Nominations Open for GCSP Prize for Transformative Futures in Peace and Security",
+   "url": "https://www2.fundsforngos.org/fellowships/nominations-open-for-gcsp-prize-for-transformative-futures-in-peace-and-security",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "جائزة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-21",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "The Geneva Centre for Security Policy (GCSP) invites applications for the 2027 Prize for Transformative Futures in Peace and Security. This prestigious award recognizes innovative concepts with the potential to address global peace and security challenges. Applications must be submitted by 17 March 2027 at 23:59 UTC+1. The post Nominations Open for GCSP Prize for Transformative Futures in Peace and Security first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-21",
+   "first_seen": "2026-12-21 09:14",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
+   "id": "72bd5ce7459696bb",
+   "title": "Applications Open for Sustainable Tourism Product Accelerator in Uganda",
+   "url": "https://www2.fundsforngos.org/fellowships/applications-open-for-sustainable-tourism-product-accelerator-in-uganda",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "مسرعة أعمال",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-21",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "جغرافيا",
+    "تعليم"
+   ],
+   "summary": "Enabel, the Belgian Agency for International Cooperation, has announced several grant opportunities to support development projects in various countries. These grants aim to foster innovation, sustainable development, and capacity building in fields like education, tourism, and local supplier development. Interested organizations should review the specific opportunities and deadlines to participate. The post Applications Open for Sustainable Tourism Product Accelerator in Uganda first appeared on fundsforNGOs .",
+   "score": 8,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-21",
+   "first_seen": "2026-12-21 09:14",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
    "id": "6559ec4cf61328be",
    "title": "Submissions Open for Innovation Transfer Grants in Sustainable Food Systems",
    "url": "https://www2.fundsforngos.org/fellowships/submissions-open-for-innovation-transfer-grants-in-sustainable-food-systems",
@@ -5300,7 +5674,7 @@
    "link_code": 403,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 06:19",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -5333,7 +5707,7 @@
    "link_code": 403,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 06:19",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -5366,7 +5740,7 @@
    "link_code": 403,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 06:19",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -5400,7 +5774,7 @@
    "link_code": 403,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 06:19",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -5433,7 +5807,7 @@
    "link_code": 403,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 06:19",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -10237,5 +10611,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 16
+ "escalatable_count": 15
 }
