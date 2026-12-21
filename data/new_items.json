@@ -1,5 +1,39 @@
 {
- "updated_at": "2026-12-21T14:33:20Z",
- "count": 0,
- "items": []
+ "updated_at": "2026-12-21T17:29:01Z",
+ "count": 1,
+ "items": [
+  {
+   "id": "3bc4519523ce482c",
+   "title": "Public AI Policy Fellowship 2027 (up to $1,000)",
+   "url": "https://opportunitydesk.org/2026/12/21/public-ai-policy-fellowship-2027",
+   "source": "Opportunity Desk",
+   "org": "Opportunity Desk",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-21",
+   "deadline": "2027-01-15",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "Deadline: January 15, 2027 Applications are open for the Public AI Policy Fellowship 2027. Public AI has a lot of builders and not many people translating what they need into policy. The Public AI Policy Fellowship is a 2027 pilot for a small cohort of policy fellows who do that work: map where policy is [...]",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-21",
+   "first_seen": "2026-12-21 17:29",
+   "is_new": true,
+   "escalatable": true
+  }
+ ]
 }

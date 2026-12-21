@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-21T14:33:20Z",
- "count": 318,
- "new_count": 0,
+ "updated_at": "2026-12-21T17:29:01Z",
+ "count": 321,
+ "new_count": 1,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -1934,6 +1934,40 @@
    "blocked_reason": "مسابقة مدارس لطلبة 13-19 سنة — مش مناسب لأمين"
   },
   {
+   "id": "483d174f4c554cfc",
+   "title": "Thriving Girls Fellowship Program 2027 ($5,000 grant)",
+   "url": "https://opportunitydesk.org/2026/12/21/thriving-girls-fellowship-program-2027",
+   "source": "Opportunity Desk",
+   "org": "Opportunity Desk",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": 35,
+   "min_age": 18,
+   "region_hint": "global",
+   "published": "2026-12-21",
+   "deadline": "2027-01-11",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Deadline: January 11, 2027 Applications are open for the Thriving Girls Fellowship Program 2027. The Thriving Girls Fellowship program was established to support knowledge generation around critical themes identified by the AMPLIFY Girls Network through its collective experience of working with adolescent girls across Africa. Reaching over 350,000+ adolescent girls annually, the network has accumulated [...]",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-21",
+   "first_seen": "2026-12-21 17:29",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
    "id": "d6e5fb311ba50e59",
    "title": "Global Undergraduate Exchange Program (Global UGRAD)",
    "url": "https://www.scholars4dev.com/global-undergraduate-exchange-program-global-ugrad",
@@ -2272,6 +2306,73 @@
    "is_new": false,
    "escalatable": false,
    "blocked_reason": "منظمات غير حكومية وخيرية أوكرانية بخبرة سنتين+ في مناطق أوكرانية محددة — مش أفراد ومصر مش مؤهلة"
+  },
+  {
+   "id": "acee13947709daac",
+   "title": "Alliance for Medical Access 2027 Call for Proposals",
+   "url": "https://opportunitydesk.org/2026/12/21/alliance-for-medical-access-2027-call-for-proposals",
+   "source": "Opportunity Desk",
+   "org": "Opportunity Desk",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-21",
+   "deadline": "2027-01-15",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Deadline: January 15, 2027 Alliance for Medical Access is opening its 2027 Call for Proposals: a targeted, time-bound call for local health organizations in Africa and Asia carrying concrete healthcare-access projects. For this cycle, and this cycle only, they are supporting two priority streams. Stream A — Maternal & Child Health: Improving access to care [...]",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-21",
+   "first_seen": "2026-12-21 17:29",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
+   "id": "3bc4519523ce482c",
+   "title": "Public AI Policy Fellowship 2027 (up to $1,000)",
+   "url": "https://opportunitydesk.org/2026/12/21/public-ai-policy-fellowship-2027",
+   "source": "Opportunity Desk",
+   "org": "Opportunity Desk",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-21",
+   "deadline": "2027-01-15",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "Deadline: January 15, 2027 Applications are open for the Public AI Policy Fellowship 2027. Public AI has a lot of builders and not many people translating what they need into policy. The Public AI Policy Fellowship is a 2027 pilot for a small cohort of policy fellows who do that work: map where policy is [...]",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-21",
+   "first_seen": "2026-12-21 17:29",
+   "is_new": true,
+   "escalatable": true
   },
   {
    "id": "f4fa881005b3c8f1",
@@ -10684,5 +10785,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 14
+ "escalatable_count": 15
 }
