@@ -1,15 +1,10 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-21 12:09 UTC
+- الوقت: 2026-12-21 14:33 UTC
 - إجمالي الفرص المتاحة: **318**
-- جديد في التشغيل ده: **2**
-- مصادر اتقرأت: 14/17 (فشل: Opportunity Desk, Opportunity Desk - Grants, AfterSchoolAfrica)
+- جديد في التشغيل ده: **0**
+- مصادر اتقرأت: 15/17 (فشل: Opportunity Desk, AfterSchoolAfrica)
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
-
-## كل الجديد
-
-- [RFAs: Coordination of Transition Labs for Future Living Environments Grant (Sweden)](https://www.fundsforngos.org/how-to-apply/rfas-coordination-of-transition-labs-for-future-living-environments-grant-sweden) — FundsforNGOs — منحة تمويل — دولة: السويد (منخفضة) — آخر موعد: 2027-03-08
-- [Apply now for Innovation in Transition Labs for Future Living Environments in Sweden](https://www.fundsforngos.org/how-to-apply/apply-now-for-innovation-in-transition-labs-for-future-living-environments-in-sweden) — FundsforNGOs — فرصة تمويل — دولة: السويد (منخفضة) — آخر موعد: 2027-03-08
 
 ## أقرب مواعيد تقديم
 
