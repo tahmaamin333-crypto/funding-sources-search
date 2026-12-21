@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-21T17:29:01Z",
- "count": 321,
- "new_count": 1,
+ "updated_at": "2026-12-21T20:28:50Z",
+ "count": 329,
+ "new_count": 2,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -913,6 +913,41 @@
    "blocked_reason": "مقصورة على الهند + سقف السن 20–30 سنة، وأمين 43"
   },
   {
+   "id": "6fc12dde3c67e491",
+   "title": "United Nations Academic Impact — Millennium Fellowship",
+   "url": "https://www.terravivagrants.org/millennium-fellowship",
+   "source": "Terra Viva Grants",
+   "org": "Terra Viva Grants",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": "فرد",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-21",
+   "deadline": "2026-12-30",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "The Millennium Fellowship is a free, semester-long leadership program for undergraduates, focused on social impact and the Sustainable Development Goals. Fellows build projects, receive training and join a global network. It is presented by the United Nations Academic Impact and the Millennium Campus Network. The Class of 2027 runs from August to November 2027. Applicants ... Read more The post United Nations Academic Impact — Millennium Fellowship appeared first on Terra Viva Grants .",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-21",
+   "first_seen": "2026-12-21 20:28",
+   "is_new": true,
+   "escalatable": true
+  },
+  {
    "id": "af83a2919ee46df4",
    "title": "International Monetary Fund Research Analyst Program (RAP) 2027",
    "url": "https://opportunitydesk.org/2026/12/09/imf-research-analyst-program-2027",
@@ -1287,6 +1322,40 @@
    "first_seen": "2026-12-10 15:51",
    "is_new": false,
    "escalatable": true
+  },
+  {
+   "id": "f0ec9ad9f508eaea",
+   "title": "Global Youth Biodiversity Network — Indigenous Youth Biodiversity Workshop 2027",
+   "url": "https://www.terravivagrants.org/indigenous-youth-biodiversity-workshop",
+   "source": "Terra Viva Grants",
+   "org": "Terra Viva Grants",
+   "support_type": "فرصة تمويل",
+   "eligible": "Applicants must work on",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": "فرد",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-21",
+   "deadline": "2027-01-04",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "The Global Youth Biodiversity Network invites Indigenous youth leaders aged 18 to 35 to apply for an in-person workshop in the Philippines (March 2027). The gathering brings together participants from the world’s seven socio-cultural regions to learn from each other, share experiences and build leadership and collective action in biodiversity governance. Applicants must work on ... Read more The post Global Youth Biodiversity Network — Indigenous Youth Biodiversity Workshop 2027 appeared first on Terra Viva Grants .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-21",
+   "first_seen": "2026-12-21 20:28",
+   "is_new": true,
+   "escalatable": false
   },
   {
    "id": "c9c90039e9639f7a",
@@ -1934,6 +2003,41 @@
    "blocked_reason": "مسابقة مدارس لطلبة 13-19 سنة — مش مناسب لأمين"
   },
   {
+   "id": "5f2b170e665c858b",
+   "title": "Sustainable Ocean Alliance — Ocean Leaders Fellowship",
+   "url": "https://www.terravivagrants.org/ocean-leaders-fellowship",
+   "source": "Terra Viva Grants",
+   "org": "Terra Viva Grants",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دول نامية",
+   "applicant_type": "فرد",
+   "restricted_to": null,
+   "age_limit": 35,
+   "min_age": 18,
+   "region_hint": "global",
+   "published": "2026-12-21",
+   "deadline": "2027-01-11",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "The Ocean Leaders Fellowship is a 12-month venture-building program designed for early-career ocean professionals and entrepreneurs aged 18–35 who are developing solutions to protect and restore ocean health. The fellowship supports individuals working across areas such as marine conservation, sustainable fisheries, climate resilience, blue innovation, and ocean policy. Selected fellows receive tailored mentorship, leadership training, ... Read more The post Sustainable Ocean Alliance — Ocean Leaders Fellowship appeared first on Terra Viva Grants .",
+   "score": 6,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-21",
+   "first_seen": "2026-12-21 20:28",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
    "id": "483d174f4c554cfc",
    "title": "Thriving Girls Fellowship Program 2027 ($5,000 grant)",
    "url": "https://opportunitydesk.org/2026/12/21/thriving-girls-fellowship-program-2027",
@@ -1964,8 +2068,9 @@
    "link_code": 200,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 17:29",
-   "is_new": true,
-   "escalatable": false
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "سقف السن 35 سنة، وأمين 43"
   },
   {
    "id": "d6e5fb311ba50e59",
@@ -2338,8 +2443,9 @@
    "link_code": 200,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 17:29",
-   "is_new": true,
-   "escalatable": false
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "محتاجة كيان: طلب مقترحات لمنظمات في مجال الصحة — مش فرصة فردية"
   },
   {
    "id": "3bc4519523ce482c",
@@ -2371,8 +2477,9 @@
    "link_code": 200,
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 17:29",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "مقصور على المقيمين في واشنطن DC (كوهورت حضوري فبراير–أغسطس 2027) — أمين في القاهرة"
   },
   {
    "id": "f4fa881005b3c8f1",
@@ -2982,6 +3089,41 @@
    "escalatable": true
   },
   {
+   "id": "ce77e224c8ad02f5",
+   "title": "Cassava Technologies and AISCA — Africa AiPreneur Prize 2027",
+   "url": "https://www.terravivagrants.org/africa-aipreneur-prize",
+   "source": "Terra Viva Grants",
+   "org": "Terra Viva Grants",
+   "support_type": "جائزة",
+   "eligible": "open to companies in all industries, and the organisers are particularly interested in solutions in eight priority areas, including agriculture and food security and climate and environment",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-21",
+   "deadline": "2027-01-22",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "The Africa AiPreneur Prize backs African AI companies with cash, computing resources and business support. It is open to companies in all industries, and the organisers are particularly interested in solutions in eight priority areas, including agriculture and food security and climate and environment. Applicants must be legally registered companies in an African country, with ... Read more The post Cassava Technologies and AISCA — Africa AiPreneur Prize 2027 appeared first on Terra Viva Grants .",
+   "score": 7,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-21",
+   "first_seen": "2026-12-21 20:28",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
    "id": "4f9bd39b81a58129",
    "title": "Africa AiPreneur Prize 2027 ($200,000 grand prize)",
    "url": "https://opportunitydesk.org/2026/12/18/africa-aipreneur-prize-2027",
@@ -3381,6 +3523,42 @@
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 06:54",
    "is_new": false,
+   "escalatable": false
+  },
+  {
+   "id": "0045abd7e2f5d6c6",
+   "title": "JSPS-UNU — Postdoctoral Fellowship Program in Sustainability Research",
+   "url": "https://www.terravivagrants.org/unu-ias-postdoctoral-fellowship",
+   "source": "Terra Viva Grants",
+   "org": "Terra Viva Grants",
+   "support_type": "زمالة",
+   "eligible": "Applicants must be citizens of a country with diplomatic relations with Japan",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دولة: اليابان",
+   "applicant_type": "فرد",
+   "restricted_to": [
+    "اليابان"
+   ],
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-21",
+   "deadline": "2027-01-31",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "تعليم"
+   ],
+   "summary": "The JSPS-UNU Postdoctoral Fellowship Program supports sustainability research at host institutions across Japan. The research themes are governance for climate change and sustainable development, biodiversity and society, water and resource management, and innovation and education. Applicants must be citizens of a country with diplomatic relations with Japan. Japanese nationals and permanent residents of Japan are ... Read more The post JSPS-UNU — Postdoctoral Fellowship Program in Sustainability Research appeared first on Terra Viva Grants .",
+   "score": 6,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-21",
+   "first_seen": "2026-12-21 20:28",
+   "is_new": true,
    "escalatable": false
   },
   {
@@ -5677,6 +5855,107 @@
    "verified_at": "2026-12-16",
    "first_seen": "2026-12-16 07:20",
    "is_new": false,
+   "escalatable": false
+  },
+  {
+   "id": "068ad5a26c0a747d",
+   "title": "Gadfly Project — Software for Environmental Protection and Climate Change Mitigation",
+   "url": "https://www.terravivagrants.org/gadfly-project",
+   "source": "Terra Viva Grants",
+   "org": "Terra Viva Grants",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-21",
+   "deadline": "2027-10-22",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "جغرافيا"
+   ],
+   "summary": "The Gadfly Project makes in-kind grants for organizations seeking to implement a software initiative in the fields of environmental protection and climate change mitigation. The grant is available to organizations both international and domestic with a focus on environmental protection and sustainability. Software development efforts with a magnitude between US$5 thousand and US$100 thousand are ... Read more The post Gadfly Project — Software for Environmental Protection and Climate Change Mitigation appeared first on Terra Viva Grants .",
+   "score": 7,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-21",
+   "first_seen": "2026-12-21 20:28",
+   "is_new": true,
+   "escalatable": true
+  },
+  {
+   "id": "a2ee94f4debdb911",
+   "title": "Wildlife Acoustics — Bio-Acoustics Product Grants",
+   "url": "https://www.terravivagrants.org/bio-acoustics-product-grants",
+   "source": "Terra Viva Grants",
+   "org": "Terra Viva Grants",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": "فرد",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-21",
+   "deadline": "2027-11-15",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "تعليم"
+   ],
+   "summary": "Wildlife Acoustics aims to advance animal biology research, habitat monitoring and environmental conservation through bio-acoustics recording technology. The Wildlife Acoustics Scientific Product Grant Program offers US$4 thousand of product-in-kind grants to biologists, researchers, conservationists, and students who work for charitable, educational, and other tax-exempt organizations. Wildlife Acoustics provides additional support (up to US$1,000) for travel ... Read more The post Wildlife Acoustics — Bio-Acoustics Product Grants appeared first on Terra Viva Grants .",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-21",
+   "first_seen": "2026-12-21 20:28",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
+   "id": "49b41f0e23e11207",
+   "title": "Ornithological Society of the Middle East — Bird Conservation 2027",
+   "url": "https://www.terravivagrants.org/ornithological-society-middle-east-bird-conservation",
+   "source": "Terra Viva Grants",
+   "org": "Terra Viva Grants",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "الشرق الأوسط",
+   "applicant_type": "فرد",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-21",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا"
+   ],
+   "summary": "The OSME’s Conservation Fund makes grants to support bird research in the Middle East, Caucasus, and Central Asia. The Fund supports projects benefiting species and habitats, especially Globally Threatened and Near Threatened birds, and sites important for bird conservation (Important Bird Areas) in the OSME region. Grants average about £1 thousand to £2 thousand. The ... Read more The post Ornithological Society of the Middle East — Bird Conservation 2027 appeared first on Terra Viva Grants .",
+   "score": 5,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-21",
+   "first_seen": "2026-12-21 20:28",
+   "is_new": true,
    "escalatable": false
   },
   {
@@ -10785,5 +11064,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 15
+ "escalatable_count": 16
 }

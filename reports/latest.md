@@ -1,20 +1,26 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-21 17:29 UTC
-- إجمالي الفرص المتاحة: **321**
-- جديد في التشغيل ده: **3**
-- مصادر اتقرأت: 16/17 (فشل: AfterSchoolAfrica)
+- الوقت: 2026-12-21 20:28 UTC
+- إجمالي الفرص المتاحة: **329**
+- جديد في التشغيل ده: **8**
+- مصادر اتقرأت: 15/17 (فشل: AfterSchoolAfrica, AfriLabs)
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
 ## جديد مناسب لك
 
-- [Alliance for Medical Access 2027 Call for Proposals](https://opportunitydesk.org/2026/12/21/alliance-for-medical-access-2027-call-for-proposals) — Opportunity Desk — فرصة تمويل — أفريقيا — آخر موعد: 2027-01-15
+- [Cassava Technologies and AISCA — Africa AiPreneur Prize 2027](https://www.terravivagrants.org/africa-aipreneur-prize) — Terra Viva Grants — جائزة — أفريقيا — آخر موعد: 2027-01-22
+- [Ornithological Society of the Middle East — Bird Conservation 2027](https://www.terravivagrants.org/ornithological-society-middle-east-bird-conservation) — Terra Viva Grants — فرصة تمويل — الشرق الأوسط
 
 ## كل الجديد
 
-- [Alliance for Medical Access 2027 Call for Proposals](https://opportunitydesk.org/2026/12/21/alliance-for-medical-access-2027-call-for-proposals) — Opportunity Desk — فرصة تمويل — أفريقيا (عالية) — آخر موعد: 2027-01-15
-- [Thriving Girls Fellowship Program 2027 ($5,000 grant)](https://opportunitydesk.org/2026/12/21/thriving-girls-fellowship-program-2027) — Opportunity Desk — زمالة — أفريقيا (منخفضة) — آخر موعد: 2027-01-11
-- [Public AI Policy Fellowship 2027 (up to $1,000)](https://opportunitydesk.org/2026/12/21/public-ai-policy-fellowship-2027) — Opportunity Desk — زمالة — عالمي (منخفضة) — آخر موعد: 2027-01-15
+- [Cassava Technologies and AISCA — Africa AiPreneur Prize 2027](https://www.terravivagrants.org/africa-aipreneur-prize) — Terra Viva Grants — جائزة — أفريقيا (عالية) — آخر موعد: 2027-01-22
+- [Ornithological Society of the Middle East — Bird Conservation 2027](https://www.terravivagrants.org/ornithological-society-middle-east-bird-conservation) — Terra Viva Grants — فرصة تمويل — الشرق الأوسط (عالية)
+- [Gadfly Project — Software for Environmental Protection and Climate Change Mitigation](https://www.terravivagrants.org/gadfly-project) — Terra Viva Grants — فرصة تمويل — عالمي (متوسطة) — آخر موعد: 2027-10-22
+- [United Nations Academic Impact — Millennium Fellowship](https://www.terravivagrants.org/millennium-fellowship) — Terra Viva Grants — زمالة — عالمي (متوسطة) — آخر موعد: 2026-12-30
+- [Wildlife Acoustics — Bio-Acoustics Product Grants](https://www.terravivagrants.org/bio-acoustics-product-grants) — Terra Viva Grants — منحة تمويل — عالمي (متوسطة) — آخر موعد: 2027-11-15
+- [Sustainable Ocean Alliance — Ocean Leaders Fellowship](https://www.terravivagrants.org/ocean-leaders-fellowship) — Terra Viva Grants — زمالة — دول نامية (منخفضة) — آخر موعد: 2027-01-11
+- [JSPS-UNU — Postdoctoral Fellowship Program in Sustainability Research](https://www.terravivagrants.org/unu-ias-postdoctoral-fellowship) — Terra Viva Grants — زمالة — دولة: اليابان (منخفضة) — آخر موعد: 2027-01-31
+- [Global Youth Biodiversity Network — Indigenous Youth Biodiversity Workshop 2027](https://www.terravivagrants.org/indigenous-youth-biodiversity-workshop) — Terra Viva Grants — فرصة تمويل — عالمي (منخفضة) — آخر موعد: 2027-01-04
 
 ## أقرب مواعيد تقديم
 
