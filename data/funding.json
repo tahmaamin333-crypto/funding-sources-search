@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-22T07:54:32Z",
- "count": 340,
- "new_count": 1,
+ "updated_at": "2026-12-22T10:49:55Z",
+ "count": 341,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -2039,7 +2039,7 @@
    "link_code": 403,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 07:54",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -5065,7 +5065,7 @@
    "link_code": 403,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 07:54",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -5954,8 +5954,9 @@
    "link_code": 403,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 07:54",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "لطلبة الدراسات العليا (ماجستير/دكتوراه) بس — أمين مش طالب"
   },
   {
    "id": "c8a199b3c32ad15b",
@@ -6093,6 +6094,40 @@
    "escalatable": false
   },
   {
+   "id": "64a7ae29fe361152",
+   "title": "Open Call: Grant Assistance for Grass-roots Human Security Projects",
+   "url": "https://www2.fundsforngos.org/fellowships/open-call-grant-assistance-for-grass-roots-human-security-projects",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-22",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "The Embassy of Japan in the Republic of South Africa is accepting applications for its Grant Assistance for Grass-roots Human Security Projects, supporting small-scale development initiatives that directly improve the well-being of disadvantaged communities in South Africa and Lesotho. Focus Areas and Objectives The programme focuses on grassroots development, poverty reduction, community infrastructure and human... [Read More] The post Open Call: Grant Assistance for Grass-roots Human Security Projects first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-22",
+   "first_seen": "2026-12-22 10:49",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
    "id": "b77afb9f39acddbf",
    "title": "Call for Proposals: Advanced Computing Projects A0 and A1 (Portugal)",
    "url": "https://www2.fundsforngos.org/fellowships/call-for-proposals-advanced-computing-projects-a0-and-a1-portugal",
@@ -6123,7 +6158,7 @@
    "link_code": 403,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 07:54",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -6156,7 +6191,7 @@
    "link_code": 403,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 07:54",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -6191,7 +6226,7 @@
    "link_code": 403,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 07:54",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -6225,7 +6260,7 @@
    "link_code": 403,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 07:54",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -6258,7 +6293,7 @@
    "link_code": 403,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 07:54",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -6291,7 +6326,7 @@
    "link_code": 403,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 07:54",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -6324,7 +6359,7 @@
    "link_code": 403,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 07:54",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -11466,5 +11501,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 15
+ "escalatable_count": 14
 }

@@ -1,29 +1,18 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-22 07:54 UTC
-- إجمالي الفرص المتاحة: **340**
-- جديد في التشغيل ده: **10**
+- الوقت: 2026-12-22 10:49 UTC
+- إجمالي الفرص المتاحة: **341**
+- جديد في التشغيل ده: **1**
 - مصادر اتقرأت: 15/17 (فشل: Opportunity Desk - Grants, AfterSchoolAfrica)
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
 ## جديد مناسب لك
 
-- [Abel Visiting Scholar Program for Graduate Students](https://www2.fundsforngos.org/fellowships/abel-visiting-scholar-program-for-graduate-students) — FundsforNGOs (2) — برنامج تدريب — دول نامية — آخر موعد: 2027-06-01
-- [CFPs: Master’s Degree in Law and Human Rights Scholarship](https://www2.fundsforngos.org/fellowships/cfps-masters-degree-in-law-and-human-rights-scholarship) — FundsforNGOs (2) — منحة دراسية — دول نامية
-- [Entries Open for Binding Hook MSC Essay Competition](https://www2.fundsforngos.org/fellowships/entries-open-for-binding-hook-msc-essay-competition) — FundsforNGOs (2) — فرصة تمويل — دول نامية — آخر موعد: 2027-01-11
+- [Open Call: Grant Assistance for Grass-roots Human Security Projects](https://www2.fundsforngos.org/fellowships/open-call-grant-assistance-for-grass-roots-human-security-projects) — FundsforNGOs (2) — منحة تمويل — أفريقيا
 
 ## كل الجديد
 
-- [Abel Visiting Scholar Program for Graduate Students](https://www2.fundsforngos.org/fellowships/abel-visiting-scholar-program-for-graduate-students) — FundsforNGOs (2) — برنامج تدريب — دول نامية (عالية) — آخر موعد: 2027-06-01
-- [CFPs: Master’s Degree in Law and Human Rights Scholarship](https://www2.fundsforngos.org/fellowships/cfps-masters-degree-in-law-and-human-rights-scholarship) — FundsforNGOs (2) — منحة دراسية — دول نامية (عالية)
-- [Entries Open for Binding Hook MSC Essay Competition](https://www2.fundsforngos.org/fellowships/entries-open-for-binding-hook-msc-essay-competition) — FundsforNGOs (2) — فرصة تمويل — دول نامية (عالية) — آخر موعد: 2027-01-11
-- [Call for Proposals: Advanced Computing Projects A0 and A1 (Portugal)](https://www2.fundsforngos.org/fellowships/call-for-proposals-advanced-computing-projects-a0-and-a1-portugal) — FundsforNGOs (2) — فرصة تمويل — عالمي (متوسطة)
-- [Open Call for Quantum Technologies Grand Solutions Phase 1 (Denmark)](https://www2.fundsforngos.org/fellowships/open-call-for-quantum-technologies-grand-solutions-phase-1-denmark) — FundsforNGOs (2) — فرصة تمويل — عالمي (متوسطة)
-- [Apply Now: Health Innovation Grand Solutions Phase 1 (Denmark)](https://www2.fundsforngos.org/fellowships/apply-now-health-innovation-grand-solutions-phase-1-denmark) — FundsforNGOs (2) — فرصة تمويل — دولة: الدنمارك (منخفضة) — آخر موعد: 2027-03-02
-- [Green Grand Solutions Phase 1: Green Research, Technology and Innovation (Denmark)](https://www2.fundsforngos.org/fellowships/green-grand-solutions-phase-1-green-research-technology-and-innovation-denmark) — FundsforNGOs (2) — فرصة تمويل — دولة: الدنمارك (منخفضة)
-- [Applications Invited for Anthony Lester Fellowship Scheme](https://www2.fundsforngos.org/fellowships/applications-invited-for-anthony-lester-fellowship-scheme) — FundsforNGOs (2) — زمالة — عالمي (منخفضة)
-- [Nominations Open for Yidan Prize for Education](https://www2.fundsforngos.org/fellowships/nominations-open-for-yidan-prize-for-education) — FundsforNGOs (2) — جائزة — عالمي (منخفضة)
-- [RFAs: Wipro Foundation Education Fellowship Program (India)](https://www2.fundsforngos.org/fellowships/rfas-wipro-foundation-education-fellowship-program-india) — FundsforNGOs (2) — زمالة — دولة: الهند (منخفضة)
+- [Open Call: Grant Assistance for Grass-roots Human Security Projects](https://www2.fundsforngos.org/fellowships/open-call-grant-assistance-for-grass-roots-human-security-projects) — FundsforNGOs (2) — منحة تمويل — أفريقيا (عالية)
 
 ## أقرب مواعيد تقديم
 
