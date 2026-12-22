@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-22T16:52:41Z",
+ "updated_at": "2026-12-22T17:00:59Z",
  "count": 385,
- "new_count": 17,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -170,7 +170,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -275,7 +275,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -544,7 +544,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -645,7 +645,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -846,7 +846,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -950,7 +950,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -1122,7 +1122,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -1260,7 +1260,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -1640,7 +1640,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -1878,7 +1878,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -1913,7 +1913,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -1948,7 +1948,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -1984,7 +1984,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -2326,7 +2326,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2361,7 +2361,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -3014,7 +3014,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -3049,7 +3049,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -3084,7 +3084,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -3698,7 +3698,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -4079,7 +4079,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -4312,7 +4312,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -4348,7 +4348,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -4383,7 +4383,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -4418,7 +4418,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -4722,7 +4722,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -4757,7 +4757,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -4792,7 +4792,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -4829,7 +4829,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -5851,7 +5851,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -6226,7 +6226,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -6464,7 +6464,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -7020,7 +7020,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -7055,7 +7055,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -7124,7 +7124,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -7163,7 +7163,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -7369,8 +7369,9 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
-   "escalatable": false
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "e85422c769b514ad",
@@ -7404,8 +7405,9 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
-   "escalatable": false
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "97e0a436a122a295",
@@ -7440,8 +7442,9 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
-   "escalatable": false
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "be4321dfe647ac5e",
@@ -7475,8 +7478,9 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
-   "escalatable": false
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "81614a3199489f54",
@@ -7510,8 +7514,9 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
-   "escalatable": false
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "df9c47bb48ae50fb",
@@ -7545,8 +7550,9 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
-   "is_new": true,
-   "escalatable": false
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "2351c22bb8e36306",
@@ -7581,7 +7587,8 @@
    "first_seen": "2026-12-22 13:43",
    "is_new": false,
    "escalatable": false,
-   "duplicate_of": "64a7ae29fe361152"
+   "duplicate_of": "64a7ae29fe361152",
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "4613cc512995ea5e",
@@ -7614,7 +7621,8 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 13:43",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "9ff0e41300a0f402",
@@ -7649,7 +7657,8 @@
    "first_seen": "2026-12-22 13:43",
    "is_new": false,
    "escalatable": false,
-   "duplicate_of": "b77afb9f39acddbf"
+   "duplicate_of": "b77afb9f39acddbf",
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "64a7ae29fe361152",
@@ -7684,7 +7693,8 @@
    "first_seen": "2026-12-22 10:49",
    "is_new": false,
    "escalatable": false,
-   "duplicate_of": "2351c22bb8e36306"
+   "duplicate_of": "2351c22bb8e36306",
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "b77afb9f39acddbf",
@@ -7719,7 +7729,8 @@
    "first_seen": "2026-12-22 07:54",
    "is_new": false,
    "escalatable": false,
-   "duplicate_of": "9ff0e41300a0f402"
+   "duplicate_of": "9ff0e41300a0f402",
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "debbfacdac7d0f35",
@@ -7752,7 +7763,8 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 07:54",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "fe0fa59a5d844892",
@@ -7787,7 +7799,8 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 07:54",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "61de80f2fc8f6e50",
@@ -7821,7 +7834,8 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 07:54",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "0fbf784eb376f03a",
@@ -7854,7 +7868,8 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 07:54",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "65cf531c2fe1a563",
@@ -7887,7 +7902,8 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 07:54",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "900426081903e962",
@@ -7920,7 +7936,8 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 07:54",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "49b41f0e23e11207",
@@ -7953,7 +7970,8 @@
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 20:28",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "1934c728441fedbd",
@@ -7986,7 +8004,8 @@
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 09:14",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "7e26413c845ed24c",
@@ -8021,7 +8040,8 @@
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 09:14",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "44fdeca4c742bbd7",
@@ -8055,7 +8075,8 @@
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 09:14",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "72bd5ce7459696bb",
@@ -8090,7 +8111,8 @@
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 09:14",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "6559ec4cf61328be",
@@ -8125,7 +8147,8 @@
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 06:19",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "2c92334fa79c4b6d",
@@ -8158,7 +8181,8 @@
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 06:19",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "e46742169514bc0c",
@@ -8191,7 +8215,8 @@
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 06:19",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "2b8a8436667f4ea0",
@@ -8225,7 +8250,8 @@
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 06:19",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "db755595b17bc165",
@@ -8258,7 +8284,8 @@
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 06:19",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "a810445577d560a5",
@@ -8294,7 +8321,7 @@
    "first_seen": "2026-12-20 18:19",
    "is_new": false,
    "escalatable": false,
-   "blocked_reason": "صفحة تجميع (لستة 60 منحة ماجستير/دكتوراه) — مش فرصة واحدة بموعد وتقديم"
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "bdfda80e7145ab96",
@@ -8363,7 +8390,8 @@
    "verified_at": "2026-12-18",
    "first_seen": "2026-12-18 14:23",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "f307e1dcb6b6afc6",
@@ -8397,7 +8425,8 @@
    "verified_at": "2026-12-18",
    "first_seen": "2026-12-18 11:29",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "593d550bb0718953",
@@ -8431,7 +8460,8 @@
    "verified_at": "2026-12-18",
    "first_seen": "2026-12-18 09:05",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "9d75f57f09cecd1a",
@@ -8464,7 +8494,8 @@
    "verified_at": "2026-12-18",
    "first_seen": "2026-12-18 09:05",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "150eb4889c1e8822",
@@ -8567,7 +8598,8 @@
    "verified_at": "2026-12-17",
    "first_seen": "2026-12-17 12:35",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "2fbe56b221257d3e",
@@ -8601,7 +8633,8 @@
    "first_seen": "2026-12-17 12:35",
    "is_new": false,
    "escalatable": false,
-   "duplicate_of": "71f90ab297197061"
+   "duplicate_of": "71f90ab297197061",
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "5b4e5011138e855b",
@@ -8635,7 +8668,8 @@
    "verified_at": "2026-12-17",
    "first_seen": "2026-12-17 12:35",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "b3ab4dbd527ce29d",
@@ -8670,7 +8704,8 @@
    "first_seen": "2026-12-17 06:42",
    "is_new": false,
    "escalatable": false,
-   "duplicate_of": "c6600960c873ea61"
+   "duplicate_of": "c6600960c873ea61",
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "03527a85a9d3eb13",
@@ -8705,7 +8740,8 @@
    "first_seen": "2026-12-17 06:42",
    "is_new": false,
    "escalatable": false,
-   "duplicate_of": "5b4e5011138e855b"
+   "duplicate_of": "5b4e5011138e855b",
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "20534d049c624741",
@@ -8738,7 +8774,8 @@
    "verified_at": "2026-12-17",
    "first_seen": "2026-12-17 06:42",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "dc88efd62de1e96d",
@@ -8771,7 +8808,8 @@
    "verified_at": "2026-12-17",
    "first_seen": "2026-12-17 06:42",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "0ba090f2a3e581c7",
@@ -8804,7 +8842,8 @@
    "verified_at": "2026-12-16",
    "first_seen": "2026-12-16 13:15",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "692fcfed0467ac3b",
@@ -8838,7 +8877,8 @@
    "first_seen": "2026-12-16 07:20",
    "is_new": false,
    "escalatable": false,
-   "duplicate_of": "0ba090f2a3e581c7"
+   "duplicate_of": "0ba090f2a3e581c7",
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "943c8040357ee06d",
@@ -8871,7 +8911,8 @@
    "verified_at": "2026-12-16",
    "first_seen": "2026-12-16 07:20",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "1ffed2b0c06b867f",
@@ -8904,7 +8945,8 @@
    "verified_at": "2026-12-16",
    "first_seen": "2026-12-16 07:20",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "44d272a0fa14f0f8",
@@ -8938,7 +8980,8 @@
    "verified_at": "2026-12-16",
    "first_seen": "2026-12-16 07:20",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "9fda6465df0ba000",
@@ -8971,7 +9014,8 @@
    "verified_at": "2026-12-16",
    "first_seen": "2026-12-16 07:20",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "131cd3f6ab463d17",
@@ -9005,7 +9049,8 @@
    "first_seen": "2026-12-15 13:54",
    "is_new": false,
    "escalatable": false,
-   "duplicate_of": "a7f9221274e090d9"
+   "duplicate_of": "a7f9221274e090d9",
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "7d8cb6b0129b2b6d",
@@ -9040,7 +9085,8 @@
    "first_seen": "2026-12-15 13:54",
    "is_new": false,
    "escalatable": false,
-   "duplicate_of": "fda8c836d112e6bc"
+   "duplicate_of": "fda8c836d112e6bc",
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "0f2af3c2205966c3",
@@ -9073,7 +9119,8 @@
    "verified_at": "2026-12-15",
    "first_seen": "2026-12-15 08:00",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "e5177fdb1aac1f37",
@@ -9107,7 +9154,8 @@
    "verified_at": "2026-12-15",
    "first_seen": "2026-12-15 08:00",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "c0bbf5fce011b8a2",
@@ -9140,7 +9188,8 @@
    "verified_at": "2026-12-15",
    "first_seen": "2026-12-15 08:00",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "eb1fe4bdd1d45185",
@@ -9173,7 +9222,8 @@
    "verified_at": "2026-12-15",
    "first_seen": "2026-12-15 05:01",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "d69ce8b18240165d",
@@ -9207,7 +9257,8 @@
    "first_seen": "2026-12-15 05:01",
    "is_new": false,
    "escalatable": false,
-   "duplicate_of": "3ddd1ed6c73910ef"
+   "duplicate_of": "3ddd1ed6c73910ef",
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "ad12816d08e2ff90",
@@ -9240,7 +9291,8 @@
    "verified_at": "2026-12-15",
    "first_seen": "2026-12-15 05:01",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "b8daa96bf1fbf321",
@@ -9273,7 +9325,8 @@
    "verified_at": "2026-12-14",
    "first_seen": "2026-12-14 14:18",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "09fafd415615c5c2",
@@ -9306,7 +9359,8 @@
    "verified_at": "2026-12-14",
    "first_seen": "2026-12-14 14:18",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "c0c1ec0ea4f45036",
@@ -9340,7 +9394,8 @@
    "first_seen": "2026-12-14 08:56",
    "is_new": false,
    "escalatable": false,
-   "duplicate_of": "09fafd415615c5c2"
+   "duplicate_of": "09fafd415615c5c2",
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "7b4682a60b2dbc7d",
@@ -9373,7 +9428,8 @@
    "verified_at": "2026-12-14",
    "first_seen": "2026-12-14 08:56",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "2751aa0a480a219b",
@@ -9408,7 +9464,8 @@
    "verified_at": "2026-12-14",
    "first_seen": "2026-12-14 08:56",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "4913a143e51a6214",
@@ -9443,7 +9500,8 @@
    "verified_at": "2026-12-14",
    "first_seen": "2026-12-14 05:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "2bc181e72cec50b0",
@@ -9477,7 +9535,8 @@
    "verified_at": "2026-12-14",
    "first_seen": "2026-12-14 05:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "bbfde0c6bfccef68",
@@ -9510,7 +9569,8 @@
    "verified_at": "2026-12-14",
    "first_seen": "2026-12-14 05:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "3405f3ceb8c36f7f",
@@ -9543,7 +9603,8 @@
    "verified_at": "2026-12-14",
    "first_seen": "2026-12-14 05:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "88d84addadda2c7f",
@@ -9577,7 +9638,8 @@
    "verified_at": "2026-12-14",
    "first_seen": "2026-12-14 05:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "5bc1f2d1dcf88937",
@@ -9610,7 +9672,8 @@
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 12:57",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "1b1007d9ed03df81",
@@ -9644,7 +9707,8 @@
    "first_seen": "2026-12-11 08:55",
    "is_new": false,
    "escalatable": false,
-   "duplicate_of": "5bc1f2d1dcf88937"
+   "duplicate_of": "5bc1f2d1dcf88937",
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "312c6005b2d1cb25",
@@ -9678,7 +9742,8 @@
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 08:55",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "d26e4aed21b3bf23",
@@ -9711,7 +9776,8 @@
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 08:55",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "62f9a1824de2f6eb",
@@ -9744,7 +9810,8 @@
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 06:54",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "a7e79109a80a297f",
@@ -9778,7 +9845,8 @@
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 06:54",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "ac021b28dcab9e71",
@@ -9812,7 +9880,8 @@
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 06:54",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "44cb6469df81176b",
@@ -9845,7 +9914,8 @@
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 06:54",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "58197ed511cfd499",
@@ -9879,7 +9949,8 @@
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 06:54",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "26ac977fcef77473",
@@ -9912,7 +9983,8 @@
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 03:53",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "c42034a3af9c2e18",
@@ -9945,7 +10017,8 @@
    "verified_at": "2026-12-11",
    "first_seen": "2026-12-11 03:53",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "26050128708659ef",
@@ -9979,7 +10052,8 @@
    "first_seen": "2026-12-11 00:52",
    "is_new": false,
    "escalatable": false,
-   "duplicate_of": "c42034a3af9c2e18"
+   "duplicate_of": "c42034a3af9c2e18",
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "c4ccae1e15587b55",
@@ -10012,7 +10086,8 @@
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 21:52",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "85c8bc74dbfdc314",
@@ -10047,7 +10122,8 @@
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 21:52",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "a48f70dbc88d8c78",
@@ -10080,7 +10156,8 @@
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 17:45",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "d0c72a69416d893a",
@@ -10114,7 +10191,8 @@
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 17:45",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "7d9cec6f50cf0292",
@@ -10147,7 +10225,8 @@
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 17:45",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "44e8fb681f2de68a",
@@ -10181,7 +10260,8 @@
    "first_seen": "2026-12-10 15:51",
    "is_new": false,
    "escalatable": false,
-   "duplicate_of": "7d9cec6f50cf0292"
+   "duplicate_of": "7d9cec6f50cf0292",
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "90983672ec2d04b9",
@@ -10214,7 +10294,8 @@
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 15:51",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "f2918de1a127e4c4",
@@ -10247,7 +10328,8 @@
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 15:51",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "5760f0847518b9f2",
@@ -10281,7 +10363,8 @@
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 15:51",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "ac3bb2b7a307767f",
@@ -10315,7 +10398,8 @@
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 15:51",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "4e3e677a3469c92f",
@@ -10348,7 +10432,8 @@
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 15:51",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "37a6abe7f10f9eef",
@@ -10382,7 +10467,8 @@
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 15:51",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "0c18a3af412c7920",
@@ -10415,7 +10501,8 @@
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 15:51",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "83411fe9cfdefc0d",
@@ -10448,7 +10535,8 @@
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 15:51",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "a7b89b9623be123d",
@@ -10481,7 +10569,8 @@
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 15:51",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "dd727d4ceb5e4531",
@@ -10516,7 +10605,8 @@
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 15:51",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "f0376f1d44351a79",
@@ -10549,7 +10639,8 @@
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 12:50",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "02ac21f052318317",
@@ -10583,7 +10674,8 @@
    "first_seen": "2026-12-10 12:50",
    "is_new": false,
    "escalatable": false,
-   "duplicate_of": "83411fe9cfdefc0d"
+   "duplicate_of": "83411fe9cfdefc0d",
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "019c4bf34d44a8c1",
@@ -10616,7 +10708,8 @@
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 12:50",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "14d2206230156212",
@@ -10650,7 +10743,8 @@
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 12:50",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "e1f1256ad70fef1d",
@@ -10683,7 +10777,8 @@
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 09:50",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "ef0a2ecef47dec31",
@@ -10717,7 +10812,8 @@
    "verified_at": "2026-12-10",
    "first_seen": "2026-12-10 09:50",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "2fa66b32c3bb6ae0",
@@ -10750,7 +10846,8 @@
    "verified_at": "2026-12-09",
    "first_seen": "2026-12-09 12:46",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "30ff556a3c065f38",
@@ -10784,7 +10881,8 @@
    "first_seen": "2026-12-09 06:45",
    "is_new": false,
    "escalatable": false,
-   "duplicate_of": "2fa66b32c3bb6ae0"
+   "duplicate_of": "2fa66b32c3bb6ae0",
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "0a22acca424569b3",
@@ -10818,7 +10916,8 @@
    "verified_at": "2026-12-09",
    "first_seen": "2026-12-09 06:45",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "42670fe9214b387f",
@@ -10851,7 +10950,8 @@
    "verified_at": "2026-12-09",
    "first_seen": "2026-12-09 06:45",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "72bfce6a4423df9a",
@@ -10884,7 +10984,8 @@
    "verified_at": "2026-12-09",
    "first_seen": "2026-12-09 06:45",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "6447e775eb9935ee",
@@ -10917,7 +11018,8 @@
    "verified_at": "2026-12-09",
    "first_seen": "2026-12-09 06:45",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "661ca8d8d45f0e04",
@@ -10951,7 +11053,8 @@
    "verified_at": "2026-12-09",
    "first_seen": "2026-12-09 06:45",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "70313f6fbb18f4b1",
@@ -10986,7 +11089,8 @@
    "verified_at": "2026-12-09",
    "first_seen": "2026-12-09 06:45",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "5e6911375e4344d8",
@@ -11018,7 +11122,8 @@
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 12:25",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "6ec16097f5994d0a",
@@ -11050,7 +11155,8 @@
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 12:25",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "ac75ece2f8f95e2f",
@@ -11082,7 +11188,8 @@
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 12:25",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "72a918d61d0618ab",
@@ -11115,7 +11222,8 @@
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 12:25",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "45b7e5622ced5361",
@@ -11147,7 +11255,8 @@
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 12:25",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "cefe2e71786c92ff",
@@ -11179,7 +11288,8 @@
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 06:59",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "216ea8c27d8bdb4d",
@@ -11212,7 +11322,8 @@
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 06:37",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "abcb0f9f642332b5",
@@ -11244,7 +11355,8 @@
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 06:33",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "ba797539e596940c",
@@ -11277,7 +11389,8 @@
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 06:33",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "396c33b863c70088",
@@ -11310,7 +11423,8 @@
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 06:33",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "2d9169ea951f7a7d",
@@ -11342,7 +11456,8 @@
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 06:26",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "128600af9874c99f",
@@ -11374,7 +11489,8 @@
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 06:26",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "602a22bd1c36edf5",
@@ -11407,7 +11523,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "5893f77ddf1f1bc8",
@@ -11439,7 +11556,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "f084148d3637f003",
@@ -11471,7 +11589,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "f6513b27d5456495",
@@ -11503,7 +11622,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "ecd2300354084d65",
@@ -11537,7 +11657,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "d303e1257ae0f700",
@@ -11570,7 +11691,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "8a7e1e3a9ec6f09f",
@@ -11604,7 +11726,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "7eb033cc07d84e8c",
@@ -11636,7 +11759,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "da3a8e3362945414",
@@ -11669,7 +11793,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "b0353403fe02f0e0",
@@ -11702,7 +11827,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "d6e6ebebb6eb717a",
@@ -11736,7 +11862,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "3c94023f6898d187",
@@ -11769,7 +11896,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "7c88574e8c518a57",
@@ -11802,7 +11930,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "fda4e30cad76bf8b",
@@ -11835,7 +11964,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "b2c8ca28824dacfc",
@@ -11869,7 +11999,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "a05d502a30d51871",
@@ -11902,7 +12033,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "90c29ac086e6df3f",
@@ -11935,7 +12067,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "b39d39ca0b35b3d2",
@@ -11968,7 +12101,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "762deaa8b86f1270",
@@ -12001,7 +12135,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "2a09fa7fac2de82d",
@@ -12034,7 +12169,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "1e2444ce0b1e9773",
@@ -12068,7 +12204,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "4d102f1372cbf16b",
@@ -12100,7 +12237,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "2e1630bb775b39e9",

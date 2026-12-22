@@ -1,277 +1,833 @@
 {
-  "note": "حجب يدوي للتصعيد: الفرص اللي مش مناسبة لأمين نهائيًا (مش فردية أو مقصورة على منطقة تانية) مع السبب والتاريخ.",
-  "blocked": {
-    "https://www2.fundsforngos.org/fellowships/apply-now-advancing-open-source-digital-public-infrastructure": {
-      "reason": "مخصص لجامعات في آسيا والمحيط الهادئ فقط (10 دول)، مش أفراد ومصر مش مؤهلة",
-      "date": "2026-12-08"
-    },
-    "https://opportunitydesk.org/2026/12/07/wipo-young-experts-program-2027": {
-      "reason": "سقف السن 30 سنة، وأمين 43",
-      "date": "2026-12-08"
-    },
-    "https://opportunitydesk.org/2026/11/20/nivea-connect-gen-z-research-grant-program-2026": {
-      "reason": "محتاجة كيان: بيطلب انتماء جامعة أو مؤسسة بحثية معتمدة تدير المنحة — اتنقلت لتاب «محتاجة كيان»",
-      "date": "2026-12-08"
-    },
-    "https://opportunitydesk.org/2026/11/25/gsma-innovation-fund-for-ai-enabled-financial-health-2027": {
-      "reason": "محتاجة كيان: شركة خاصة مسجلة بإيرادات تجارية — اتنقلت لتاب «محتاجة كيان»",
-      "date": "2026-12-08"
-    },
-    "https://opportunitydesk.org/2026/12/09/un-desa-fellowships-programme-for-technical-cooperation-capacity-building-human-resources-development-2026": {
-      "reason": "شرط السن: لازم مولود في 1 يناير 1998 أو بعده (يعني 29 سنة أو أقل)، وأمين 43",
-      "date": "2026-12-09"
-    },
-    "https://opportunitydesk.org/2026/12/09/synapse-youth-facilitator": {
-      "reason": "شرط السن: من 18 لـ35 سنة، وأمين 43",
-      "date": "2026-12-09"
-    },
-    "https://www2.fundsforngos.org/individuals/call-for-applications-for-the-pama-fellowship-programme-palestine": {
-      "reason": "مقصورة على الفلسطينيين + مجال طبي (رعاية حرجة/جراحة قلب)، مش مناسب لأمين",
-      "date": "2026-12-09"
-    },
-    "https://www.opportunitiesforafricans.com/the-world-press-photo-contest-2027": {
-      "reason": "مسابقة تصوير صحفي (World Press Photo)، خارج مجالات أمين (تكنولوجيا/تعليم/طاقة/ريادة)",
-      "date": "2026-12-09"
-    },
-    "https://www.opportunitiesforafricans.com/the-university-of-pretoria-postdoctoral-research-fellowship-2027": {
-      "reason": "لازم دكتوراه في القانون (دستوري/عام/حقوق إنسان) — مش مجال أمين",
-      "date": "2026-12-09"
-    },
-    "https://opportunitydesk.org/2026/12/02/aspire-coronation-trust-foundation-grant-cycle-2027": {
-      "reason": "محتاجة كيان: منظمة غير ربحية أو NGO أو مشروع اجتماعي مسجل في أفريقيا — في تاب «محتاجة كيان»",
-      "date": "2026-12-08"
-    },
-    "https://opportunitydesk.org/2026/11/20/cambridge-africa-climate-collaborative-research-fund-2026-2027": {
-      "reason": "محتاجة كيان: باحثين موظفين في جامعة كامبريدج وجامعة أفريقية — في تاب «محتاجة كيان»",
-      "date": "2026-12-08"
-    },
-    "https://opportunitydesk.org/2026/12/10/iaps-congressional-ai-fellowship-2027": {
-      "reason": "مقصورة على موظفي الكونجرس الأمريكي (House/Senate staff) — أمين مش مؤهل",
-      "date": "2026-12-10"
-    },
-    "https://opportunitydesk.org/2026/12/10/aip-policy-innovation-fellowship-2027-2028": {
-      "reason": "لحديثي التخرج مع تدريب داخل مكاتب الكونجرس في واشنطن (محتاج تصريح عمل أمريكي) — مش مناسب لأمين",
-      "date": "2026-12-10"
-    },
-    "https://www.terravivagrants.org/startup-competition-student-led-climate-and-energy-ventures": {
-      "reason": "لازم فريق من شخصين على الأقل ونصفهم طلبة أو باحثي دكتوراه — أمين مش طالب",
-      "date": "2026-12-10"
-    },
-    "https://www.terravivagrants.org/earth-prize-schools-competition": {
-      "reason": "مسابقة مدارس لطلبة 13-19 سنة — مش مناسب لأمين",
-      "date": "2026-12-10"
-    },
-    "https://www.fundsforngos.org/how-to-apply/bhumi-fellowship-for-education-change-leaders-india": {
-      "reason": "مقصورة على الهند + سقف السن 20–30 سنة، وأمين 43",
-      "date": "2026-12-10"
-    },
-    "https://www.fundsforngos.org/how-to-apply/ij4eu-grants-for-cross-border-investigative-journalism-in-europe": {
-      "reason": "منح لفرق صحافة استقصائية عابرة للحدود في أوروبا — مجال إعلامي ومش فردي",
-      "date": "2026-12-10"
-    },
-    "https://www.fundsforngos.org/how-to-apply/apply-for-jean-monnet-actions-for-other-fields-of-education-and-training-teacher-training": {
-      "reason": "محتاجة كيان: مؤسسات تعليم عالي وجهات تدريب معلمين فقط، مش أفراد",
-      "date": "2026-12-10"
-    },
-    "https://www.opportunitiesforafricans.com/the-twas-fapesp-postdoctoral-fellowship-programme-2027-for-developing-countries": {
-      "reason": "محتاجة كيان: زمالة ما بعد الدكتوراه — مطلوب دكتوراه ومؤسسة بحثية مضيفة في ساو باولو",
-      "date": "2026-12-10"
-    },
-    "https://www.terravivagrants.org/east-africa-fellowship-for-climate-focused-enterprises": {
-      "reason": "مقصورة على شرق أفريقيا (كينيا/أوغندا/تنزانيا/رواندا/إثيوبيا/بوروندي/جنوب السودان/الصومال) + لازم يكون بيدير مشروع أخضر — أمين في مصر ومن غير كيان",
-      "date": "2026-12-10"
-    },
-    "https://opportunitydesk.org/2026/12/08/undp-seoul-policy-centre-internship-applied-innovation-and-technologies-unit": {
-      "reason": "تدريب سيول: مطلوب قيد في دراسات عليا أو تخرج خلال سنة + إجادة كورية + تأشيرة وإقامة في كوريا، والموعد مش منشور على صفحة UNDP نفسها",
-      "date": "2026-12-10"
-    },
-    "https://opportunitydesk.org/2026/12/11/techleaders-critical-emerging-technologies-exchange-2027": {
-      "reason": "مقصورة على 16 دولة محددة (مصر مش منهم) + السن 25–40 سنة، وأمين 43",
-      "date": "2026-12-11"
-    },
-    "https://opportunitydesk.org/2026/12/11/icla-postdoctoral-research-fellowship-2027": {
-      "reason": "زمالة ما بعد الدكتوراه في القانون الدولي/المقارن — مطلوب دكتوراه في القانون ومؤسسة جامعية",
-      "date": "2026-12-11"
-    },
-    "https://www.opportunitiesforafricans.com/the-acumen-green-rise-africa-resilient-impact-through-sustainable-entrepreneurship-fellowship-west-africa-fellowship-2027": {
-      "reason": "مقصورة على غرب أفريقيا (نيجيريا/غانا/ليبيريا/سيراليون/غامبيا) + لازم بيدير مشروع أخضر — مصر مش مؤهلة",
-      "date": "2026-12-11"
-    },
-    "https://www2.fundsforngos.org/fellowships/request-for-proposals-entrepreneurship-and-skills-referral-portal-in-malawi": {
-      "reason": "محتاجة كيان: طلب مقترحات من منظمات/كونسورتيوم لتنفيذ بوابة في مالاوي، مش فرصة فردية",
-      "date": "2026-12-11"
-    },
-    "https://www.opportunitiesforafricans.com/the-sasria-bursary-scheme-2027": {
-      "reason": "منحة دراسية لجنوب أفريقيين فقط: مواطن ببطاقة هوية جنوب أفريقية + السن 16–20 + أول بكالوريوس",
-      "date": "2026-12-11"
-    },
-    "https://opportunitydesk.org/2026/12/12/fcdo-senior-research-fellowships-2027": {
-      "reason": "محتاجة كيان: مطلوب مستوى أستاذ مشارك وموظف في جامعة بريطانية، والزمالة داخل FCDO في لندن أو إيست كيلبرايد",
-      "date": "2026-12-12"
-    },
-    "https://www2.fundsforngos.org/fellowships/applications-open-for-royal-society-wolfson-fellowship": {
-      "reason": "محتاجة كيان: الترشيح من جامعة/مؤسسة بحثية بريطانية مضيفة — اتنقلت لتاب «محتاجة كيان»",
-      "date": "2026-12-14"
-    },
-    "https://www2.fundsforngos.org/fellowships/apply-now-royal-society-wolfson-visiting-fellowship": {
-      "reason": "محتاجة كيان: زيارة 12 شهر في جامعة بريطانية بترشيح من الجهة المضيفة — في تاب «محتاجة كيان»",
-      "date": "2026-12-14"
-    },
-    "https://www.scholars4dev.com/new-scholarships-in-the-netherlands-korea-singapore-and-sweden": {
-      "reason": "صفحة تجميع/لستة منح في 4 دول (Netherlands/Korea/Singapore/Sweden) — مش فرصة واحدة بموعد وتقديم، والكود بقى يستبعد النوع ده",
-      "date": "2026-12-14"
-    },
-    "https://www2.fundsforngos.org/community-development-2/request-for-proposals-vac-can-respiratory-disease-prevention-ime-for-adult-vaccination-canada": {
-      "reason": "محتاجة كيان: طلب مقترحات لمنظمات في كندا، مش فرصة فردية — في تاب «محتاجة كيان»",
-      "date": "2026-12-14"
-    },
-    "https://www2.fundsforngos.org/arts-culture-2/request-for-proposals-arts-projects-for-organisations-australia": {
-      "reason": "محتاجة كيان: منح لمؤسسات/منظمات (Arts Projects for Organisations) في أستراليا — في تاب «محتاجة كيان»",
-      "date": "2026-12-14"
-    },
-    "https://www.scholars4dev.com/scholarships-in-netherlandsfor-international-students": {
-      "reason": "صفحة تجميع (لستة \"Top 10+ Scholarships in the Netherlands\") — مش فرصة واحدة بتقديم وموعد",
-      "date": "2026-12-14"
-    },
-    "https://www2.fundsforngos.org/fellowships/nofo-fixed-premium-auction-for-rfnbo-hydrogen-production": {
-      "reason": "محتاجة كيان: مزاد Innovation Fund لإنتاج الهيدروجين — المتقدمون لازم كيانات قانونية (شركات كبيرة/متوسطة/صغيرة)، مش أفراد. الموعد 18 فبراير 2027 17:00 CET",
-      "date": "2026-12-15"
-    },
-    "https://www2.fundsforngos.org/fellowships/innovation-fund-2026-net-zero-technologies-for-small-and-medium-scale": {
-      "reason": "محتاجة كيان: Innovation Fund 2026 Net Zero Technologies — كيانات قانونية بمشاريع إزالة كربون، مش أفراد",
-      "date": "2026-12-15"
-    },
-    "https://www2.fundsforngos.org/fellowships/call-for-proposals-masters-and-phd-scholarships-in-public-health": {
-      "reason": "مقصور على مواطني دول الإيكواس (غرب أفريقيا) + السن أقل من 40 سنة + دراسة صحة عامة — أمين مصري وعنده 43",
-      "date": "2026-12-15"
-    },
-    "https://www2.fundsforngos.org/fellowships/cfas-women-idps-voice-participation-recovery-grant-competition-ukraine": {
-      "reason": "منظمات مجتمع مدني أوكرانية فقط (منظمات غير ربحية بخبرة سنة+) ومناطق محددة في أوكرانيا",
-      "date": "2026-12-15"
-    },
-    "https://www2.fundsforngos.org/fellowships/apply-now-for-social-cohesion-communities-that-support-remember-and-recover-grant-ukraine": {
-      "reason": "منظمات غير حكومية وخيرية أوكرانية بخبرة سنتين+ في مناطق أوكرانية محددة — مش أفراد ومصر مش مؤهلة",
-      "date": "2026-12-15"
-    },
-    "https://opportunitydesk.org/2026/12/15/mit-climate-energy-prize-2027": {
-      "reason": "مسابقة شركات ناشئة طلابية: لازم فريق من شخصين على الأقل ونصف المؤسسين طلبة أو باحثي دكتوراه مقيدين بجامعة — أمين مش طالب",
-      "date": "2026-12-15"
-    },
-    "https://opportunitydesk.org/2026/12/16/presidential-precinct-global-democracy-fellowship-2027": {
-      "reason": "خارج مجالات أمين: زمالة بناء ديمقراطية ومجتمع مدني (حكومة/قانون/صحافة/تراث) + شرط 7 سنين خبرة في بناء الديمقراطية + مفتوحة لمواطني دول محددة",
-      "date": "2026-12-16"
-    },
-    "https://opportunitydesk.org/2026/12/16/little-big-fellowship-2027": {
-      "reason": "محتاجة كيان: لازم تكون قائد منظمة غير ربحية أو شركة ناشئة في مراحلها المبكرة — أمين مفيش عنده كيان مسجل. الموعد 17 يناير 2027",
-      "date": "2026-12-16"
-    },
-    "https://www.opportunitiesforafricans.com/the-ceri-2027-advanced-and-translational-training-att-fellowship-for-early-career-scientists": {
-      "reason": "شرط السن 35 سنة أو أقل (وأمين 43) + مطلوب مؤهل دراسات عليا وخبرة 3 سنين في الجينوميكس/التشخيص/اللقاحات — خارج مجال أمين",
-      "date": "2026-12-16"
-    },
-    "https://opportunitydesk.org/2026/12/17/atlantic-fellows-for-racial-equity-programme-2027": {
-      "reason": "خارج مجالات أمين: زمالة قيادة في العدالة العرقية (racial equity/racial justice) وبتطلب 5 سنين خبرة في المجال",
-      "date": "2026-12-17"
-    },
-    "https://www2.fundsforngos.org/fellowships/open-call-for-thyssen-kwi-fellowship-program": {
-      "reason": "خارج مجالات أمين: زمالة بحث ما بعد الدكتوراه في العلوم الإنسانية والاجتماعية (مطلوب دكتوراه وخبرة بحثية دولية)",
-      "date": "2026-12-17"
-    },
-    "https://opportunitydesk.org/2026/12/17/global-resilience-partnership-programme-officer": {
-      "reason": "وظيفة (Programme Officer) مش فرصة تمويل — خارج هدف الأداة",
-      "date": "2026-12-17"
-    },
-    "https://www.opportunitiesforafricans.com/the-cassava-technologies-aisca-africa-aipreneur-prize-2027": {
-      "reason": "محتاجة كيان: شركة AI مسجلة قانونيًا في أفريقيا بمنتج في السوق وإيرادات — مش فرد",
-      "date": "2026-12-18"
-    },
-    "https://www2.fundsforngos.org/fellowships/rfas-indigenous-business-award-program-canada": {
-      "reason": "محتاجة كيان: برنامج جوائز لأعمال مملوكة للسكان الأصليين في كندا — مش فرد ومصر مش مؤهلة",
-      "date": "2026-12-18"
-    },
-    "https://www2.fundsforngos.org/fellowships/apply-for-package-2-east-africa-city-corridor-secondary-cities-and-migration-dynamics-phase-3": {
-      "reason": "محتاجة كيان: طلب مقترحات لمنظمات/مدن/كونسورتيوم في شرق أفريقيا، مش فرصة فردية",
-      "date": "2026-12-18"
-    },
-    "https://www2.fundsforngos.org/fellowships/apply-now-for-lifelong-learning-council-of-red-deer-adult-learning-grants-canada": {
-      "reason": "مقصور على مدينة Red Deer في كندا (تعلم الكبار) — مش مناسب لأمين",
-      "date": "2026-12-18"
-    },
-    "https://opportunitydesk.org/2026/12/18/aila-international-fellowship-2027": {
-      "reason": "مدفوعة: 5,000 دولار مصاريف + سفر وإقامة على المتقدم، وخارج مجالات أمين (قيادة/سياسات عالمية)",
-      "date": "2026-12-18"
-    },
-    "https://www2.fundsforngos.org/fellowships/apply-now-fluxusmuseum-prize-for-experimental-video": {
-      "reason": "خارج مجالات أمين: جائزة فن فيديو تجريبي",
-      "date": "2026-12-18"
-    },
-    "https://www2.fundsforngos.org/fellowships/apply-now-voice-talent-scholarship-program": {
-      "reason": "لطلبة جامعات مسجلين فقط + تدوينة فيها باكلينك (Voice Talent Online) — أمين مش طالب",
-      "date": "2026-12-18"
-    },
-    "https://www2.fundsforngos.org/fellowships/applications-open-for-video-translation-scholarship-program": {
-      "reason": "لطلبة جامعات مسجلين فقط (Voice Talent Online) — أمين مش طالب",
-      "date": "2026-12-18"
-    },
-    "https://www2.fundsforngos.org/fellowships/open-call-voice-over-scholarship-competition": {
-      "reason": "لطلبة جامعات مسجلين فقط (Voice Talent Online) — أمين مش طالب",
-      "date": "2026-12-18"
-    },
-    "https://opportunitydesk.org/2026/12/18/unesco-unevoc-global-awards-for-innovation-in-tvet-2027": {
-      "reason": "محتاجة كيان: الجوائز لمؤسسات ومراكز تدريب مهني (TVET) — اتنقلت لتاب «محتاجة كيان»",
-      "date": "2026-12-18"
-    },
-    "https://www2.fundsforngos.org/listing/20-grants-for-womens-rights-leadership-gender-equality-up-to-usd-50000": {
-      "reason": "صفحة تجميع (لستة 20+ منحة) — مش فرصة واحدة بموعد وتقديم",
-      "date": "2026-12-20"
-    },
-    "https://www2.fundsforngos.org/fellowships/call-for-proposals-research-grants-on-university-ecosystems": {
-      "reason": "محتاجة كيان: منح بحثية للجامعات ومنظومات التعليم العالي — اتنقلت لتاب «محتاجة كيان»",
-      "date": "2026-12-21"
-    },
-    "https://www2.fundsforngos.org/fellowships/apply-for-piksh-scientific-research-infrastructure-program-albania": {
-      "reason": "محتاجة كيان: بنية تحتية بحثية لمؤسسات بحثية في ألبانيا، مش فرصة فردية",
-      "date": "2026-12-21"
-    },
-    "https://www.scholars4dev.com/global-undergraduate-exchange-program-global-ugrad": {
-      "reason": "لطلبة البكالوريوس فقط — أمين 43 ومش طالب",
-      "date": "2026-12-21"
-    },
-    "https://www.scholars4dev.com/new-scholarships-in-the-usa-denmark-taiwan-and-japan": {
-      "reason": "صفحة تجميع/لستة منح في 4 دول — مش فرصة واحدة بموعد وتقديم",
-      "date": "2026-12-21"
-    },
-    "https://www.scholars4dev.com/scholarships-in-denmark-for-international-students": {
-      "reason": "صفحة تجميع (Top 10 منح في الدنمارك) — مش فرصة واحدة بموعد وتقديم",
-      "date": "2026-12-21"
-    },
-    "https://opportunitydesk.org/2026/12/21/public-ai-policy-fellowship-2027": {
-      "reason": "مقصور على المقيمين في واشنطن DC (كوهورت حضوري فبراير–أغسطس 2027) — أمين في القاهرة",
-      "date": "2026-12-21"
-    },
-    "https://opportunitydesk.org/2026/12/21/thriving-girls-fellowship-program-2027": {
-      "reason": "سقف السن 35 سنة، وأمين 43",
-      "date": "2026-12-21"
-    },
-    "https://opportunitydesk.org/2026/12/21/alliance-for-medical-access-2027-call-for-proposals": {
-      "reason": "محتاجة كيان: طلب مقترحات لمنظمات في مجال الصحة — مش فرصة فردية",
-      "date": "2026-12-21"
-    },
-    "https://www.terravivagrants.org/millennium-fellowship": {
-      "reason": "لطلبة البكالوريوس المسجلين فقط (18+) — أمين 43 ومش طالب",
-      "date": "2026-12-21"
-    },
-    "https://www.terravivagrants.org/gadfly-project": {
-      "reason": "محتاجة كيان: منح عينية لمنظمات لتطوير سوفتوير — اتنقلت لتاب «محتاجة كيان»",
-      "date": "2026-12-21"
-    },
-    "https://www.opportunitiesforafricans.com/the-2027-unesco-prize-for-global-citizenship-education": {
-      "reason": "لازم ترشيح من اللجنة الوطنية لليونسكو أو منظمة شريكة رسميًا — مش تقديم فردي مباشر",
-      "date": "2026-12-22"
-    },
-    "https://www2.fundsforngos.org/fellowships/abel-visiting-scholar-program-for-graduate-students": {
-      "reason": "لطلبة الدراسات العليا (ماجستير/دكتوراه) بس — أمين مش طالب",
-      "date": "2026-12-22"
-    }
+ "note": "حجب التصعيد: الفرص اللي مش مناسبة لأمين نهائيًا (مش فردية، أو مقصورة على منطقة تانية، أو بدون موعد صريح) مع السبب والتاريخ.",
+ "blocked": {
+  "https://www2.fundsforngos.org/fellowships/apply-now-advancing-open-source-digital-public-infrastructure": {
+   "reason": "مخصص لجامعات في آسيا والمحيط الهادئ فقط (10 دول)، مش أفراد ومصر مش مؤهلة",
+   "date": "2026-12-08"
+  },
+  "https://opportunitydesk.org/2026/12/07/wipo-young-experts-program-2027": {
+   "reason": "سقف السن 30 سنة، وأمين 43",
+   "date": "2026-12-08"
+  },
+  "https://opportunitydesk.org/2026/11/20/nivea-connect-gen-z-research-grant-program-2026": {
+   "reason": "محتاجة كيان: بيطلب انتماء جامعة أو مؤسسة بحثية معتمدة تدير المنحة — اتنقلت لتاب «محتاجة كيان»",
+   "date": "2026-12-08"
+  },
+  "https://opportunitydesk.org/2026/11/25/gsma-innovation-fund-for-ai-enabled-financial-health-2027": {
+   "reason": "محتاجة كيان: شركة خاصة مسجلة بإيرادات تجارية — اتنقلت لتاب «محتاجة كيان»",
+   "date": "2026-12-08"
+  },
+  "https://opportunitydesk.org/2026/12/09/un-desa-fellowships-programme-for-technical-cooperation-capacity-building-human-resources-development-2026": {
+   "reason": "شرط السن: لازم مولود في 1 يناير 1998 أو بعده (يعني 29 سنة أو أقل)، وأمين 43",
+   "date": "2026-12-09"
+  },
+  "https://opportunitydesk.org/2026/12/09/synapse-youth-facilitator": {
+   "reason": "شرط السن: من 18 لـ35 سنة، وأمين 43",
+   "date": "2026-12-09"
+  },
+  "https://www2.fundsforngos.org/individuals/call-for-applications-for-the-pama-fellowship-programme-palestine": {
+   "reason": "مقصورة على الفلسطينيين + مجال طبي (رعاية حرجة/جراحة قلب)، مش مناسب لأمين",
+   "date": "2026-12-09"
+  },
+  "https://www.opportunitiesforafricans.com/the-world-press-photo-contest-2027": {
+   "reason": "مسابقة تصوير صحفي (World Press Photo)، خارج مجالات أمين (تكنولوجيا/تعليم/طاقة/ريادة)",
+   "date": "2026-12-09"
+  },
+  "https://www.opportunitiesforafricans.com/the-university-of-pretoria-postdoctoral-research-fellowship-2027": {
+   "reason": "لازم دكتوراه في القانون (دستوري/عام/حقوق إنسان) — مش مجال أمين",
+   "date": "2026-12-09"
+  },
+  "https://opportunitydesk.org/2026/12/02/aspire-coronation-trust-foundation-grant-cycle-2027": {
+   "reason": "محتاجة كيان: منظمة غير ربحية أو NGO أو مشروع اجتماعي مسجل في أفريقيا — في تاب «محتاجة كيان»",
+   "date": "2026-12-08"
+  },
+  "https://opportunitydesk.org/2026/11/20/cambridge-africa-climate-collaborative-research-fund-2026-2027": {
+   "reason": "محتاجة كيان: باحثين موظفين في جامعة كامبريدج وجامعة أفريقية — في تاب «محتاجة كيان»",
+   "date": "2026-12-08"
+  },
+  "https://opportunitydesk.org/2026/12/10/iaps-congressional-ai-fellowship-2027": {
+   "reason": "مقصورة على موظفي الكونجرس الأمريكي (House/Senate staff) — أمين مش مؤهل",
+   "date": "2026-12-10"
+  },
+  "https://opportunitydesk.org/2026/12/10/aip-policy-innovation-fellowship-2027-2028": {
+   "reason": "لحديثي التخرج مع تدريب داخل مكاتب الكونجرس في واشنطن (محتاج تصريح عمل أمريكي) — مش مناسب لأمين",
+   "date": "2026-12-10"
+  },
+  "https://www.terravivagrants.org/startup-competition-student-led-climate-and-energy-ventures": {
+   "reason": "لازم فريق من شخصين على الأقل ونصفهم طلبة أو باحثي دكتوراه — أمين مش طالب",
+   "date": "2026-12-10"
+  },
+  "https://www.terravivagrants.org/earth-prize-schools-competition": {
+   "reason": "مسابقة مدارس لطلبة 13-19 سنة — مش مناسب لأمين",
+   "date": "2026-12-10"
+  },
+  "https://www.fundsforngos.org/how-to-apply/bhumi-fellowship-for-education-change-leaders-india": {
+   "reason": "مقصورة على الهند + سقف السن 20–30 سنة، وأمين 43",
+   "date": "2026-12-10"
+  },
+  "https://www.fundsforngos.org/how-to-apply/ij4eu-grants-for-cross-border-investigative-journalism-in-europe": {
+   "reason": "منح لفرق صحافة استقصائية عابرة للحدود في أوروبا — مجال إعلامي ومش فردي",
+   "date": "2026-12-10"
+  },
+  "https://www.fundsforngos.org/how-to-apply/apply-for-jean-monnet-actions-for-other-fields-of-education-and-training-teacher-training": {
+   "reason": "محتاجة كيان: مؤسسات تعليم عالي وجهات تدريب معلمين فقط، مش أفراد",
+   "date": "2026-12-10"
+  },
+  "https://www.opportunitiesforafricans.com/the-twas-fapesp-postdoctoral-fellowship-programme-2027-for-developing-countries": {
+   "reason": "محتاجة كيان: زمالة ما بعد الدكتوراه — مطلوب دكتوراه ومؤسسة بحثية مضيفة في ساو باولو",
+   "date": "2026-12-10"
+  },
+  "https://www.terravivagrants.org/east-africa-fellowship-for-climate-focused-enterprises": {
+   "reason": "مقصورة على شرق أفريقيا (كينيا/أوغندا/تنزانيا/رواندا/إثيوبيا/بوروندي/جنوب السودان/الصومال) + لازم يكون بيدير مشروع أخضر — أمين في مصر ومن غير كيان",
+   "date": "2026-12-10"
+  },
+  "https://opportunitydesk.org/2026/12/08/undp-seoul-policy-centre-internship-applied-innovation-and-technologies-unit": {
+   "reason": "تدريب سيول: مطلوب قيد في دراسات عليا أو تخرج خلال سنة + إجادة كورية + تأشيرة وإقامة في كوريا، والموعد مش منشور على صفحة UNDP نفسها",
+   "date": "2026-12-10"
+  },
+  "https://opportunitydesk.org/2026/12/11/techleaders-critical-emerging-technologies-exchange-2027": {
+   "reason": "مقصورة على 16 دولة محددة (مصر مش منهم) + السن 25–40 سنة، وأمين 43",
+   "date": "2026-12-11"
+  },
+  "https://opportunitydesk.org/2026/12/11/icla-postdoctoral-research-fellowship-2027": {
+   "reason": "زمالة ما بعد الدكتوراه في القانون الدولي/المقارن — مطلوب دكتوراه في القانون ومؤسسة جامعية",
+   "date": "2026-12-11"
+  },
+  "https://www.opportunitiesforafricans.com/the-acumen-green-rise-africa-resilient-impact-through-sustainable-entrepreneurship-fellowship-west-africa-fellowship-2027": {
+   "reason": "مقصورة على غرب أفريقيا (نيجيريا/غانا/ليبيريا/سيراليون/غامبيا) + لازم بيدير مشروع أخضر — مصر مش مؤهلة",
+   "date": "2026-12-11"
+  },
+  "https://www2.fundsforngos.org/fellowships/request-for-proposals-entrepreneurship-and-skills-referral-portal-in-malawi": {
+   "reason": "محتاجة كيان: طلب مقترحات من منظمات/كونسورتيوم لتنفيذ بوابة في مالاوي، مش فرصة فردية",
+   "date": "2026-12-11"
+  },
+  "https://www.opportunitiesforafricans.com/the-sasria-bursary-scheme-2027": {
+   "reason": "منحة دراسية لجنوب أفريقيين فقط: مواطن ببطاقة هوية جنوب أفريقية + السن 16–20 + أول بكالوريوس",
+   "date": "2026-12-11"
+  },
+  "https://opportunitydesk.org/2026/12/12/fcdo-senior-research-fellowships-2027": {
+   "reason": "محتاجة كيان: مطلوب مستوى أستاذ مشارك وموظف في جامعة بريطانية، والزمالة داخل FCDO في لندن أو إيست كيلبرايد",
+   "date": "2026-12-12"
+  },
+  "https://www2.fundsforngos.org/fellowships/applications-open-for-royal-society-wolfson-fellowship": {
+   "reason": "محتاجة كيان: الترشيح من جامعة/مؤسسة بحثية بريطانية مضيفة — اتنقلت لتاب «محتاجة كيان»",
+   "date": "2026-12-14"
+  },
+  "https://www2.fundsforngos.org/fellowships/apply-now-royal-society-wolfson-visiting-fellowship": {
+   "reason": "محتاجة كيان: زيارة 12 شهر في جامعة بريطانية بترشيح من الجهة المضيفة — في تاب «محتاجة كيان»",
+   "date": "2026-12-14"
+  },
+  "https://www.scholars4dev.com/new-scholarships-in-the-netherlands-korea-singapore-and-sweden": {
+   "reason": "صفحة تجميع/لستة منح في 4 دول (Netherlands/Korea/Singapore/Sweden) — مش فرصة واحدة بموعد وتقديم، والكود بقى يستبعد النوع ده",
+   "date": "2026-12-14"
+  },
+  "https://www2.fundsforngos.org/community-development-2/request-for-proposals-vac-can-respiratory-disease-prevention-ime-for-adult-vaccination-canada": {
+   "reason": "محتاجة كيان: طلب مقترحات لمنظمات في كندا، مش فرصة فردية — في تاب «محتاجة كيان»",
+   "date": "2026-12-14"
+  },
+  "https://www2.fundsforngos.org/arts-culture-2/request-for-proposals-arts-projects-for-organisations-australia": {
+   "reason": "محتاجة كيان: منح لمؤسسات/منظمات (Arts Projects for Organisations) في أستراليا — في تاب «محتاجة كيان»",
+   "date": "2026-12-14"
+  },
+  "https://www.scholars4dev.com/scholarships-in-netherlandsfor-international-students": {
+   "reason": "صفحة تجميع (لستة \"Top 10+ Scholarships in the Netherlands\") — مش فرصة واحدة بتقديم وموعد",
+   "date": "2026-12-14"
+  },
+  "https://www2.fundsforngos.org/fellowships/nofo-fixed-premium-auction-for-rfnbo-hydrogen-production": {
+   "reason": "محتاجة كيان: مزاد Innovation Fund لإنتاج الهيدروجين — المتقدمون لازم كيانات قانونية (شركات كبيرة/متوسطة/صغيرة)، مش أفراد. الموعد 18 فبراير 2027 17:00 CET",
+   "date": "2026-12-15"
+  },
+  "https://www2.fundsforngos.org/fellowships/innovation-fund-2026-net-zero-technologies-for-small-and-medium-scale": {
+   "reason": "محتاجة كيان: Innovation Fund 2026 Net Zero Technologies — كيانات قانونية بمشاريع إزالة كربون، مش أفراد",
+   "date": "2026-12-15"
+  },
+  "https://www2.fundsforngos.org/fellowships/call-for-proposals-masters-and-phd-scholarships-in-public-health": {
+   "reason": "مقصور على مواطني دول الإيكواس (غرب أفريقيا) + السن أقل من 40 سنة + دراسة صحة عامة — أمين مصري وعنده 43",
+   "date": "2026-12-15"
+  },
+  "https://www2.fundsforngos.org/fellowships/cfas-women-idps-voice-participation-recovery-grant-competition-ukraine": {
+   "reason": "منظمات مجتمع مدني أوكرانية فقط (منظمات غير ربحية بخبرة سنة+) ومناطق محددة في أوكرانيا",
+   "date": "2026-12-15"
+  },
+  "https://www2.fundsforngos.org/fellowships/apply-now-for-social-cohesion-communities-that-support-remember-and-recover-grant-ukraine": {
+   "reason": "منظمات غير حكومية وخيرية أوكرانية بخبرة سنتين+ في مناطق أوكرانية محددة — مش أفراد ومصر مش مؤهلة",
+   "date": "2026-12-15"
+  },
+  "https://opportunitydesk.org/2026/12/15/mit-climate-energy-prize-2027": {
+   "reason": "مسابقة شركات ناشئة طلابية: لازم فريق من شخصين على الأقل ونصف المؤسسين طلبة أو باحثي دكتوراه مقيدين بجامعة — أمين مش طالب",
+   "date": "2026-12-15"
+  },
+  "https://opportunitydesk.org/2026/12/16/presidential-precinct-global-democracy-fellowship-2027": {
+   "reason": "خارج مجالات أمين: زمالة بناء ديمقراطية ومجتمع مدني (حكومة/قانون/صحافة/تراث) + شرط 7 سنين خبرة في بناء الديمقراطية + مفتوحة لمواطني دول محددة",
+   "date": "2026-12-16"
+  },
+  "https://opportunitydesk.org/2026/12/16/little-big-fellowship-2027": {
+   "reason": "محتاجة كيان: لازم تكون قائد منظمة غير ربحية أو شركة ناشئة في مراحلها المبكرة — أمين مفيش عنده كيان مسجل. الموعد 17 يناير 2027",
+   "date": "2026-12-16"
+  },
+  "https://www.opportunitiesforafricans.com/the-ceri-2027-advanced-and-translational-training-att-fellowship-for-early-career-scientists": {
+   "reason": "شرط السن 35 سنة أو أقل (وأمين 43) + مطلوب مؤهل دراسات عليا وخبرة 3 سنين في الجينوميكس/التشخيص/اللقاحات — خارج مجال أمين",
+   "date": "2026-12-16"
+  },
+  "https://opportunitydesk.org/2026/12/17/atlantic-fellows-for-racial-equity-programme-2027": {
+   "reason": "خارج مجالات أمين: زمالة قيادة في العدالة العرقية (racial equity/racial justice) وبتطلب 5 سنين خبرة في المجال",
+   "date": "2026-12-17"
+  },
+  "https://www2.fundsforngos.org/fellowships/open-call-for-thyssen-kwi-fellowship-program": {
+   "reason": "خارج مجالات أمين: زمالة بحث ما بعد الدكتوراه في العلوم الإنسانية والاجتماعية (مطلوب دكتوراه وخبرة بحثية دولية)",
+   "date": "2026-12-17"
+  },
+  "https://opportunitydesk.org/2026/12/17/global-resilience-partnership-programme-officer": {
+   "reason": "وظيفة (Programme Officer) مش فرصة تمويل — خارج هدف الأداة",
+   "date": "2026-12-17"
+  },
+  "https://www.opportunitiesforafricans.com/the-cassava-technologies-aisca-africa-aipreneur-prize-2027": {
+   "reason": "محتاجة كيان: شركة AI مسجلة قانونيًا في أفريقيا بمنتج في السوق وإيرادات — مش فرد",
+   "date": "2026-12-18"
+  },
+  "https://www2.fundsforngos.org/fellowships/rfas-indigenous-business-award-program-canada": {
+   "reason": "محتاجة كيان: برنامج جوائز لأعمال مملوكة للسكان الأصليين في كندا — مش فرد ومصر مش مؤهلة",
+   "date": "2026-12-18"
+  },
+  "https://www2.fundsforngos.org/fellowships/apply-for-package-2-east-africa-city-corridor-secondary-cities-and-migration-dynamics-phase-3": {
+   "reason": "محتاجة كيان: طلب مقترحات لمنظمات/مدن/كونسورتيوم في شرق أفريقيا، مش فرصة فردية",
+   "date": "2026-12-18"
+  },
+  "https://www2.fundsforngos.org/fellowships/apply-now-for-lifelong-learning-council-of-red-deer-adult-learning-grants-canada": {
+   "reason": "مقصور على مدينة Red Deer في كندا (تعلم الكبار) — مش مناسب لأمين",
+   "date": "2026-12-18"
+  },
+  "https://opportunitydesk.org/2026/12/18/aila-international-fellowship-2027": {
+   "reason": "مدفوعة: 5,000 دولار مصاريف + سفر وإقامة على المتقدم، وخارج مجالات أمين (قيادة/سياسات عالمية)",
+   "date": "2026-12-18"
+  },
+  "https://www2.fundsforngos.org/fellowships/apply-now-fluxusmuseum-prize-for-experimental-video": {
+   "reason": "خارج مجالات أمين: جائزة فن فيديو تجريبي",
+   "date": "2026-12-18"
+  },
+  "https://www2.fundsforngos.org/fellowships/apply-now-voice-talent-scholarship-program": {
+   "reason": "لطلبة جامعات مسجلين فقط + تدوينة فيها باكلينك (Voice Talent Online) — أمين مش طالب",
+   "date": "2026-12-18"
+  },
+  "https://www2.fundsforngos.org/fellowships/applications-open-for-video-translation-scholarship-program": {
+   "reason": "لطلبة جامعات مسجلين فقط (Voice Talent Online) — أمين مش طالب",
+   "date": "2026-12-18"
+  },
+  "https://www2.fundsforngos.org/fellowships/open-call-voice-over-scholarship-competition": {
+   "reason": "لطلبة جامعات مسجلين فقط (Voice Talent Online) — أمين مش طالب",
+   "date": "2026-12-18"
+  },
+  "https://opportunitydesk.org/2026/12/18/unesco-unevoc-global-awards-for-innovation-in-tvet-2027": {
+   "reason": "محتاجة كيان: الجوائز لمؤسسات ومراكز تدريب مهني (TVET) — اتنقلت لتاب «محتاجة كيان»",
+   "date": "2026-12-18"
+  },
+  "https://www2.fundsforngos.org/listing/20-grants-for-womens-rights-leadership-gender-equality-up-to-usd-50000": {
+   "reason": "صفحة تجميع (لستة 20+ منحة) — مش فرصة واحدة بموعد وتقديم",
+   "date": "2026-12-20"
+  },
+  "https://www2.fundsforngos.org/fellowships/call-for-proposals-research-grants-on-university-ecosystems": {
+   "reason": "محتاجة كيان: منح بحثية للجامعات ومنظومات التعليم العالي — اتنقلت لتاب «محتاجة كيان»",
+   "date": "2026-12-21"
+  },
+  "https://www2.fundsforngos.org/fellowships/apply-for-piksh-scientific-research-infrastructure-program-albania": {
+   "reason": "محتاجة كيان: بنية تحتية بحثية لمؤسسات بحثية في ألبانيا، مش فرصة فردية",
+   "date": "2026-12-21"
+  },
+  "https://www.scholars4dev.com/global-undergraduate-exchange-program-global-ugrad": {
+   "reason": "لطلبة البكالوريوس فقط — أمين 43 ومش طالب",
+   "date": "2026-12-21"
+  },
+  "https://www.scholars4dev.com/new-scholarships-in-the-usa-denmark-taiwan-and-japan": {
+   "reason": "صفحة تجميع/لستة منح في 4 دول — مش فرصة واحدة بموعد وتقديم",
+   "date": "2026-12-21"
+  },
+  "https://www.scholars4dev.com/scholarships-in-denmark-for-international-students": {
+   "reason": "صفحة تجميع (Top 10 منح في الدنمارك) — مش فرصة واحدة بموعد وتقديم",
+   "date": "2026-12-21"
+  },
+  "https://opportunitydesk.org/2026/12/21/public-ai-policy-fellowship-2027": {
+   "reason": "مقصور على المقيمين في واشنطن DC (كوهورت حضوري فبراير–أغسطس 2027) — أمين في القاهرة",
+   "date": "2026-12-21"
+  },
+  "https://opportunitydesk.org/2026/12/21/thriving-girls-fellowship-program-2027": {
+   "reason": "سقف السن 35 سنة، وأمين 43",
+   "date": "2026-12-21"
+  },
+  "https://opportunitydesk.org/2026/12/21/alliance-for-medical-access-2027-call-for-proposals": {
+   "reason": "محتاجة كيان: طلب مقترحات لمنظمات في مجال الصحة — مش فرصة فردية",
+   "date": "2026-12-21"
+  },
+  "https://www.terravivagrants.org/millennium-fellowship": {
+   "reason": "لطلبة البكالوريوس المسجلين فقط (18+) — أمين 43 ومش طالب",
+   "date": "2026-12-21"
+  },
+  "https://www.terravivagrants.org/gadfly-project": {
+   "reason": "محتاجة كيان: منح عينية لمنظمات لتطوير سوفتوير — اتنقلت لتاب «محتاجة كيان»",
+   "date": "2026-12-21"
+  },
+  "https://www.opportunitiesforafricans.com/the-2027-unesco-prize-for-global-citizenship-education": {
+   "reason": "لازم ترشيح من اللجنة الوطنية لليونسكو أو منظمة شريكة رسميًا — مش تقديم فردي مباشر",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/abel-visiting-scholar-program-for-graduate-students": {
+   "reason": "لطلبة الدراسات العليا (ماجستير/دكتوراه) بس — أمين مش طالب",
+   "date": "2026-12-22"
+  },
+  "https://www.afterschoolafrica.com/124530/totalenergies-ep-nigeria-pharmacy-internship-program": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.afterschoolafrica.com/124528/ibm-skillsbuild": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.afterschoolafrica.com/100884/rise-academy-tech-internship-program": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.afterschoolafrica.com/114164/hillcity-foundation-bright-scholarship": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.afterschoolafrica.com/107705/fcm-ulsp": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.afterschoolafrica.com/92348/erasmus-mundus-each-fully-funded-scholarship": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.fundsforngos.org/how-to-apply/open-call-grant-assistance-for-grass-roots-human-security-projects": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.fundsforngos.org/how-to-apply/open-call-advanced-computing-projects-call-a2-and-a3-fast-track-portugal": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.fundsforngos.org/how-to-apply/call-for-proposals-advanced-computing-projects-a0-and-a1-portugal": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/open-call-grant-assistance-for-grass-roots-human-security-projects": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/call-for-proposals-advanced-computing-projects-a0-and-a1-portugal": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/applications-invited-for-anthony-lester-fellowship-scheme": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/cfps-masters-degree-in-law-and-human-rights-scholarship": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/open-call-for-quantum-technologies-grand-solutions-phase-1-denmark": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/green-grand-solutions-phase-1-green-research-technology-and-innovation-denmark": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/nominations-open-for-yidan-prize-for-education": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/rfas-wipro-foundation-education-fellowship-program-india": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.terravivagrants.org/ornithological-society-middle-east-bird-conservation": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/employment-labor-2/call-for-applications-iotpd-philippe-braunschweig-grant": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/call-for-project-proposals-european-solidarity-corps": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/nominations-open-for-gcsp-prize-for-transformative-futures-in-peace-and-security": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/applications-open-for-sustainable-tourism-product-accelerator-in-uganda": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/submissions-open-for-innovation-transfer-grants-in-sustainable-food-systems": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/call-for-proposals-supporting-new-art-and-health-projects-ireland": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/individuals/cfas-animalingo-language-grant-for-underfunded-schools-us": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/nominations-open-for-graduate-study-programme": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/cat/cfas-school-and-early-childhood-centre-playground-funding-new-zealand": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://opportunitydesk.org/2026/12/20/60-masters-phd-scholarships-and-fellowship-opportunities": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.fundsforngos.org/how-to-apply/applications-open-for-colours-cultural-heritage-pilot-projects": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://opportunitydesk.org/2026/12/18/coasted-code-stem-educators-fellowship-2027": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/individuals/applications-open-for-spar-ai-safety-fellowship": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/cfas-national-centers-for-biomedical-imaging-and-bioengineering-p41-clinical-trials-optional-united-states": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.fundsforngos.org/how-to-apply/applications-open-for-kwi-international-fellowships": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.fundsforngos.org/how-to-apply/open-call-for-thyssen-kwi-fellowship-program": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.fundsforngos.org/how-to-apply/applications-invited-for-thriving-girls-fellowship": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/applications-open-for-kwi-international-fellowships": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/applications-invited-for-thriving-girls-fellowship": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/open-call-jst-dfg-japanese-german-joint-research-funding-germany": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/nominations-open-for-dirac-and-gridpp8-research-funding-programme-uk": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.fundsforngos.org/how-to-apply/cfas-rebecca-scott-rome-residency-for-artists-in-north-west-england-uk": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/british-school-at-rome-fellowships-and-residencies-2027-8": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/call-for-entries-balsdon-and-hugh-last-fellowships-uk": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/call-for-applications-sp-group-ntu-postdoctoral-research-fellowship": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/apply-now-bella-and-murray-ressler-digital-humanities-fellowship": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/entries-open-climate-action-microgrants-for-community-projects-uk": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.fundsforngos.org/how-to-apply/cfas-women-idps-voice-participation-recovery-grant-competition-ukraine": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.fundsforngos.org/how-to-apply/apply-now-for-social-cohesion-communities-that-support-remember-and-recover-grant-ukraine": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/call-for-nominations-astronomy-observation-and-theory-small-awards-united-kingdom": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/cfps-marm-partnership-grants-for-mathematics-collaboration": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/open-call-nadara-achruach-wind-farm-community-fund-united-kingdom": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/call-for-participation-youth-human-rights-challenge-on-child-protection": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/apply-for-techleaders-critical-emerging-technologies-exchange-program": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/call-for-applications-pillar-ii-talent-ecosystems-for-attractive-early-research-careers": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.fundsforngos.org/how-to-apply/apply-for-india-delegation-for-new-zealand-agri-tech-and-agri-innovation-entrepreneurs-and-business-leaders": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.fundsforngos.org/how-to-apply/nominations-open-for-macrobert-award-united-kingdom": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/nominations-open-for-macrobert-award-united-kingdom": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/equipment/apply-now-digital-devices-grant-scheme-united-kingdom": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/applications-open-for-global-mine-action-programme-4-gmap4": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/applications-open-ai-research-fellowship-for-inclusive-finance-governance": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/call-for-proposals-sports-visitor-program-united-states": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/nominations-open-for-victor-k-mcelheny-award-us": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/apply-for-biodiversity-and-climate-change-resilience-research-grant-program-in-australia": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/cfps-lse-kuwait-academic-research-collaborations-kuwait": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/articles-searching-grants-and-donors/7-questions-to-ask-before-applying-for-an-international-human-rights-grant": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/cat/7-questions-to-ask-before-applying-for-an-international-human-rights-grant": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/nofo-cultural-cooperation-between-the-netherlands-and-south-africa-project": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/open-call-climate-resilient-agriculture-and-genomics-research-ghana": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/open-call-mrc-impact-acceleration-awards-united-kingdom": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/apply-now-chips-ju-funding-in-quantum-chip-enabling-technologies-denmark": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/call-for-proposals-implementation-of-adas-country-and-regional-strategies-in-armenia-ethiopia-uganda-and-sub-saharan-africa": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/submit-applications-disability-smart-impact-awards-for-technology": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/cfas-disability-smart-impact-award-global-disability-inclusion": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/articles-searching-grants-and-donors/6-housing-rights-projects-south-african-ngos-can-pitch-to-foundations": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/articles-searching-grants-and-donors/7-access-to-justice-projects-nigerian-ngos-can-pitch-to-human-rights-funders": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/cat/7-access-to-justice-projects-nigerian-ngos-can-pitch-to-human-rights-funders": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/articles-searching-grants-and-donors/6-grants-to-explore-for-press-freedom-and-journalist-safety-in-the-philippines": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://opportunitydesk.org/2026/12/10/10-scholarship-opportunities-currently-open-december-10-2026": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-small-grants-can-help-children-obtain-birth-certificates-and-claim-their-rights": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/articles-searching-grants-and-donors/finding-flexible-funding-for-womens-rights-organizations-in-the-middle-east-and-north-africa": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/articles-searching-grants-and-donors/5-places-to-find-funding-for-garment-workers-rights-projects-in-bangladesh": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/cat/5-places-to-find-funding-for-garment-workers-rights-projects-in-bangladesh": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/articles-searching-grants-and-donors/which-funders-support-digital-rights-advocacy-in-southeast-asia": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/articles-searching-grants-and-donors/where-indigenous-communities-can-seek-grants-to-defend-land-rights": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/articles-searching-grants-and-donors/which-donors-support-workers-challenging-wage-theft-and-forced-labor": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/articles-searching-grants-and-donors/7-grantmakers-to-explore-for-public-interest-litigation-in-south-africa": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/articles-searching-grants-and-donors/who-funds-investigations-into-discrimination-by-ai-systems": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/articles-searching-grants-and-donors/who-funds-human-rights-education-in-schools-and-communities": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/articles-searching-grants-and-donors/funding-for-sudanese-rights-groups-documenting-abuses-and-supporting-survivors": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/articles-searching-grants-and-donors/5-ways-women-led-groups-in-uganda-can-fund-land-and-inheritance-rights-projects": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.terravivagrants.org/mini-grants-for-community-bird-conservation": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.terravivagrants.org/conservation-science-postdoctoral-fellowship": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.fundsforngos.org/how-to-apply/8-funding-sources-for-grassroots-human-rights-ngos-in-nigeria": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/cat/5-ways-women-led-groups-in-uganda-can-fund-land-and-inheritance-rights-projects": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/articles-searching-grants-and-donors/finding-digital-rights-grants-for-community-groups-working-on-privacy-and-surveillance": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/articles-searching-grants-and-donors/who-funds-public-interest-litigation-for-human-rights-in-south-africa": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/articles-searching-grants-and-donors/who-funds-grassroots-justice-centers-and-community-paralegals-in-kenya": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/cat/10-international-human-rights-grantmakers-for-grassroots-ngos-to-watch-in-2027": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.fundsforngos.org/how-to-apply/call-for-applications-care-futurity-fund-united-kingdom": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/call-for-applications-care-futurity-fund-united-kingdom": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/apply-now-green-rise-east-africa-fellowship-program": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/apply-now-community-arts-programming-grant-canada": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/apply-now-durham-county-agricultural-economic-development-grant-program-united-kingdom": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/apply-now-holiday-activity-and-food-grant-programme-united-kingdom": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/call-for-applications-bundey-community-grants-program-australia": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/entries-open-the-changemakers-for-responsible-tech-and-ai-programme": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.fundsforngos.org/how-to-apply/applications-invited-for-cyd-doctoral-fellowship-program": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/entries-open-for-9th-open-challenge-program-ocp-india": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/apply-now-for-postdoctoral-and-clinical-research-fellowship-canada": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/applications-open-for-elevate-africa-mid-career-leadership-fellowship": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/apply-now-for-leukemia-research-grant-program": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/grant-for-frontiers-of-science-collaboration-with-japan-sweden": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/cfps-swiss-arts-and-culture-fund-zimbabwe": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/isoft-doctoral-dissertation-in-software-engineering-award-india": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/call-for-research-proposals-enhancing-athlete-performance-safety-on-artificial-turf": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/call-for-applications-cyd-masters-thesis-fellowship-program": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/grant-for-research-infrastructure-of-national-interest-in-sweden": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/education-2/applications-open-for-the-pathway-fund-stream-a-uk": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.fundsforngos.org/how-to-apply/call-for-proposals-strengthening-civil-society-engagement-advocacy-and-womens-rights-movement-building-under-siarp-2-0": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.fundsforngos.org/how-to-apply/open-call-gambling-harms-research-and-innovation-partnerships-phase-two-united-kingdom": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.fundsforngos.org/how-to-apply/rfas-jean-monnet-network-on-internal-policy-the-role-of-education-and-culture-for-integration-and-cooperation": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/nominations-open-for-royal-society-rosalind-franklin-award-and-lecture-united-kingdom": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/call-for-applications-prevention-global-fund": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www2.fundsforngos.org/fellowships/apply-now-for-minority-co-production-grants": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://opportunitydesk.org/2026/12/03/100-global-scholarships-grants-fellowships-travel-more-closing-soon-december-3-2026": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.terravivagrants.org/small-grants-biodiversity-conservation-mountains-central-asia": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.terravivagrants.org/small-grants-for-conservation-in-africa": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.terravivagrants.org/climate-finance-scholarships": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://echoinggreen.org/news/2026-social-impact-talent-report": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.afrilabs.com/africas-startups-are-raising-billions-so-why-is-the-first-cheque-still-hard-to-find": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.afrilabs.com/afrilabs-partners-with-eyconet-to-expand-afrilabs-connect-deal-room-acdr-across-algeria-and-the-broader-north-african-region-copy": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.afrilabs.com/afrilabs-partners-with-eyconet-to-expand-afrilabs-connect-deal-room-acdr-across-algeria-and-the-broader-north-african-region": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.afrilabs.com/afrilabs-and-agx-consultant-studio-partner-to-expand-the-afrilabs-connect-deal-room-across-north-africa-and-the-gcc": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.afrilabs.com/when-legal-expertise-enters-the-room-acdr-and-babalakin-co-to-raise-the-bar-for-african-startups-with-strategic-partnership": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.afrilabs.com/bridging-the-gap-afrilabs-at-the-dco-general-assembly-on-africas-ai-and-digital-future": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.afrilabs.com/she-was-never-the-problem-access-was": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.afrilabs.com/6-strategic-reasons-to-join-the-africa-manufacturing-and-innovation-pavilion-at-wam-saudi-2026": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.afrilabs.com/afrilabs-announces-leadership-transition-as-it-prepares-for-its-next-decade-of-continental-impact": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://www.afrilabs.com/beyond-capital-how-african-startups-are-keeping-control-while-growing": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
+  },
+  "https://hewlett.org/organizational-strengthening-resources-for-nonprofits": {
+   "reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "date": "2026-12-22"
   }
+ }
 }
