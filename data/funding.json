@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-22T19:46:51Z",
+ "updated_at": "2026-12-22T22:38:13Z",
  "count": 386,
- "new_count": 1,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -1258,7 +1258,7 @@
    "link_code": 200,
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 19:46",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {

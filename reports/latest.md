@@ -1,18 +1,10 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-22 19:46 UTC
+- الوقت: 2026-12-22 22:38 UTC
 - إجمالي الفرص المتاحة: **386**
-- جديد في التشغيل ده: **1**
+- جديد في التشغيل ده: **0**
 - مصادر اتقرأت: 16/17 (فشل: Opportunity Desk)
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
-
-## جديد مناسب لك
-
-- [The Sasol Women In Mining Incubator Programme 2027 for South African Entrepreneurs](https://www.opportunitiesforafricans.com/the-sasol-women-in-mining-incubator-programme-2027-for-south-african-entrepreneurs) — Opportunities for Africans — مسرعة أعمال — أفريقيا — آخر موعد: 2026-12-31
-
-## كل الجديد
-
-- [The Sasol Women In Mining Incubator Programme 2027 for South African Entrepreneurs](https://www.opportunitiesforafricans.com/the-sasol-women-in-mining-incubator-programme-2027-for-south-african-entrepreneurs) — Opportunities for Africans — مسرعة أعمال — أفريقيا (عالية) — آخر موعد: 2026-12-31
 
 ## أقرب مواعيد تقديم
 
