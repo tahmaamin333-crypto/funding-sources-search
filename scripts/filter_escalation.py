@@ -206,6 +206,38 @@ def blocked_map():
         return {}
 
 
+def block_missing_deadline(items):
+    """أي فرصة من غير موعد تقديم صريح في المقال تتسجل في blocked.json بسبب «بدون موعد».
+    البرامج الدائمة (kind مش «فرصة») مستثناة لأنها مش بتفتح وتقفل بموعد."""
+    try:
+        with open(BLOCKED_FILE, encoding="utf-8") as f:
+            doc = json.load(f) or {}
+    except (OSError, ValueError):
+        doc = {}
+    blocked = doc.get("blocked")
+    if not isinstance(blocked, dict):
+        blocked = {}
+    added = 0
+    for it in items:
+        if str(it.get("kind") or "") != "فرصة":
+            continue
+        if str(it.get("deadline") or "").strip():
+            continue
+        url = str(it.get("url") or "").strip()
+        if not url or url in blocked:
+            continue
+        blocked[url] = {"reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال", "date": TODAY}
+        it["blocked_reason"] = blocked[url]["reason"]
+        added += 1
+    if added:
+        doc["blocked"] = blocked
+        doc["note"] = ("حجب التصعيد: الفرص اللي مش مناسبة لأمين نهائيًا "
+                       "(مش فردية، أو مقصورة على منطقة تانية، أو بدون موعد صريح) مع السبب والتاريخ.")
+        with open(BLOCKED_FILE, "w", encoding="utf-8") as f:
+            json.dump(doc, f, ensure_ascii=False, indent=1)
+    return added
+
+
 def escalatable(item):
     """اللي يستاهل يوصل لأمين: مش مقصور على دولة تانية، في مجاله، عنده موعد جاي، ولينكه باب تقديم مش مقال."""
     if str(item.get("url") or "").strip() in blocked_map():
@@ -242,6 +274,9 @@ def main():
             reason = blocked_map().get(str(it.get("url") or "").strip())
             if reason:
                 it["blocked_reason"] = reason.get("reason") if isinstance(reason, dict) else str(reason)
+        added = block_missing_deadline(items)
+        if added:
+            print("blocked.json: اتضاف", added, "فرصة بدون موعد صريح")
         mark_manual_dupes(items)
         dedupe(items)
         if name == "new_items.json":
