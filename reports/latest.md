@@ -1,10 +1,18 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-22 01:54 UTC
-- إجمالي الفرص المتاحة: **329**
-- جديد في التشغيل ده: **0**
-- مصادر اتقرأت: 16/17 (فشل: AfterSchoolAfrica)
+- الوقت: 2026-12-22 04:53 UTC
+- إجمالي الفرص المتاحة: **330**
+- جديد في التشغيل ده: **1**
+- مصادر اتقرأت: 12/17 (فشل: FundsforNGOs, FundsforNGOs (2), Opportunity Desk - Grants, AfterSchoolAfrica, AfriLabs)
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
+
+## جديد مناسب لك
+
+- [The 2027 UNESCO Prize for Global Citizenship Education (50,000 USD)](https://www.opportunitiesforafricans.com/the-2027-unesco-prize-for-global-citizenship-education) — Opportunities for Africans — جائزة — أفريقيا — آخر موعد: 2027-03-23
+
+## كل الجديد
+
+- [The 2027 UNESCO Prize for Global Citizenship Education (50,000 USD)](https://www.opportunitiesforafricans.com/the-2027-unesco-prize-for-global-citizenship-education) — Opportunities for Africans — جائزة — أفريقيا (عالية) — آخر موعد: 2027-03-23
 
 ## أقرب مواعيد تقديم
 
