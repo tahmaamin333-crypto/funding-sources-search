@@ -135,22 +135,25 @@ def to_iso_date(raw):
     return None
 
 
-def extract_deadline(text):
+def extract_deadline(text, published_iso=None):
+    """موعد التقديم لازم يكون مكتوب صريح في نص المقال.
+    أي تاريخ بيساوي تاريخ النشر أو قبله بيتجاهل (ده تاريخ المقال مش موعد تقديم)."""
     if not text:
         return None
-    m = DEADLINE_RE.search(text)
-    if not m:
-        return None
-    iso = to_iso_date(m.group(1))
-    if not iso:
-        return None
-    try:
-        d = datetime.strptime(iso, "%Y-%m-%d").replace(tzinfo=timezone.utc)
-    except ValueError:
-        return None
-    if d < NOW - timedelta(days=120) or d > NOW + timedelta(days=900):
-        return None
-    return iso
+    for m in DEADLINE_RE.finditer(text):
+        iso = to_iso_date(m.group(1))
+        if not iso:
+            continue
+        if published_iso and iso <= str(published_iso):
+            continue
+        try:
+            d = datetime.strptime(iso, "%Y-%m-%d").replace(tzinfo=timezone.utc)
+        except ValueError:
+            continue
+        if d < NOW - timedelta(days=120) or d > NOW + timedelta(days=900):
+            continue
+        return iso
+    return None
 
 
 # ---------- تصنيف الأهمية ----------
@@ -569,8 +572,9 @@ def build_item(raw, source_name, region_hint):
     score, tags = score_item(title, summary)
     if score < 4:
         return None
-    deadline = extract_deadline(f"{title}. {summary}")
     published = parse_date(raw.get("published_raw", ""))
+    published_iso = published.strftime("%Y-%m-%d") if published else None
+    deadline = extract_deadline(f"{title}. {summary}", published_iso)
     blob = f"{title}. {summary}"
     restricted = residency_restriction(blob)
     if restricted and "مصر" not in restricted:
@@ -709,7 +713,7 @@ def main():
             if min_age:
                 item["min_age"] = min_age
             if not item.get("deadline"):
-                item["deadline"] = extract_deadline(ptext)
+                item["deadline"] = extract_deadline(ptext, item.get("published"))
         item["verified_at"] = started.strftime("%Y-%m-%d")
         item["first_seen"] = started.strftime("%Y-%m-%d %H:%M")
         item["is_new"] = True
@@ -744,7 +748,7 @@ def main():
                 if mi:
                     prev["min_age"] = mi
                 if not prev.get("deadline"):
-                    prev["deadline"] = extract_deadline(ptext)
+                    prev["deadline"] = extract_deadline(ptext, prev.get("published"))
             prev.setdefault("restricted_to", None)
             prev.setdefault("applicant_type", None)
             prev.setdefault("age_limit", None)
