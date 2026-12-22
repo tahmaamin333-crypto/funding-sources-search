@@ -135,6 +135,9 @@ def to_iso_date(raw):
     return None
 
 
+RANGE_RE = re.compile(rf"\s*(?:–|—|-|to|until|till)\s*({DATE_PAT})", re.I)
+
+
 def extract_deadline(text, published_iso=None):
     """موعد التقديم لازم يكون مكتوب صريح في نص المقال.
     أي تاريخ بيساوي تاريخ النشر أو قبله بيتجاهل (ده تاريخ المقال مش موعد تقديم)."""
@@ -144,6 +147,12 @@ def extract_deadline(text, published_iso=None):
         iso = to_iso_date(m.group(1))
         if not iso:
             continue
+        # نطاق تقديم (من تاريخ لتاريخ): الموعد هو آخر تاريخ مش أوله
+        tail = RANGE_RE.match(text, m.end())
+        if tail:
+            iso_end = to_iso_date(tail.group(1))
+            if iso_end:
+                iso = iso_end
         if published_iso and iso <= str(published_iso):
             continue
         try:
@@ -747,7 +756,8 @@ def main():
                     prev["age_limit"] = ma
                 if mi:
                     prev["min_age"] = mi
-                if not prev.get("deadline"):
+                # إصلاح: AfterSchoolAfrica كان بيسجل بداية نافذة التقديم أو تاريخ النشر كموعد
+                if (not prev.get("deadline")) or prev.get("source") == "AfterSchoolAfrica":
                     prev["deadline"] = extract_deadline(ptext, prev.get("published"))
             prev.setdefault("restricted_to", None)
             prev.setdefault("applicant_type", None)
