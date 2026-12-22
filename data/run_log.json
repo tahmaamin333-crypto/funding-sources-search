@@ -1,6 +1,19 @@
 {
  "runs": [
   {
+   "at": "2026-12-22T07:54:32Z",
+   "items_total": 340,
+   "new": 10,
+   "sources_ok": 15,
+   "sources_failed": [
+    "Opportunity Desk - Grants",
+    "AfterSchoolAfrica"
+   ],
+   "dropped_dead_links": 0,
+   "dropped_unverified": 0,
+   "duration_s": 15.1
+  },
+  {
    "at": "2026-12-22T04:53:11Z",
    "items_total": 330,
    "new": 1,
@@ -658,16 +671,6 @@
    "dropped_dead_links": 0,
    "dropped_unverified": 0,
    "duration_s": 17.2
-  },
-  {
-   "at": "2026-12-15T05:01:34Z",
-   "items_total": 220,
-   "new": 5,
-   "sources_ok": 17,
-   "sources_failed": [],
-   "dropped_dead_links": 0,
-   "dropped_unverified": 0,
-   "duration_s": 12.9
   }
  ]
 }
