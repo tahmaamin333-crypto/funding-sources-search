@@ -1,20 +1,10 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-22 13:43 UTC
+- الوقت: 2026-12-22 16:45 UTC
 - إجمالي الفرص المتاحة: **344**
-- جديد في التشغيل ده: **3**
-- مصادر اتقرأت: 15/17 (فشل: Opportunity Desk - Grants, AfterSchoolAfrica)
+- جديد في التشغيل ده: **0**
+- مصادر اتقرأت: 14/17 (فشل: Opportunity Desk, Opportunity Desk - Grants, AfterSchoolAfrica)
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
-
-## جديد مناسب لك
-
-- [Open Call: Grant Assistance for Grass-roots Human Security Projects](https://www.fundsforngos.org/how-to-apply/open-call-grant-assistance-for-grass-roots-human-security-projects) — FundsforNGOs — منحة تمويل — أفريقيا
-
-## كل الجديد
-
-- [Open Call: Grant Assistance for Grass-roots Human Security Projects](https://www.fundsforngos.org/how-to-apply/open-call-grant-assistance-for-grass-roots-human-security-projects) — FundsforNGOs — منحة تمويل — أفريقيا (عالية)
-- [Call for Proposals: Advanced Computing Projects A0 and A1 (Portugal)](https://www.fundsforngos.org/how-to-apply/call-for-proposals-advanced-computing-projects-a0-and-a1-portugal) — FundsforNGOs — فرصة تمويل — عالمي (متوسطة)
-- [Open Call: Advanced Computing Projects Call A2 and A3 Fast Track (Portugal)](https://www.fundsforngos.org/how-to-apply/open-call-advanced-computing-projects-call-a2-and-a3-fast-track-portugal) — FundsforNGOs — فرصة تمويل — عالمي (منخفضة)
 
 ## أقرب مواعيد تقديم
 
