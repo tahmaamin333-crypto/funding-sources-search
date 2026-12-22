@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T23:00:33Z",
+ "updated_at": "2026-12-22T01:54:00Z",
  "count": 329,
  "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
@@ -806,11 +806,12 @@
    "priority": "منخفضة",
    "link_state": "شغال",
    "link_code": 200,
-   "verified_at": "2026-12-07",
+   "verified_at": "2026-12-22",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
    "escalatable": false,
-   "blocked_reason": "مقصورة على شرق أفريقيا (كينيا/أوغندا/تنزانيا/رواندا/إثيوبيا/بوروندي/جنوب السودان/الصومال) + لازم يكون بيدير مشروع أخضر — أمين في مصر ومن غير كيان"
+   "blocked_reason": "مقصورة على شرق أفريقيا (كينيا/أوغندا/تنزانيا/رواندا/إثيوبيا/بوروندي/جنوب السودان/الصومال) + لازم يكون بيدير مشروع أخضر — أمين في مصر ومن غير كيان",
+   "applicant_type": null
   },
   {
    "id": "2cffbd6216725626",
@@ -906,11 +907,12 @@
    "priority": "منخفضة",
    "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
    "link_code": 403,
-   "verified_at": "2026-12-07",
+   "verified_at": "2026-12-22",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
    "escalatable": false,
-   "blocked_reason": "مقصورة على الهند + سقف السن 20–30 سنة، وأمين 43"
+   "blocked_reason": "مقصورة على الهند + سقف السن 20–30 سنة، وأمين 43",
+   "applicant_type": null
   },
   {
    "id": "6fc12dde3c67e491",
@@ -1521,10 +1523,11 @@
    "priority": "منخفضة",
    "link_state": "شغال",
    "link_code": 200,
-   "verified_at": "2026-12-07",
+   "verified_at": "2026-12-22",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "applicant_type": "فرد"
   },
   {
    "id": "fc83051108345b59",
@@ -1691,10 +1694,11 @@
    "priority": "منخفضة",
    "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
    "link_code": 403,
-   "verified_at": "2026-12-07",
+   "verified_at": "2026-12-22",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "applicant_type": null
   },
   {
    "id": "befe143e7a9cc284",
@@ -1723,10 +1727,11 @@
    "priority": "منخفضة",
    "link_state": "شغال",
    "link_code": 200,
-   "verified_at": "2026-12-07",
+   "verified_at": "2026-12-22",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": true
+   "escalatable": true,
+   "applicant_type": null
   },
   {
    "id": "d252677ef4381f2c",
@@ -1755,11 +1760,12 @@
    "priority": "منخفضة",
    "link_state": "شغال",
    "link_code": 200,
-   "verified_at": "2026-12-07",
+   "verified_at": "2026-12-22",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
    "escalatable": false,
-   "duplicate_of": "befe143e7a9cc284"
+   "duplicate_of": "befe143e7a9cc284",
+   "applicant_type": null
   },
   {
    "id": "876299b4f35789ca",
@@ -2340,10 +2346,11 @@
    "priority": "متوسطة",
    "link_state": "شغال",
    "link_code": 200,
-   "verified_at": "2026-12-07",
+   "verified_at": "2026-12-22",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "applicant_type": null
   },
   {
    "id": "bf03feb53ed9da11",
@@ -2373,10 +2380,11 @@
    "priority": "متوسطة",
    "link_state": "شغال",
    "link_code": 200,
-   "verified_at": "2026-12-07",
+   "verified_at": "2026-12-22",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": true
+   "escalatable": true,
+   "applicant_type": null
   },
   {
    "id": "fda8c836d112e6bc",
@@ -2781,11 +2789,12 @@
    "priority": "منخفضة",
    "link_state": "شغال",
    "link_code": 200,
-   "verified_at": "2026-12-07",
+   "verified_at": "2026-12-22",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
    "escalatable": false,
-   "blocked_reason": "محتاجة كيان: باحثين موظفين في جامعة كامبريدج وجامعة أفريقية — في تاب «محتاجة كيان»"
+   "blocked_reason": "محتاجة كيان: باحثين موظفين في جامعة كامبريدج وجامعة أفريقية — في تاب «محتاجة كيان»",
+   "applicant_type": null
   },
   {
    "id": "e0dc67949c09eb35",
@@ -2814,10 +2823,11 @@
    "priority": "منخفضة",
    "link_state": "شغال",
    "link_code": 200,
-   "verified_at": "2026-12-07",
+   "verified_at": "2026-12-22",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": true
+   "escalatable": true,
+   "applicant_type": null
   },
   {
    "id": "376fe0f17a2f004c",
@@ -2846,10 +2856,11 @@
    "priority": "منخفضة",
    "link_state": "شغال",
    "link_code": 200,
-   "verified_at": "2026-12-07",
+   "verified_at": "2026-12-22",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": true
+   "escalatable": true,
+   "applicant_type": null
   },
   {
    "id": "794726eada9a76bd",
@@ -2879,10 +2890,11 @@
    "priority": "متوسطة",
    "link_state": "شغال",
    "link_code": 200,
-   "verified_at": "2026-12-07",
+   "verified_at": "2026-12-22",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "applicant_type": null
   },
   {
    "id": "1ae80e4d214c75da",
@@ -2912,10 +2924,11 @@
    "priority": "منخفضة",
    "link_state": "شغال",
    "link_code": 200,
-   "verified_at": "2026-12-07",
+   "verified_at": "2026-12-22",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "applicant_type": null
   },
   {
    "id": "6866e9dc419a3f99",
@@ -2945,10 +2958,11 @@
    "priority": "متوسطة",
    "link_state": "شغال",
    "link_code": 200,
-   "verified_at": "2026-12-07",
+   "verified_at": "2026-12-22",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": true
+   "escalatable": true,
+   "applicant_type": "فرد"
   },
   {
    "id": "d974950b82f69d30",
@@ -3084,10 +3098,11 @@
    "priority": "متوسطة",
    "link_state": "شغال",
    "link_code": 200,
-   "verified_at": "2026-12-07",
+   "verified_at": "2026-12-22",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": true
+   "escalatable": true,
+   "applicant_type": null
   },
   {
    "id": "ce77e224c8ad02f5",
@@ -3422,10 +3437,11 @@
    "priority": "منخفضة",
    "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
    "link_code": 403,
-   "verified_at": "2026-12-07",
+   "verified_at": "2026-12-22",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "applicant_type": null
   },
   {
    "id": "4ef7432dae80521f",
@@ -3455,10 +3471,11 @@
    "priority": "منخفضة",
    "link_state": "شغال",
    "link_code": 200,
-   "verified_at": "2026-12-07",
+   "verified_at": "2026-12-22",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "applicant_type": null
   },
   {
    "id": "eab80fc9167ecd1d",
@@ -3756,10 +3773,11 @@
    "priority": "منخفضة",
    "link_state": "شغال",
    "link_code": 200,
-   "verified_at": "2026-12-07",
+   "verified_at": "2026-12-22",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": true
+   "escalatable": true,
+   "applicant_type": null
   },
   {
    "id": "41da12a8c74ab4fb",
@@ -3788,10 +3806,11 @@
    "priority": "منخفضة",
    "link_state": "شغال",
    "link_code": 200,
-   "verified_at": "2026-12-07",
+   "verified_at": "2026-12-22",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "applicant_type": null
   },
   {
    "id": "c16709b4286dbbba",
@@ -4059,11 +4078,12 @@
    "priority": "منخفضة",
    "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
    "link_code": 403,
-   "verified_at": "2026-12-07",
+   "verified_at": "2026-12-22",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
    "escalatable": false,
-   "blocked_reason": "منح لفرق صحافة استقصائية عابرة للحدود في أوروبا — مجال إعلامي ومش فردي"
+   "blocked_reason": "منح لفرق صحافة استقصائية عابرة للحدود في أوروبا — مجال إعلامي ومش فردي",
+   "applicant_type": null
   },
   {
    "id": "54591704870c7b3c",
@@ -4126,11 +4146,12 @@
    "priority": "منخفضة",
    "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
    "link_code": 403,
-   "verified_at": "2026-12-07",
+   "verified_at": "2026-12-22",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
    "escalatable": false,
-   "blocked_reason": "محتاجة كيان: مؤسسات تعليم عالي وجهات تدريب معلمين فقط، مش أفراد"
+   "blocked_reason": "محتاجة كيان: مؤسسات تعليم عالي وجهات تدريب معلمين فقط، مش أفراد",
+   "applicant_type": null
   },
   {
    "id": "4b8d32552d2d4bac",
@@ -4297,10 +4318,11 @@
    "priority": "متوسطة",
    "link_state": "شغال",
    "link_code": 200,
-   "verified_at": "2026-12-07",
+   "verified_at": "2026-12-22",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": true
+   "escalatable": true,
+   "applicant_type": "فرد"
   },
   {
    "id": "7b10024213dabe2b",
@@ -4505,10 +4527,11 @@
    "priority": "منخفضة",
    "link_state": "شغال",
    "link_code": 200,
-   "verified_at": "2026-12-07",
+   "verified_at": "2026-12-22",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "applicant_type": null
   },
   {
    "id": "6a31b696f9b7fe6b",
@@ -4537,10 +4560,11 @@
    "priority": "منخفضة",
    "link_state": "شغال",
    "link_code": 200,
-   "verified_at": "2026-12-07",
+   "verified_at": "2026-12-22",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "applicant_type": null
   },
   {
    "id": "3c5a78ce0695a926",
@@ -4972,10 +4996,11 @@
    "priority": "متوسطة",
    "link_state": "شغال",
    "link_code": 200,
-   "verified_at": "2026-12-07",
+   "verified_at": "2026-12-22",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": true
+   "escalatable": true,
+   "applicant_type": null
   },
   {
    "id": "d3212e95afd920c0",
