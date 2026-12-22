@@ -19,7 +19,7 @@
   },
   {
    "name": "Opportunity Desk - Grants",
-   "url": "https://www.opportunitydesk.org/category/grants/feed/",
+   "url": "https://opportunitydesk.org/category/grants/feed/",
    "region": "global"
   },
   {
@@ -44,7 +44,7 @@
   },
   {
    "name": "AfterSchoolAfrica",
-   "url": "https://afterschoolafrica.com/feed/",
+   "url": "https://afterschoolafrica.com/feed/?post_type=post",
    "region": "africa"
   },
   {
