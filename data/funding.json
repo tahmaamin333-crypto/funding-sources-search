@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-23T10:39:02Z",
- "count": 448,
+ "updated_at": "2026-12-23T13:36:11Z",
+ "count": 450,
  "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
@@ -8915,6 +8915,75 @@
    "escalatable": false
   },
   {
+   "id": "3cfb33b7eed2c008",
+   "title": "Strengthening Comprehensive Sexuality Education in Panama",
+   "url": "https://www.fundsforngos.org/how-to-apply/strengthening-comprehensive-sexuality-education-in-panama",
+   "source": "FundsforNGOs",
+   "org": "FundsforNGOs",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-23",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "تعليم"
+   ],
+   "summary": "The United Nations Population Fund invites qualified organizations to propose initiatives that strengthen evidence-based, inclusive, and rights-based comprehensive sexuality education in Panama and across Latin America and the Caribbean. The call emphasizes institutional capacity, teacher development, ethical digital tools, research, advocacy, and stronger links between education and services addressing gender-based and sexual violence. Focus Areas… [Read More]... [Read More] The post Strengthening Comprehensive Sexuality Education in Panama first appeared on fundsforNGOs - Grants and Resources for Sustainability .",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-23",
+   "first_seen": "2026-12-23 13:36",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+  },
+  {
+   "id": "0c719905ba1fc78b",
+   "title": "Call for Expressions of Interest for UNFPA Panama Implementing Partners",
+   "url": "https://www.fundsforngos.org/how-to-apply/call-for-expressions-of-interest-for-unfpa-panama-implementing-partners",
+   "source": "FundsforNGOs",
+   "org": "FundsforNGOs",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-23",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تعليم"
+   ],
+   "summary": "The United Nations Population Fund invites qualified organizations to express interest in joining its pool of potential implementing partners for the Panama Country Programme 2026–2030. Selected organizations may contribute expertise in sexual and reproductive health, maternal health, comprehensive sexuality education, gender-based violence prevention, demographic research, data analysis, institutional capacity development, and evidence-based public policy. Focus… [Read More]... [Read More] The post Call for Expressions of Interest for UNFPA Panama Implementing Partners first appeared on fundsforNGOs - Grants and Resources for Sustainability .",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-23",
+   "first_seen": "2026-12-23 13:36",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+  },
+  {
    "id": "f365d57e29362e62",
    "title": "Strengthening Comprehensive Sexuality Education in Panama",
    "url": "https://www2.fundsforngos.org/fellowships/strengthening-comprehensive-sexuality-education-in-panama",
@@ -8945,9 +9014,10 @@
    "link_code": 403,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 10:39",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
-   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "duplicate_of": "3cfb33b7eed2c008"
   },
   {
    "id": "1e08bc238466a1c6",
@@ -8979,9 +9049,10 @@
    "link_code": 403,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 10:39",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
-   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "duplicate_of": "0c719905ba1fc78b"
   },
   {
    "id": "20d6b98608ed5205",
@@ -9013,7 +9084,7 @@
    "link_code": 403,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 10:39",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },

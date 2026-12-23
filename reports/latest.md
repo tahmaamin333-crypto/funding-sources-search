@@ -1,16 +1,15 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-23 10:39 UTC
-- إجمالي الفرص المتاحة: **448**
-- جديد في التشغيل ده: **3**
+- الوقت: 2026-12-23 13:36 UTC
+- إجمالي الفرص المتاحة: **450**
+- جديد في التشغيل ده: **2**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
 ## كل الجديد
 
-- [Strengthening Comprehensive Sexuality Education in Panama](https://www2.fundsforngos.org/fellowships/strengthening-comprehensive-sexuality-education-in-panama) — FundsforNGOs (2) — فرصة تمويل — عالمي (متوسطة)
-- [Call for Expressions of Interest for UNFPA Panama Implementing Partners](https://www2.fundsforngos.org/fellowships/call-for-expressions-of-interest-for-unfpa-panama-implementing-partners) — FundsforNGOs (2) — فرصة تمويل — عالمي (منخفضة)
-- [CFAs: Afro-descendant Youth Sexual and Reproductive Rights and Gender-Based Violence Prevention (Panama)](https://www2.fundsforngos.org/fellowships/cfas-afro-descendant-youth-sexual-and-reproductive-rights-and-gender-based-violence-prevention-panama) — FundsforNGOs (2) — فرصة تمويل — عالمي (منخفضة)
+- [Strengthening Comprehensive Sexuality Education in Panama](https://www.fundsforngos.org/how-to-apply/strengthening-comprehensive-sexuality-education-in-panama) — FundsforNGOs — فرصة تمويل — عالمي (متوسطة)
+- [Call for Expressions of Interest for UNFPA Panama Implementing Partners](https://www.fundsforngos.org/how-to-apply/call-for-expressions-of-interest-for-unfpa-panama-implementing-partners) — FundsforNGOs — فرصة تمويل — عالمي (منخفضة)
 
 ## أقرب مواعيد تقديم
 
