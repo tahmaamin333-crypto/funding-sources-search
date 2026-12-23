@@ -1,15 +1,10 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-23 13:36 UTC
+- الوقت: 2026-12-23 16:27 UTC
 - إجمالي الفرص المتاحة: **450**
-- جديد في التشغيل ده: **2**
-- مصادر اتقرأت: 17/17
+- جديد في التشغيل ده: **0**
+- مصادر اتقرأت: 14/17 (فشل: FundsforNGOs, FundsforNGOs (2), AfriLabs)
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
-
-## كل الجديد
-
-- [Strengthening Comprehensive Sexuality Education in Panama](https://www.fundsforngos.org/how-to-apply/strengthening-comprehensive-sexuality-education-in-panama) — FundsforNGOs — فرصة تمويل — عالمي (متوسطة)
-- [Call for Expressions of Interest for UNFPA Panama Implementing Partners](https://www.fundsforngos.org/how-to-apply/call-for-expressions-of-interest-for-unfpa-panama-implementing-partners) — FundsforNGOs — فرصة تمويل — عالمي (منخفضة)
 
 ## أقرب مواعيد تقديم
 

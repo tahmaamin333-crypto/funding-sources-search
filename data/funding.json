@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T13:36:11Z",
+ "updated_at": "2026-12-23T16:27:51Z",
  "count": 450,
  "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
@@ -8945,7 +8945,7 @@
    "link_code": 403,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 13:36",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -8979,7 +8979,7 @@
    "link_code": 403,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 13:36",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
