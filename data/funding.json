@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-23T07:46:06Z",
- "count": 445,
- "new_count": 2,
+ "updated_at": "2026-12-23T10:39:02Z",
+ "count": 448,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -2478,7 +2478,7 @@
    "link_code": 403,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 07:46",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -4678,7 +4678,7 @@
    "link_code": 403,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 07:46",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -4780,7 +4780,7 @@
    "link_code": 403,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 07:46",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -6981,7 +6981,7 @@
    "link_code": 403,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 07:46",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -7081,7 +7081,7 @@
    "link_code": 403,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 07:46",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -8311,7 +8311,7 @@
    "link_code": 403,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 07:46",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -8915,6 +8915,109 @@
    "escalatable": false
   },
   {
+   "id": "f365d57e29362e62",
+   "title": "Strengthening Comprehensive Sexuality Education in Panama",
+   "url": "https://www2.fundsforngos.org/fellowships/strengthening-comprehensive-sexuality-education-in-panama",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-23",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "تعليم"
+   ],
+   "summary": "The United Nations Population Fund invites qualified organizations to propose initiatives that strengthen evidence-based, inclusive, and rights-based comprehensive sexuality education in Panama and across Latin America and the Caribbean. The call emphasizes institutional capacity, teacher development, ethical digital tools, research, advocacy, and stronger links between education and services addressing gender-based and sexual violence. Focus Areas... [Read More] The post Strengthening Comprehensive Sexuality Education in Panama first appeared on fundsforNGOs .",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-23",
+   "first_seen": "2026-12-23 10:39",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+  },
+  {
+   "id": "1e08bc238466a1c6",
+   "title": "Call for Expressions of Interest for UNFPA Panama Implementing Partners",
+   "url": "https://www2.fundsforngos.org/fellowships/call-for-expressions-of-interest-for-unfpa-panama-implementing-partners",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-23",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تعليم"
+   ],
+   "summary": "The United Nations Population Fund invites qualified organizations to express interest in joining its pool of potential implementing partners for the Panama Country Programme 2026–2030. Selected organizations may contribute expertise in sexual and reproductive health, maternal health, comprehensive sexuality education, gender-based violence prevention, demographic research, data analysis, institutional capacity development, and evidence-based public policy. Focus... [Read More] The post Call for Expressions of Interest for UNFPA Panama Implementing Partners first appeared on fundsforNGOs .",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-23",
+   "first_seen": "2026-12-23 10:39",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+  },
+  {
+   "id": "20d6b98608ed5205",
+   "title": "CFAs: Afro-descendant Youth Sexual and Reproductive Rights and Gender-Based Violence Prevention (Panama)",
+   "url": "https://www2.fundsforngos.org/fellowships/cfas-afro-descendant-youth-sexual-and-reproductive-rights-and-gender-based-violence-prevention-panama",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-23",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تعليم"
+   ],
+   "summary": "The United Nations Population Fund (UNFPA) invites qualified organizations and consortia to strengthen Afro-descendant youth leadership, sexual and reproductive rights, bodily autonomy, and gender-based violence prevention across Latin America and the Caribbean. The selected implementing partner will produce intersectional evidence, establish a regional training programme and youth network, and support policy advocacy from February 1,... [Read More] The post CFAs: Afro-descendant Youth Sexual and Reproductive Rights and Gender-Based Violence Prevention (Panama) first appeared on fundsforNGOs .",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-23",
+   "first_seen": "2026-12-23 10:39",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+  },
+  {
    "id": "6f21efb4424a2bec",
    "title": "CFPs: Selection of a Firm/Organization to Provide a Digital Business Solution to SMEs (Ghana)",
    "url": "https://www2.fundsforngos.org/accounts-and-finance/cfps-selection-of-a-firm-organization-to-provide-a-digital-business-solution-to-smes-ghana",
@@ -8944,7 +9047,7 @@
    "link_code": 403,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 07:46",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -8978,7 +9081,7 @@
    "link_code": 403,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 07:46",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -9014,7 +9117,7 @@
    "link_code": 403,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 07:46",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -9050,7 +9153,7 @@
    "link_code": 403,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 07:46",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -9086,7 +9189,7 @@
    "link_code": 403,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 07:46",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -9122,7 +9225,7 @@
    "link_code": 403,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 07:46",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -9156,7 +9259,7 @@
    "link_code": 403,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 07:46",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -9191,7 +9294,7 @@
    "link_code": 403,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 07:46",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -9225,7 +9328,7 @@
    "link_code": 403,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 07:46",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },

@@ -1,37 +1,16 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-23 07:46 UTC
-- إجمالي الفرص المتاحة: **445**
-- جديد في التشغيل ده: **15**
+- الوقت: 2026-12-23 10:39 UTC
+- إجمالي الفرص المتاحة: **448**
+- جديد في التشغيل ده: **3**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
-## جديد مناسب لك
-
-- [Apply for DELTAS Africa Platform: Track A – Climate and Health](https://www2.fundsforngos.org/fellowships/apply-for-deltas-africa-platform-track-a-climate-and-health) — FundsforNGOs (2) — فرصة تمويل — أفريقيا — آخر موعد: 2027-02-19
-- [DELTAS Africa Platform Track E Cardiometabolic Disease Implementation Research](https://www2.fundsforngos.org/fellowships/deltas-africa-platform-track-e-cardiometabolic-disease-implementation-research) — FundsforNGOs (2) — فرصة تمويل — أفريقيا
-- [DELTAS Africa Platform Track D AI and Data-Driven Discovery Research](https://www2.fundsforngos.org/fellowships/deltas-africa-platform-track-d-ai-and-data-driven-discovery-research) — FundsforNGOs (2) — فرصة تمويل — أفريقيا
-- [DELTAS Africa Platform: Infectious Disease Clinical Research](https://www2.fundsforngos.org/fellowships/deltas-africa-platform-infectious-disease-clinical-research) — FundsforNGOs (2) — فرصة تمويل — أفريقيا
-- [DELTAS Africa Platform Track B Mental Health Research](https://www2.fundsforngos.org/fellowships/deltas-africa-platform-track-b-mental-health-research) — FundsforNGOs (2) — فرصة تمويل — أفريقيا
-- [Call for EOIs: Nawena Community-Led HIV Advocacy Grants](https://www2.fundsforngos.org/fellowships/call-for-eois-nawena-community-led-hiv-advocacy-grants) — FundsforNGOs (2) — منحة تمويل — أفريقيا
-
 ## كل الجديد
 
-- [Apply for DELTAS Africa Platform: Track A – Climate and Health](https://www2.fundsforngos.org/fellowships/apply-for-deltas-africa-platform-track-a-climate-and-health) — FundsforNGOs (2) — فرصة تمويل — أفريقيا (عالية) — آخر موعد: 2027-02-19
-- [DELTAS Africa Platform Track E Cardiometabolic Disease Implementation Research](https://www2.fundsforngos.org/fellowships/deltas-africa-platform-track-e-cardiometabolic-disease-implementation-research) — FundsforNGOs (2) — فرصة تمويل — أفريقيا (عالية)
-- [DELTAS Africa Platform Track D AI and Data-Driven Discovery Research](https://www2.fundsforngos.org/fellowships/deltas-africa-platform-track-d-ai-and-data-driven-discovery-research) — FundsforNGOs (2) — فرصة تمويل — أفريقيا (عالية)
-- [DELTAS Africa Platform: Infectious Disease Clinical Research](https://www2.fundsforngos.org/fellowships/deltas-africa-platform-infectious-disease-clinical-research) — FundsforNGOs (2) — فرصة تمويل — أفريقيا (عالية)
-- [DELTAS Africa Platform Track B Mental Health Research](https://www2.fundsforngos.org/fellowships/deltas-africa-platform-track-b-mental-health-research) — FundsforNGOs (2) — فرصة تمويل — أفريقيا (عالية)
-- [Call for EOIs: Nawena Community-Led HIV Advocacy Grants](https://www2.fundsforngos.org/fellowships/call-for-eois-nawena-community-led-hiv-advocacy-grants) — FundsforNGOs (2) — منحة تمويل — أفريقيا (عالية)
-- [Call for Proposals: Women in STEM Grants](https://www2.fundsforngos.org/fellowships/call-for-proposals-women-in-stem-grants) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة) — آخر موعد: 2027-01-17
-- [Call for Proposals: Digital Spark 2.0 Strategic Growth Small Grants](https://www2.fundsforngos.org/cat/call-for-proposals-digital-spark-2-0-strategic-growth-small-grants) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة) — آخر موعد: 2027-01-18
-- [CFAs: Commercialising Knowledge Assets Fund – CKAF Spring (United Kingdom)](https://www2.fundsforngos.org/hiv-and-aids/cfas-commercialising-knowledge-assets-fund-ckaf-spring-united-kingdom) — FundsforNGOs (2) — منحة تمويل — دولة: بريطانيا (منخفضة) — آخر موعد: 2027-04-27
-- [CFPs: Selection of a Firm/Organization to Provide a Digital Business Solution to SMEs (Ghana)](https://www2.fundsforngos.org/accounts-and-finance/cfps-selection-of-a-firm-organization-to-provide-a-digital-business-solution-to-smes-ghana) — FundsforNGOs (2) — فرصة تمويل — دولة: غانا (منخفضة)
-- [Applications Open: UNFPA Tunisia 11th Country Programme NGO/CSO Partnership Call](https://www2.fundsforngos.org/fellowships/applications-open-unfpa-tunisia-11th-country-programme-ngo-cso-partnership-call) — FundsforNGOs (2) — برنامج تدريب — عالمي (منخفضة)
-- [Call for Applications: Festival Arts Grants 2027 (Ireland)](https://www2.fundsforngos.org/cat/call-for-applications-festival-arts-grants-2027-ireland) — FundsforNGOs (2) — منحة تمويل — دولة: أيرلندا (منخفضة)
-- [50+ Grant Opportunities from UNICEF, UNESCO, UNDP & Other UN Agencies](https://www2.fundsforngos.org/listing/50-grant-opportunities-from-unicef-unesco-undp-other-un-agencies) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة) — آخر موعد: 2027-01-04
-- [CFAs: Citizen Education and Rights Guarantee for Homeless People Affected by Maceió’s Socio-Environmental Disaster (Brazil)](https://www2.fundsforngos.org/fellowships/cfas-citizen-education-and-rights-guarantee-for-homeless-people-affected-by-maceios-socio-environmental-disaster-brazil) — FundsforNGOs (2) — فرصة تمويل — دولة: البرازيل (منخفضة) — آخر موعد: 2027-02-21
-- [Call for Applications: Mary Jaharis Center Dissertation Grants](https://www2.fundsforngos.org/fellowships/call-for-applications-mary-jaharis-center-dissertation-grants) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
+- [Strengthening Comprehensive Sexuality Education in Panama](https://www2.fundsforngos.org/fellowships/strengthening-comprehensive-sexuality-education-in-panama) — FundsforNGOs (2) — فرصة تمويل — عالمي (متوسطة)
+- [Call for Expressions of Interest for UNFPA Panama Implementing Partners](https://www2.fundsforngos.org/fellowships/call-for-expressions-of-interest-for-unfpa-panama-implementing-partners) — FundsforNGOs (2) — فرصة تمويل — عالمي (منخفضة)
+- [CFAs: Afro-descendant Youth Sexual and Reproductive Rights and Gender-Based Violence Prevention (Panama)](https://www2.fundsforngos.org/fellowships/cfas-afro-descendant-youth-sexual-and-reproductive-rights-and-gender-based-violence-prevention-panama) — FundsforNGOs (2) — فرصة تمويل — عالمي (منخفضة)
 
 ## أقرب مواعيد تقديم
 
