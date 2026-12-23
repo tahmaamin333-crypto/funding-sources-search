@@ -464,7 +464,7 @@ def parse_devpost(body):
 def collect(sources):
     items, report = [], []
     for src in sources.get("feeds", []):
-        status, ctype, body = fetch(src["url"])
+        status, ctype, body = fetch(src["url"], timeout=src.get("timeout", 25), attempts=src.get("attempts", 2))
         n = 0
         if status == 200 and body:
             try:
