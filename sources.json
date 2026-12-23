@@ -14,8 +14,10 @@
   },
   {
    "name": "Opportunity Desk",
-   "url": "https://opportunitydesk.org/feed/",
-   "region": "global"
+   "url": "https://opportunitydesk.org/category/fellowships/feed/",
+   "region": "global",
+   "timeout": 45,
+   "attempts": 3
   },
   {
    "name": "Opportunity Desk - Grants",
