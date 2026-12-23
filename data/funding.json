@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-23T04:52:55Z",
- "count": 430,
- "new_count": 5,
+ "updated_at": "2026-12-23T07:46:06Z",
+ "count": 445,
+ "new_count": 2,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -36,7 +36,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -71,7 +71,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -106,7 +106,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -141,7 +141,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -176,7 +176,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -212,7 +212,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -247,7 +247,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -282,7 +282,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -317,7 +317,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -352,7 +352,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -387,7 +387,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -490,7 +490,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -591,7 +591,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -626,7 +626,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -696,7 +696,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -801,7 +801,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -940,7 +940,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -1141,7 +1141,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -1278,7 +1278,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -1618,7 +1618,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -1963,7 +1963,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -1998,7 +1998,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -2447,6 +2447,39 @@
    "first_seen": "2026-12-10 15:51",
    "is_new": false,
    "escalatable": true
+  },
+  {
+   "id": "90b5d03330b900ab",
+   "title": "50+ Grant Opportunities from UNICEF, UNESCO, UNDP & Other UN Agencies",
+   "url": "https://www2.fundsforngos.org/listing/50-grant-opportunities-from-unicef-unesco-undp-other-un-agencies",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-23",
+   "deadline": "2027-01-04",
+   "tags": [
+    "تمويل",
+    "تعليم"
+   ],
+   "summary": "[December 2026] Access 50+ grant opportunities from leading UN agencies, including UNICEF, UNESCO and UNDP. Explore funding calls across education, climate action, healthcare, humanitarian support and sustainable development. Identify relevant opportunities for your organisation and check which funding programmes align with your mission and project goals. UNDP Underground Utilities Mapping Challenge Deadline: 4 January 2027... [Read More] The post 50+ Grant Opportunities from UNICEF, UNESCO, UNDP & Other UN Agencies first appeared on fundsforNGOs .",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-23",
+   "first_seen": "2026-12-23 07:46",
+   "is_new": true,
+   "escalatable": false
   },
   {
    "id": "8889479545a8fe1f",
@@ -3168,7 +3201,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -3892,7 +3925,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -3927,7 +3960,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -4616,6 +4649,39 @@
    "blocked_reason": "محتاجة كيان: منح بحثية للجامعات ومنظومات التعليم العالي — اتنقلت لتاب «محتاجة كيان»"
   },
   {
+   "id": "0c8f950490598561",
+   "title": "Call for Proposals: Women in STEM Grants",
+   "url": "https://www2.fundsforngos.org/fellowships/call-for-proposals-women-in-stem-grants",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-23",
+   "deadline": "2027-01-17",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "The United Nations Development Programme (UNDP) is inviting proposals for Women in STEM grants to support organizations advancing women's participation in Science, Technology, Engineering, and Mathematics (STEM) across the Western Balkans. This initiative, part of the EU-funded Regional Programme \"EU4 Gender Equality: Women’s Economic Empowerment and Ending Violence against Women,\" aims to provide mentorship and raise awareness for women in STEM. The application deadline is 17 January 2027, 17:00 CET. The post Call for Proposals: Women in STEM Grants first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-23",
+   "first_seen": "2026-12-23 07:46",
+   "is_new": true,
+   "escalatable": true
+  },
+  {
    "id": "f937d3c88a96904b",
    "title": "Food Transitions 2050 PhD Scholarships 2027 in New Zealand (Lincoln University & University of Canterbury — $33,303 NZD/Yr Stipend + Fees)",
    "url": "https://www.afterschoolafrica.com/124531/food-transitions-2050-phd-scholarships",
@@ -4683,6 +4749,39 @@
    "is_new": false,
    "escalatable": false,
    "blocked_reason": "محتاجة كيان: لازم تكون قائد منظمة غير ربحية أو شركة ناشئة في مراحلها المبكرة — أمين مفيش عنده كيان مسجل. الموعد 17 يناير 2027"
+  },
+  {
+   "id": "fdfdf2551161a75e",
+   "title": "Call for Proposals: Digital Spark 2.0 Strategic Growth Small Grants",
+   "url": "https://www2.fundsforngos.org/cat/call-for-proposals-digital-spark-2-0-strategic-growth-small-grants",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-23",
+   "deadline": "2027-01-18",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "The Metamorphosis Foundation, in collaboration with CIVICUS, invites applications for the Digital Spark 2.0 (2027) Grants under the Regional Support Mechanism (RSM EECA) Project. These grants aim to support civil society organizations (CSOs) in Eastern Europe and Central Asia to foster digital democracy initiatives. The application deadline is 18 January 2027, at 15:00 CET. The post Call for Proposals: Digital Spark 2.0 Strategic Growth Small Grants first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-23",
+   "first_seen": "2026-12-23 07:46",
+   "is_new": true,
+   "escalatable": false
   },
   {
    "id": "2444ec640a43ecc7",
@@ -5130,7 +5229,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -5265,7 +5364,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -5814,7 +5913,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -5849,7 +5948,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -6400,7 +6499,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -6851,6 +6950,41 @@
    "blocked_reason": "محتاجة كيان: مزاد Innovation Fund لإنتاج الهيدروجين — المتقدمون لازم كيانات قانونية (شركات كبيرة/متوسطة/صغيرة)، مش أفراد. الموعد 18 فبراير 2027 17:00 CET"
   },
   {
+   "id": "82d0a24457f16d84",
+   "title": "Apply for DELTAS Africa Platform: Track A – Climate and Health",
+   "url": "https://www2.fundsforngos.org/fellowships/apply-for-deltas-africa-platform-track-a-climate-and-health",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-23",
+   "deadline": "2027-02-19",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "The Science for Africa Foundation (SFA Foundation), with support from Wellcome and the Novo Nordisk Foundation, invites African research institutions to apply for funding under the DELTAS Africa Platform. This opportunity aims to establish new research consortia to enhance African-led research, strengthen institutional capacities, and translate findings into impactful health solutions. The deadline for Expression of Interest submissions is 19 February 2027. The post Apply for DELTAS Africa Platform: Track A – Climate and Health first appeared on fundsforNGOs .",
+   "score": 7,
+   "priority": "متوسطة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-23",
+   "first_seen": "2026-12-23 07:46",
+   "is_new": true,
+   "escalatable": true
+  },
+  {
    "id": "71f90ab297197061",
    "title": "Open Call for Thyssen KWI Fellowship Program",
    "url": "https://www2.fundsforngos.org/fellowships/open-call-for-thyssen-kwi-fellowship-program",
@@ -6915,6 +7049,39 @@
    "verified_at": "2026-12-16",
    "first_seen": "2026-12-16 07:20",
    "is_new": false,
+   "escalatable": false
+  },
+  {
+   "id": "315b5d2641662804",
+   "title": "CFAs: Citizen Education and Rights Guarantee for Homeless People Affected by Maceió’s Socio-Environmental Disaster (Brazil)",
+   "url": "https://www2.fundsforngos.org/fellowships/cfas-citizen-education-and-rights-guarantee-for-homeless-people-affected-by-maceios-socio-environmental-disaster-brazil",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دولة: البرازيل",
+   "applicant_type": "فرد",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-23",
+   "deadline": "2027-02-21",
+   "tags": [
+    "تمويل",
+    "تعليم"
+   ],
+   "summary": "The United Nations Office for Project Services (UNOPS) invites proposals for its grant focused on citizen education and rights assurance for homeless individuals affected by the socioenvironmental disaster in Maceió, Brazil. This opportunity aims to support projects that promote human rights education and community empowerment. The submission deadline is 21 February 2027. The post CFAs: Citizen Education and Rights Guarantee for Homeless People Affected by Maceió’s Socio-Environmental Disaster (Brazil) first appeared on fundsforNGOs .",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-23",
+   "first_seen": "2026-12-23 07:46",
+   "is_new": true,
    "escalatable": false
   },
   {
@@ -7048,7 +7215,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -7083,7 +7250,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -8115,6 +8282,39 @@
    "blocked_reason": "محتاجة كيان: Innovation Fund 2026 Net Zero Technologies — كيانات قانونية بمشاريع إزالة كربون، مش أفراد"
   },
   {
+   "id": "2a8b9da03cd3bbfe",
+   "title": "CFAs: Commercialising Knowledge Assets Fund – CKAF Spring (United Kingdom)",
+   "url": "https://www2.fundsforngos.org/hiv-and-aids/cfas-commercialising-knowledge-assets-fund-ckaf-spring-united-kingdom",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دولة: بريطانيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-23",
+   "deadline": "2027-04-27",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "The Commercialising Knowledge Assets Fund (CKAF) Spring 2027, administered by Innovate UK on behalf of the Government Office for Technology Transfer (GOTT), offers UK government research organisations grants ranging from £50,000 to £250,000. This funding supports the commercialisation of identified public sector knowledge assets. The competition opens on 18 December 2026 and closes on 27 April 2027 at 11:00 AM UK time. The post CFAs: Commercialising Knowledge Assets Fund – CKAF Spring (United Kingdom) first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-23",
+   "first_seen": "2026-12-23 07:46",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
    "id": "8e99be257f685444",
    "title": "Nanjing University of Aeronautics and Astronautics (NUAA) International Scholarships in China",
    "url": "https://www.afterschoolafrica.com/123914/nuaa-international-scholarships",
@@ -8147,7 +8347,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -8609,7 +8809,7 @@
    "link_code": 403,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -8715,6 +8915,321 @@
    "escalatable": false
   },
   {
+   "id": "6f21efb4424a2bec",
+   "title": "CFPs: Selection of a Firm/Organization to Provide a Digital Business Solution to SMEs (Ghana)",
+   "url": "https://www2.fundsforngos.org/accounts-and-finance/cfps-selection-of-a-firm-organization-to-provide-a-digital-business-solution-to-smes-ghana",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دولة: غانا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-23",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "The United Nations Capital Development Fund (UNCDF), through the UNDP procurement system, invites qualified firms and organizations to provide a digital business solution that helps Ghanaian small and medium-sized enterprises create reliable business records and improve their access to regulated financial services. Proposals must be submitted through the UNDP Quantum supplier portal by December 29,... [Read More] The post CFPs: Selection of a Firm/Organization to Provide a Digital Business Solution to SMEs (Ghana) first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-23",
+   "first_seen": "2026-12-23 07:46",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+  },
+  {
+   "id": "939e52ee7ee863a0",
+   "title": "Applications Open: UNFPA Tunisia 11th Country Programme NGO/CSO Partnership Call",
+   "url": "https://www2.fundsforngos.org/fellowships/applications-open-unfpa-tunisia-11th-country-programme-ngo-cso-partnership-call",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "برنامج تدريب",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-23",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا"
+   ],
+   "summary": "The United Nations Population Fund is inviting eligible national and international NGOs and civil society organisations to submit partnership proposals supporting sexual and reproductive health, gender equality, demographic resilience and the rights of women, young people and vulnerable populations in Tunisia. Focus Areas and Objectives The call focuses on demographic data, rights-based public policy, sexual... [Read More] The post Applications Open: UNFPA Tunisia 11th Country Programme NGO/CSO Partnership Call first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-23",
+   "first_seen": "2026-12-23 07:46",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+  },
+  {
+   "id": "a2b03a9022500854",
+   "title": "DELTAS Africa Platform Track E Cardiometabolic Disease Implementation Research",
+   "url": "https://www2.fundsforngos.org/fellowships/deltas-africa-platform-track-e-cardiometabolic-disease-implementation-research",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-23",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "The Science for Africa Foundation is accepting applications for Track E – Cardiometabolic Disease Implementation Research, offering grants of up to US$4.35 million to African-led consortia improving the prevention and management of diabetes, hypertension and cardiovascular disease through routine healthcare services. Focus Areas and Objectives Track E focuses on implementation research, primary healthcare, cardiometabolic disease... [Read More] The post DELTAS Africa Platform Track E Cardiometabolic Disease Implementation Research first appeared on fundsforNGOs .",
+   "score": 7,
+   "priority": "متوسطة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-23",
+   "first_seen": "2026-12-23 07:46",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+  },
+  {
+   "id": "dad50aa8d7542662",
+   "title": "DELTAS Africa Platform Track D AI and Data-Driven Discovery Research",
+   "url": "https://www2.fundsforngos.org/fellowships/deltas-africa-platform-track-d-ai-and-data-driven-discovery-research",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-23",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "The Science for Africa Foundation is accepting applications for Track D – AI and Data-Driven Discovery Research under the DELTAS Africa Platform, offering grants of up to US$6 million to African-led consortia advancing knowledge of human biology, population health and disease. Focus Areas and Objectives Track D focuses on artificial intelligence, data science, bioinformatics, omics,... [Read More] The post DELTAS Africa Platform Track D AI and Data-Driven Discovery Research first appeared on fundsforNGOs .",
+   "score": 7,
+   "priority": "متوسطة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-23",
+   "first_seen": "2026-12-23 07:46",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+  },
+  {
+   "id": "f71790fb708b6a6d",
+   "title": "DELTAS Africa Platform: Infectious Disease Clinical Research",
+   "url": "https://www2.fundsforngos.org/fellowships/deltas-africa-platform-infectious-disease-clinical-research",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-23",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "The Science for Africa Foundation is accepting applications for Track C – Infectious Disease Clinical Research under the DELTAS Africa Platform, offering grants of up to US$6 million to African-led consortia generating clinical evidence on priority infectious diseases. Focus Areas and Objectives Track C supports clinical research on the effective use of interventions for mycobacterial,... [Read More] The post DELTAS Africa Platform: Infectious Disease Clinical Research first appeared on fundsforNGOs .",
+   "score": 7,
+   "priority": "متوسطة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-23",
+   "first_seen": "2026-12-23 07:46",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+  },
+  {
+   "id": "15e5d7cb5716508d",
+   "title": "DELTAS Africa Platform Track B Mental Health Research",
+   "url": "https://www2.fundsforngos.org/fellowships/deltas-africa-platform-track-b-mental-health-research",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-23",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "The Science for Africa Foundation is accepting applications for Track B – Mental Health Research under the DELTAS Africa Platform, offering grants of up to US$6 million to African-led consortia researching depression, anxiety disorders and psychosis. Focus Areas and Objectives Track B supports research on mental health interventions, clinical trials, causes and risk factors, models... [Read More] The post DELTAS Africa Platform Track B Mental Health Research first appeared on fundsforNGOs .",
+   "score": 7,
+   "priority": "متوسطة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-23",
+   "first_seen": "2026-12-23 07:46",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+  },
+  {
+   "id": "aee82481b5fd488f",
+   "title": "Call for Applications: Mary Jaharis Center Dissertation Grants",
+   "url": "https://www2.fundsforngos.org/fellowships/call-for-applications-mary-jaharis-center-dissertation-grants",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-23",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تعليم"
+   ],
+   "summary": "The Mary Jaharis Center for Byzantine Art and Culture is accepting applications for its 2027–2028 Dissertation Grants, offering up to four awards of US$4,000 each to advanced graduate students completing PhD dissertations in Byzantine studies. Focus Areas and Objectives The programme supports doctoral research focused on any aspect of Byzantine art, history, archaeology, literature, religion,... [Read More] The post Call for Applications: Mary Jaharis Center Dissertation Grants first appeared on fundsforNGOs .",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-23",
+   "first_seen": "2026-12-23 07:46",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+  },
+  {
+   "id": "138e4a59cef9eac2",
+   "title": "Call for EOIs: Nawena Community-Led HIV Advocacy Grants",
+   "url": "https://www2.fundsforngos.org/fellowships/call-for-eois-nawena-community-led-hiv-advocacy-grants",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-23",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Aidsfonds, in collaboration with several partners, invites community-led networks and organizations in Southern Africa to apply for the Nawena funding program. This initiative supports advocacy and policy influence to improve access to HIV services. Applications must be submitted by 6 January 2027. The post Call for EOIs: Nawena Community-Led HIV Advocacy Grants first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-23",
+   "first_seen": "2026-12-23 07:46",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+  },
+  {
+   "id": "30b1aabd954854af",
+   "title": "Call for Applications: Festival Arts Grants 2027 (Ireland)",
+   "url": "https://www2.fundsforngos.org/cat/call-for-applications-festival-arts-grants-2027-ireland",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دولة: أيرلندا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-23",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "The Offaly County Council is offering the Festival Arts Grants 2027 to organizations promoting festivals or events with a clear artistic purpose within Offaly. This grant aims to enhance the county's cultural tourism potential by supporting high-quality arts programming. Applications are now open and will close on 25 January 2027 at 5:00 PM. The post Call for Applications: Festival Arts Grants 2027 (Ireland) first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-23",
+   "first_seen": "2026-12-23 07:46",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+  },
+  {
    "id": "e92b900f6b237787",
    "title": "CFAs: AWF-Wall Leadership & Management Fellowship for Conservation Professionals",
    "url": "https://www2.fundsforngos.org/fellowships/cfas-awf-wall-leadership-management-fellowship-for-conservation-professionals",
@@ -8744,7 +9259,7 @@
    "link_code": 403,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -8782,7 +9297,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -8818,7 +9333,7 @@
    "link_code": 200,
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -14787,5 +15302,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 36
+ "escalatable_count": 38
 }
