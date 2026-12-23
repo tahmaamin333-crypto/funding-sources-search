@@ -1,39 +1,88 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-23 04:46 UTC
-- إجمالي الفرص المتاحة: **393**
-- جديد في التشغيل ده: **7**
-- مصادر اتقرأت: 16/17 (فشل: Opportunity Desk)
+- الوقت: 2026-12-23 04:52 UTC
+- إجمالي الفرص المتاحة: **430**
+- جديد في التشغيل ده: **37**
+- مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
 ## جديد مناسب لك
 
-- [Applications Open: AWF-Wall Policy Fellowship for Environmental Governance (Africa)](https://www2.fundsforngos.org/fellowships/applications-open-awf-wall-policy-fellowship-for-environmental-governance-africa) — FundsforNGOs (2) — زمالة — أفريقيا
+- [Africa–EU Space Partnership Programme (AESPP) Training 2027 for African Startups and SMEs (€20,000 Funding)](https://www.afterschoolafrica.com/123891/africa-eu-space-partnership-programme-aespp-training) — AfterSchoolAfrica — منحة تمويل — أفريقيا — آخر موعد: 2026-11-30
+- [RSF Berlin Fellowship (RSF) Invites Journalists from All Countries to Germany](https://www.afterschoolafrica.com/90837/call-for-applications-2025-berlin-fellowship-program-empowering-journalists-in-the-digital-field) — AfterSchoolAfrica — زمالة — أفريقيا — آخر موعد: 2026-12-15
+- [BusinessDay Young Economists Writing Challenge 2027 Undergraduate Essay Competition & Paid Internship/Cash Prize](https://www.afterschoolafrica.com/89947/businessday-young-economists-writing-challenge) — AfterSchoolAfrica — جائزة — أفريقيا — آخر موعد: 2026-11-27
+- [NCDF Group Graduate Internship Programme 2026 (Lagos, Nigeria)](https://www.afterschoolafrica.com/123916/ncdf-group-graduate-internship-programme) — AfterSchoolAfrica — برنامج تدريب — أفريقيا — آخر موعد: 2026-11-28
+- [IAS Person-Centred Care Global Advocacy Academy 2027 in Geneva, Switzerland (Fully Supported Fellowships)](https://www.afterschoolafrica.com/123879/person-centred-care-global-advocacy-academy) — AfterSchoolAfrica — زمالة — أفريقيا — آخر موعد: 2026-11-30
+- [JASAN Foundation #Legacy500 Elite Scholarship 2026/2027 for Students in Nigerian Law Schools](https://www.afterschoolafrica.com/123915/jasan-foundation-scholarship) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2026-11-30
+- [Otto Beisheim School of Management WHU Master Scholarships & Financing Options 2027 in Germany](https://www.afterschoolafrica.com/123921/whu-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2026-11-30
+- [University of Birmingham Commonwealth Shared Scholarships for Developing Countries 2027](https://www.afterschoolafrica.com/78946/university-of-birmingham-commonwealth-shared-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2026-12-08
+- [Commonwealth Shared Scholarship 2027/2028: Fully Funded UK Master’s Degree](https://www.afterschoolafrica.com/91164/commonwealth-shared-scholarships-in-the-uk-fully-funded) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2026-12-08
+- [NIVEA CONNECT 2026 Gen Z Research Grant Application](https://www.afterschoolafrica.com/123873/nivea-connect) — AfterSchoolAfrica — منحة تمويل — أفريقيا — آخر موعد: 2026-12-11
+- [NIAS Safe Haven Fellowship Netherlands 2027 for Scholars, Writers, Artists, and Journalists](https://www.afterschoolafrica.com/92088/nias-safe-haven-fellowship-2025-invites-applications-from-scholars-writers-artists-and-journalists-funded-to-netherlands) — AfterSchoolAfrica — زمالة — أفريقيا — آخر موعد: 2026-12-14 — شرط سن: أقصى 50 سنة
+- [Thammasat University International Student Recruitment (TISR) Scholarships 2027 to Study in Thailand](https://www.afterschoolafrica.com/90348/thammasat-international-student-recruitment-tisr) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2026-12-16
+- [Green RISE East Africa Fellowship 2027 (Acumen & Mastercard Foundation) for Women & Youth](https://www.afterschoolafrica.com/115792/green-rise-west-africa-fellowship) — AfterSchoolAfrica — زمالة — أفريقيا — آخر موعد: 2026-12-22
+- [Camp Rising Sun (CRS) Scholarship 2027 in the USA for Teenagers from All Nationalities](https://www.afterschoolafrica.com/87630/camp-rising-sun-crs) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2026-12-31
+- [ECOWAS WAHO Offers 36 PhD & Master’s Scholarships in Public Health, 2026-2027 (Fully Funded)](https://www.afterschoolafrica.com/123919/ecowas-waho-phd-masters-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2026-12-31 — شرط سن: أقصى 40 سنة
+- [Europubhealth+ Erasmus Mundus Master’s Scholarships 2027–2029: Application Guide](https://www.afterschoolafrica.com/123920/europubhealth-erasmus-mundus-masters-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2027-01-08 — شرط سن: أقصى 60 سنة
+- [Euroculture Erasmus Mundus Joint Master Scholarships 2027–2029: €1,400 Monthly Application Call](https://www.afterschoolafrica.com/123913/euroculture-erasmus-mundus-joint-master-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2027-01-15
+- [KU Leuven Master Mind Scholarship in Belgium 2027/2028 (Up to €10,750 in Study Grants)](https://www.afterschoolafrica.com/102430/master-mind-ku-leuven-scholarship) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2027-01-15
+- [York University Presidential Scholarship 2027 in Canada: Over $180,000 for International Students](https://www.afterschoolafrica.com/98901/york-university-presidential-scholarship) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2027-01-27 — شرط سن: أقصى 50 سنة
+- [Novo Nordisk Foundation Postdoctoral Fellowships at MIT 2027 (Up to DKK 3.6 Million)](https://www.afterschoolafrica.com/122359/postdoctoral-fellowships-at-massachusetts-institute-of-technology) — AfterSchoolAfrica — زمالة — أفريقيا — آخر موعد: 2027-01-29
 
 ## كل الجديد
 
-- [Applications Open: AWF-Wall Policy Fellowship for Environmental Governance (Africa)](https://www2.fundsforngos.org/fellowships/applications-open-awf-wall-policy-fellowship-for-environmental-governance-africa) — FundsforNGOs (2) — زمالة — أفريقيا (عالية)
-- [Call for Nominations: UNESCO-Uzbekistan Beruniy Prize for Scientific Research on AI Ethics](https://www2.fundsforngos.org/fellowships/2027-unesco-uzbekistacall-for-nominations-unesco-uzbekistan-beruniy-prize-for-scientific-research-on-ai-ethicsn-beruniy-prize-for-scientific-research-on-ai-ethics) — FundsforNGOs (2) — جائزة — عالمي (متوسطة) — آخر موعد: 2027-01-30
-- [Apply Now: CSRI Post Doctoral Fellowship Program (India)](https://www2.fundsforngos.org/fellowships/apply-now-csri-post-doctoral-fellowship-program-india) — FundsforNGOs (2) — زمالة — دولة: الهند (منخفضة) — آخر موعد: 2026-12-31
-- [Call for Applications: ZMINA:Resilience Support for International Showcasing of Co-Creation Projects Round 3](https://www2.fundsforngos.org/arts-culture-2/call-for-applications-zminaresilience-support-for-international-showcasing-of-co-creation-projects-round-3) — FundsforNGOs (2) — فرصة تمويل — عالمي (منخفضة) — آخر موعد: 2027-03-15
-- [Apply Now for Banyan Propulsion Prize for AI-Powered Nonprofits](https://www2.fundsforngos.org/fellowships/apply-now-for-banyan-propulsion-prize-for-ai-powered-nonprofits) — FundsforNGOs (2) — جائزة — عالمي (منخفضة)
-- [Call for Proposals: Support to Albania’s EU Accession in Customs and Taxation Twinning Project](https://www2.fundsforngos.org/fellowships/call-for-proposals-support-to-albanias-eu-accession-in-customs-and-taxation-twinning-project) — FundsforNGOs (2) — فرصة تمويل — عالمي (منخفضة)
-- [CFAs: Strengthen Gender Equality and Inclusion in Vocational Education and Training (Moldova)](https://www2.fundsforngos.org/fellowships/cfas-strengthen-gender-equality-and-inclusion-in-vocational-education-and-training-moldova) — FundsforNGOs (2) — برنامج تدريب — عالمي (منخفضة) — آخر موعد: 2027-01-20
+- [Africa–EU Space Partnership Programme (AESPP) Training 2027 for African Startups and SMEs (€20,000 Funding)](https://www.afterschoolafrica.com/123891/africa-eu-space-partnership-programme-aespp-training) — AfterSchoolAfrica — منحة تمويل — أفريقيا (عالية) — آخر موعد: 2026-11-30
+- [RSF Berlin Fellowship (RSF) Invites Journalists from All Countries to Germany](https://www.afterschoolafrica.com/90837/call-for-applications-2025-berlin-fellowship-program-empowering-journalists-in-the-digital-field) — AfterSchoolAfrica — زمالة — أفريقيا (عالية) — آخر موعد: 2026-12-15
+- [BusinessDay Young Economists Writing Challenge 2027 Undergraduate Essay Competition & Paid Internship/Cash Prize](https://www.afterschoolafrica.com/89947/businessday-young-economists-writing-challenge) — AfterSchoolAfrica — جائزة — أفريقيا (عالية) — آخر موعد: 2026-11-27
+- [NCDF Group Graduate Internship Programme 2026 (Lagos, Nigeria)](https://www.afterschoolafrica.com/123916/ncdf-group-graduate-internship-programme) — AfterSchoolAfrica — برنامج تدريب — أفريقيا (عالية) — آخر موعد: 2026-11-28
+- [IAS Person-Centred Care Global Advocacy Academy 2027 in Geneva, Switzerland (Fully Supported Fellowships)](https://www.afterschoolafrica.com/123879/person-centred-care-global-advocacy-academy) — AfterSchoolAfrica — زمالة — أفريقيا (عالية) — آخر موعد: 2026-11-30
+- [JASAN Foundation #Legacy500 Elite Scholarship 2026/2027 for Students in Nigerian Law Schools](https://www.afterschoolafrica.com/123915/jasan-foundation-scholarship) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2026-11-30
+- [Otto Beisheim School of Management WHU Master Scholarships & Financing Options 2027 in Germany](https://www.afterschoolafrica.com/123921/whu-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2026-11-30
+- [University of Birmingham Commonwealth Shared Scholarships for Developing Countries 2027](https://www.afterschoolafrica.com/78946/university-of-birmingham-commonwealth-shared-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2026-12-08
+- [Commonwealth Shared Scholarship 2027/2028: Fully Funded UK Master’s Degree](https://www.afterschoolafrica.com/91164/commonwealth-shared-scholarships-in-the-uk-fully-funded) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2026-12-08
+- [NIVEA CONNECT 2026 Gen Z Research Grant Application](https://www.afterschoolafrica.com/123873/nivea-connect) — AfterSchoolAfrica — منحة تمويل — أفريقيا (عالية) — آخر موعد: 2026-12-11
+- [NIAS Safe Haven Fellowship Netherlands 2027 for Scholars, Writers, Artists, and Journalists](https://www.afterschoolafrica.com/92088/nias-safe-haven-fellowship-2025-invites-applications-from-scholars-writers-artists-and-journalists-funded-to-netherlands) — AfterSchoolAfrica — زمالة — أفريقيا (عالية) — آخر موعد: 2026-12-14
+- [Thammasat University International Student Recruitment (TISR) Scholarships 2027 to Study in Thailand](https://www.afterschoolafrica.com/90348/thammasat-international-student-recruitment-tisr) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2026-12-16
+- [Green RISE East Africa Fellowship 2027 (Acumen & Mastercard Foundation) for Women & Youth](https://www.afterschoolafrica.com/115792/green-rise-west-africa-fellowship) — AfterSchoolAfrica — زمالة — أفريقيا (عالية) — آخر موعد: 2026-12-22
+- [Camp Rising Sun (CRS) Scholarship 2027 in the USA for Teenagers from All Nationalities](https://www.afterschoolafrica.com/87630/camp-rising-sun-crs) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2026-12-31
+- [ECOWAS WAHO Offers 36 PhD & Master’s Scholarships in Public Health, 2026-2027 (Fully Funded)](https://www.afterschoolafrica.com/123919/ecowas-waho-phd-masters-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2026-12-31
+- [Europubhealth+ Erasmus Mundus Master’s Scholarships 2027–2029: Application Guide](https://www.afterschoolafrica.com/123920/europubhealth-erasmus-mundus-masters-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-01-08
+- [Euroculture Erasmus Mundus Joint Master Scholarships 2027–2029: €1,400 Monthly Application Call](https://www.afterschoolafrica.com/123913/euroculture-erasmus-mundus-joint-master-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-01-15
+- [KU Leuven Master Mind Scholarship in Belgium 2027/2028 (Up to €10,750 in Study Grants)](https://www.afterschoolafrica.com/102430/master-mind-ku-leuven-scholarship) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-01-15
+- [York University Presidential Scholarship 2027 in Canada: Over $180,000 for International Students](https://www.afterschoolafrica.com/98901/york-university-presidential-scholarship) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-01-27
+- [Novo Nordisk Foundation Postdoctoral Fellowships at MIT 2027 (Up to DKK 3.6 Million)](https://www.afterschoolafrica.com/122359/postdoctoral-fellowships-at-massachusetts-institute-of-technology) — AfterSchoolAfrica — زمالة — أفريقيا (عالية) — آخر موعد: 2027-01-29
+- [St. Gallen Symposium Global Ideas Competition 2027 | CHF Prize Fund and Funded Trip to Switzerland](https://www.afterschoolafrica.com/123190/global-essay-competition) — AfterSchoolAfrica — جائزة — أفريقيا (عالية) — آخر موعد: 2027-02-01
+- [International Court of Justice (ICJ) Judicial Fellowship Program 2027/2028](https://www.afterschoolafrica.com/100585/international-court-of-justice-icj-judicial-fellowship-program-2026-2027-the-hague) — AfterSchoolAfrica — زمالة — أفريقيا (عالية) — آخر موعد: 2027-02-05
+- [JPMorgan Chase ReEntry Program 2027 — 15-Week Paid Fellowship for Returning Professionals](https://www.afterschoolafrica.com/123871/jpmorgan-chase-reentry-program) — AfterSchoolAfrica — زمالة — أفريقيا (عالية) — آخر موعد: 2027-02-28
+- [CAS-ANSO Scholarship 2027 (Master’s & PhD) in China: Fully Funded Guide](https://www.afterschoolafrica.com/93798/cas-anso-scholarship) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-02-28
+- [Olam Agri Africa Finance Program 2026 for Finance Professionals](https://www.afterschoolafrica.com/115746/olam-agri-africa-finance-program) — AfterSchoolAfrica — برنامج تدريب — أفريقيا (عالية)
+- [Deloitte Academy Enterprise Technology & Performance Programme 2026 in Lagos](https://www.afterschoolafrica.com/55096/deloitte-graduate-programme) — AfterSchoolAfrica — برنامج تدريب — أفريقيا (عالية) — آخر موعد: 2026-11-27
+- [Deloitte Cyber Academy Programme 2026 (Lagos, Nigeria): Guide & Application](https://www.afterschoolafrica.com/98544/deloitte-academy-cyber-security-programme) — AfterSchoolAfrica — برنامج تدريب — أفريقيا (عالية) — آخر موعد: 2026-11-27
+- [UNDP Online Volunteering — 100 Digital Advocates for Justice, Survivor Protection & Ending GBV in Cameroon (2026)](https://www.afterschoolafrica.com/123886/undp-online-volunteer) — AfterSchoolAfrica — فرصة تمويل — أفريقيا (عالية) — آخر موعد: 2026-12-03
+- [CFAs: AWF-Wall Leadership & Management Fellowship for Conservation Professionals](https://www2.fundsforngos.org/fellowships/cfas-awf-wall-leadership-management-fellowship-for-conservation-professionals) — FundsforNGOs (2) — زمالة — أفريقيا (عالية)
+- [Applications Open: QS ImpACT Awards](https://www2.fundsforngos.org/cat/applications-open-qs-impact-awards) — FundsforNGOs (2) — جائزة — عالمي (متوسطة) — آخر موعد: 2027-08-15
+- [Global Citizen Prize: Cisco Youth Leadership Award 2027 ($250,000 Each)](https://www.afterschoolafrica.com/100651/global-citizen-prize) — AfterSchoolAfrica — جائزة — أفريقيا (منخفضة) — آخر موعد: 2026-12-18
+- [Nanjing University of Aeronautics and Astronautics (NUAA) International Scholarships in China](https://www.afterschoolafrica.com/123914/nuaa-international-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا (منخفضة) — آخر موعد: 2027-04-30
+- [Onwumechili Family Foundation (OFF) Scholarship 2026 for Undergraduates in Nigerian Universities](https://www.afterschoolafrica.com/123917/onwumechili-family-foundation-off-scholarship) — AfterSchoolAfrica — منحة دراسية — أفريقيا (منخفضة) — آخر موعد: 2026-11-30
+- [UIN Maulana Malik Ibrahim Malang International Student Scholarship (ISS) 2027 in Indonesia](https://www.afterschoolafrica.com/123922/uin-maulana-malik-ibrahim-malang-international-student-scholarship) — AfterSchoolAfrica — منحة دراسية — أفريقيا (منخفضة) — آخر موعد: 2026-11-30
+- [Ernst Mach Grant 2026/2027 for International Students and Researchers to Study or Conduct Research in Austria](https://www.afterschoolafrica.com/122355/ernst-mach-grant) — AfterSchoolAfrica — منحة تمويل — أفريقيا (منخفضة) — آخر موعد: 2026-12-01
+- [Maastricht University NL-High Potential Scholarship in the Netherlands 2027](https://www.afterschoolafrica.com/89686/maastricht-university-nl-high-potential-scholarship) — AfterSchoolAfrica — منحة دراسية — أفريقيا (منخفضة) — آخر موعد: 2027-02-01
+- [Augustine Udefa Scholarship Mentorship Program (AUSMP) 2026 for African Graduates](https://www.afterschoolafrica.com/123918/augustine-udefa-scholarship-mentorship-program-ausmp) — AfterSchoolAfrica — منحة دراسية — دولة: أمريكا الشمالية (منخفضة)
 
 ## أقرب مواعيد تقديم
 
+- 2026-11-27 — [Deloitte Academy Enterprise Technology & Performance Programme 2026 in Lagos](https://www.afterschoolafrica.com/55096/deloitte-graduate-programme) — AfterSchoolAfrica
+- 2026-11-27 — [Deloitte Cyber Academy Programme 2026 (Lagos, Nigeria): Guide & Application](https://www.afterschoolafrica.com/98544/deloitte-academy-cyber-security-programme) — AfterSchoolAfrica
+- 2026-11-27 — [BusinessDay Young Economists Writing Challenge 2027 Undergraduate Essay Competition & Paid Internship/Cash Prize](https://www.afterschoolafrica.com/89947/businessday-young-economists-writing-challenge) — AfterSchoolAfrica
+- 2026-11-28 — [NCDF Group Graduate Internship Programme 2026 (Lagos, Nigeria)](https://www.afterschoolafrica.com/123916/ncdf-group-graduate-internship-programme) — AfterSchoolAfrica
+- 2026-11-30 — [IAS Person-Centred Care Global Advocacy Academy 2027 in Geneva, Switzerland (Fully Supported Fellowships)](https://www.afterschoolafrica.com/123879/person-centred-care-global-advocacy-academy) — AfterSchoolAfrica
+- 2026-11-30 — [Africa–EU Space Partnership Programme (AESPP) Training 2027 for African Startups and SMEs (€20,000 Funding)](https://www.afterschoolafrica.com/123891/africa-eu-space-partnership-programme-aespp-training) — AfterSchoolAfrica
+- 2026-11-30 — [JASAN Foundation #Legacy500 Elite Scholarship 2026/2027 for Students in Nigerian Law Schools](https://www.afterschoolafrica.com/123915/jasan-foundation-scholarship) — AfterSchoolAfrica
+- 2026-11-30 — [Onwumechili Family Foundation (OFF) Scholarship 2026 for Undergraduates in Nigerian Universities](https://www.afterschoolafrica.com/123917/onwumechili-family-foundation-off-scholarship) — AfterSchoolAfrica
+- 2026-11-30 — [UIN Maulana Malik Ibrahim Malang International Student Scholarship (ISS) 2027 in Indonesia](https://www.afterschoolafrica.com/123922/uin-maulana-malik-ibrahim-malang-international-student-scholarship) — AfterSchoolAfrica
+- 2026-11-30 — [Otto Beisheim School of Management WHU Master Scholarships & Financing Options 2027 in Germany](https://www.afterschoolafrica.com/123921/whu-scholarships) — AfterSchoolAfrica
+- 2026-12-01 — [Ernst Mach Grant 2026/2027 for International Students and Researchers to Study or Conduct Research in Austria](https://www.afterschoolafrica.com/122355/ernst-mach-grant) — AfterSchoolAfrica
 - 2026-12-01 — [Africa Scholarship Programme at Wageningen University](https://www.scholars4dev.com/africa-scholarship-programme-at-wageningen-university) — Scholars4Dev
 - 2026-12-01 — [Anne van den Ban Fund Scholarships at Wageningen University](https://www.scholars4dev.com/anne-van-den-ban-fund-scholarships-at-wageningen-university) — Scholars4Dev
+- 2026-12-03 — [UNDP Online Volunteering — 100 Digital Advocates for Justice, Survivor Protection & Ending GBV in Cameroon (2026)](https://www.afterschoolafrica.com/123886/undp-online-volunteer) — AfterSchoolAfrica
 - 2026-12-06 — [Alexander von Humboldt Foundation — International Climate Protection Fellowships 2028](https://www.terravivagrants.org/international-climate-protection-fellowships) — Terra Viva Grants
-- 2026-12-07 — [New Scholarships in Australia, Korea, Denmark and the Commonwealth](https://www.scholars4dev.com/new-scholarships-in-australia-korea-denmark-and-the-commonwealth) — Scholars4Dev
-- 2026-12-10 — [Green Climate Fund (GCF) Internship Programme 2027 in South Korea ($1,600/Month Stipend, Airfare & Health Insurance)](https://www.afterschoolafrica.com/118475/green-climate-fund-internships) — AfterSchoolAfrica
-- 2026-12-11 — [NIVEA CONNECT Gen Z Research Grant Program 2026 (up to €30,000)](https://opportunitydesk.org/2026/11/20/nivea-connect-gen-z-research-grant-program-2026) — Opportunity Desk - Grants
-- 2026-12-13 — [The Google Play x Unity Game Developer Training Program 2027 for African game developers.](https://www.opportunitiesforafricans.com/the-google-play-x-unity-game-developer-training-program-2027-for-african-game-developers) — Opportunities for Africans
-- 2026-12-14 — [Israel Ezeadiruo Foundation (ISEF) Scholarship 2027 for Nigerian Undergraduates (Full Tuition Until Graduation)](https://www.afterschoolafrica.com/124524/israel-ezeadiruo-foundation-isef-scholarship-2027-for-nigerian-undergraduates-full-tuition-until-graduation) — AfterSchoolAfrica
-- 2026-12-14 — [New Scholarships in the Netherlands, Korea, Singapore and Sweden](https://www.scholars4dev.com/new-scholarships-in-the-netherlands-korea-singapore-and-sweden) — Scholars4Dev
-- 2026-12-14 — [Apply Now: Advancing Open Source Digital Public Infrastructure](https://www2.fundsforngos.org/fellowships/apply-now-advancing-open-source-digital-public-infrastructure) — FundsforNGOs (2)
-- 2026-12-15 — [Canada Fund for Local Initiatives — Community Projects in the Solomon Islands](https://www.terravivagrants.org/community-projects-in-the-solomon-islands) — Terra Viva Grants
-- 2026-12-15 — [Canada Fund for Local Initiatives — Community Projects in Papua New Guinea](https://www.terravivagrants.org/community-projects-in-papua-new-guinea) — Terra Viva Grants
-- 2026-12-15 — [Canada Fund for Local Initiatives — Community Projects in Vanuatu](https://www.terravivagrants.org/community-projects-in-vanuatu) — Terra Viva Grants
-- 2026-12-15 — [AI Hub for Sustainable Development — AI Diffusion Pathways for Agriculture Program](https://www.terravivagrants.org/ai-diffusion-pathways-for-agriculture-program) — Terra Viva Grants
-- 2026-12-15 — [QNX Global Hackathon](https://qnx.devpost.com) — Devpost hackathons
