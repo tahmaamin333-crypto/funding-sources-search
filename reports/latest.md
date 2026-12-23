@@ -1,10 +1,24 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-23 01:48 UTC
-- إجمالي الفرص المتاحة: **386**
-- جديد في التشغيل ده: **0**
+- الوقت: 2026-12-23 04:46 UTC
+- إجمالي الفرص المتاحة: **393**
+- جديد في التشغيل ده: **7**
 - مصادر اتقرأت: 16/17 (فشل: Opportunity Desk)
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
+
+## جديد مناسب لك
+
+- [Applications Open: AWF-Wall Policy Fellowship for Environmental Governance (Africa)](https://www2.fundsforngos.org/fellowships/applications-open-awf-wall-policy-fellowship-for-environmental-governance-africa) — FundsforNGOs (2) — زمالة — أفريقيا
+
+## كل الجديد
+
+- [Applications Open: AWF-Wall Policy Fellowship for Environmental Governance (Africa)](https://www2.fundsforngos.org/fellowships/applications-open-awf-wall-policy-fellowship-for-environmental-governance-africa) — FundsforNGOs (2) — زمالة — أفريقيا (عالية)
+- [Call for Nominations: UNESCO-Uzbekistan Beruniy Prize for Scientific Research on AI Ethics](https://www2.fundsforngos.org/fellowships/2027-unesco-uzbekistacall-for-nominations-unesco-uzbekistan-beruniy-prize-for-scientific-research-on-ai-ethicsn-beruniy-prize-for-scientific-research-on-ai-ethics) — FundsforNGOs (2) — جائزة — عالمي (متوسطة) — آخر موعد: 2027-01-30
+- [Apply Now: CSRI Post Doctoral Fellowship Program (India)](https://www2.fundsforngos.org/fellowships/apply-now-csri-post-doctoral-fellowship-program-india) — FundsforNGOs (2) — زمالة — دولة: الهند (منخفضة) — آخر موعد: 2026-12-31
+- [Call for Applications: ZMINA:Resilience Support for International Showcasing of Co-Creation Projects Round 3](https://www2.fundsforngos.org/arts-culture-2/call-for-applications-zminaresilience-support-for-international-showcasing-of-co-creation-projects-round-3) — FundsforNGOs (2) — فرصة تمويل — عالمي (منخفضة) — آخر موعد: 2027-03-15
+- [Apply Now for Banyan Propulsion Prize for AI-Powered Nonprofits](https://www2.fundsforngos.org/fellowships/apply-now-for-banyan-propulsion-prize-for-ai-powered-nonprofits) — FundsforNGOs (2) — جائزة — عالمي (منخفضة)
+- [Call for Proposals: Support to Albania’s EU Accession in Customs and Taxation Twinning Project](https://www2.fundsforngos.org/fellowships/call-for-proposals-support-to-albanias-eu-accession-in-customs-and-taxation-twinning-project) — FundsforNGOs (2) — فرصة تمويل — عالمي (منخفضة)
+- [CFAs: Strengthen Gender Equality and Inclusion in Vocational Education and Training (Moldova)](https://www2.fundsforngos.org/fellowships/cfas-strengthen-gender-equality-and-inclusion-in-vocational-education-and-training-moldova) — FundsforNGOs (2) — برنامج تدريب — عالمي (منخفضة) — آخر موعد: 2027-01-20
 
 ## أقرب مواعيد تقديم
 

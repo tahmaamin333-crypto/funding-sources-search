@@ -1,5 +1,74 @@
 {
- "updated_at": "2026-12-23T01:48:56Z",
- "count": 0,
- "items": []
+ "updated_at": "2026-12-23T04:46:29Z",
+ "count": 2,
+ "items": [
+  {
+   "id": "5cc4ffc592d2cdcf",
+   "title": "Call for Nominations: UNESCO-Uzbekistan Beruniy Prize for Scientific Research on AI Ethics",
+   "url": "https://www2.fundsforngos.org/fellowships/2027-unesco-uzbekistacall-for-nominations-unesco-uzbekistan-beruniy-prize-for-scientific-research-on-ai-ethicsn-beruniy-prize-for-scientific-research-on-ai-ethics",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "جائزة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-23",
+   "deadline": "2027-01-30",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "The 2027 UNESCO-Uzbekistan Beruniy Prize for Scientific Research on the Ethics of Artificial Intelligence (AI) recognizes outstanding contributions in AI ethics research and international cooperation. Organized by UNESCO, this biennial award seeks nominations for groundbreaking work that significantly impacts AI ethics on national, regional, or global scales. The deadline for nominations is 30 January 2027. The post Call for Nominations: UNESCO-Uzbekistan Beruniy Prize for Scientific Research on AI Ethics first appeared on fundsforNGOs .",
+   "score": 7,
+   "priority": "متوسطة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-23",
+   "first_seen": "2026-12-23 04:46",
+   "is_new": true,
+   "escalatable": true
+  },
+  {
+   "id": "6b1aa07b6fc73975",
+   "title": "CFAs: Strengthen Gender Equality and Inclusion in Vocational Education and Training (Moldova)",
+   "url": "https://www2.fundsforngos.org/fellowships/cfas-strengthen-gender-equality-and-inclusion-in-vocational-education-and-training-moldova",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "برنامج تدريب",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-23",
+   "deadline": "2027-01-20",
+   "tags": [
+    "تمويل",
+    "تعليم"
+   ],
+   "summary": "The United Nations Entity for Gender Equality and the Empowerment of Women (UN Women) is seeking proposals to enhance gender equality and inclusion in vocational education and training (VET) in Moldova. This request for proposals (RFP) aims to engage qualified vendors to contribute to this initiative. The deadline for submission is 20 January 2027. The post CFAs: Strengthen Gender Equality and Inclusion in Vocational Education and Training (Moldova) first appeared on fundsforNGOs .",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-23",
+   "first_seen": "2026-12-23 04:46",
+   "is_new": true,
+   "escalatable": true
+  }
+ ]
 }
