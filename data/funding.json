@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-23T19:23:29Z",
- "count": 450,
- "new_count": 0,
+ "updated_at": "2026-12-23T21:43:37Z",
+ "count": 456,
+ "new_count": 3,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -3449,6 +3449,41 @@
    "blocked_reason": "مسابقة مدارس لطلبة 13-19 سنة — مش مناسب لأمين"
   },
   {
+   "id": "e5b3e79160716342",
+   "title": "Applications Open for the 2027-28 Cohort of Atlantic Fellows for Social and Economic Equity in London",
+   "url": "https://www.afterschoolafrica.com/89985/atlantic-fellows-for-social-and-economic-equity",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": "فرد",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-18",
+   "deadline": "2027-01-11",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Applications are open for the Fully Funded Atlantic Fellows Social and Economic Equity Fellowship Program 2027/28 for Social-Change Leaders in London. Apply Below: Application Deadline: 11 January 2027 (5:00 PM GMT/UK Time) Tell Me About The Program: The Atlantic Fellows for Social and Economic Equity (AFSEE) Programme (2027–2028 Cohort) is an innovative, fully funded fellowship ... Read more After School Africa",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-23",
+   "first_seen": "2026-12-23 21:43",
+   "is_new": true,
+   "escalatable": true
+  },
+  {
    "id": "48a9480fb3498481",
    "title": "Entries Open for Binding Hook MSC Essay Competition",
    "url": "https://www2.fundsforngos.org/fellowships/entries-open-for-binding-hook-msc-essay-competition",
@@ -4751,6 +4786,44 @@
    "blocked_reason": "محتاجة كيان: لازم تكون قائد منظمة غير ربحية أو شركة ناشئة في مراحلها المبكرة — أمين مفيش عنده كيان مسجل. الموعد 17 يناير 2027"
   },
   {
+   "id": "cd1bbb4c88be704a",
+   "title": "US Chateaubriand Fellowships 2027–2028 in France (STEM & Humanities/Social Sciences — Up to €1,850/Month)",
+   "url": "https://www.afterschoolafrica.com/100202/chateaubriand-fellowship",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دولة: نيجيريا",
+   "applicant_type": null,
+   "restricted_to": [
+    "نيجيريا"
+   ],
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-16",
+   "deadline": "2027-01-18",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "The 2027/28 call for applications for the Châteaubriand Fellowship program is open for applications. The Chateaubriand Fellowship is offered by the French Embassy in the United States. It supports doctoral students from American institutions who wish to carry out part of their doctoral research in France for a period ranging from 4 to 9 months. ... Read more After School Africa",
+   "score": 8,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-23",
+   "first_seen": "2026-12-23 21:43",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
    "id": "fdfdf2551161a75e",
    "title": "Call for Proposals: Digital Spark 2.0 Strategic Growth Small Grants",
    "url": "https://www2.fundsforngos.org/cat/call-for-proposals-digital-spark-2-0-strategic-growth-small-grants",
@@ -4886,6 +4959,77 @@
    "is_new": false,
    "escalatable": false,
    "blocked_reason": "محتاجة كيان: طلب مقترحات لمنظمات في مولدوفا — مش فرصة فردية"
+  },
+  {
+   "id": "01f002737f46911f",
+   "title": "University of Cambridge Visiting Fellowships for Scholars from the Global South 2028",
+   "url": "https://www.afterschoolafrica.com/91466/university-of-cambridge-centre-for-research-in-the-arts-humanities-and-social-sciences-crassh-visiting-fellowships-2025-for-scholars-from-the-global-south",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-16",
+   "deadline": "2027-01-22",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Applications are open for the University of Cambridge Centre for Research in the Arts, Humanities and Social Sciences (CRASSH) Visiting Fellowships 2028 for Scholars from the Global South. Apply Below: When is the Application Deadline: 22 Jan 2027 noon UK local time Tell Me About The University of Cambridge CRASSH Visiting Fellowships: The Centre for Research in the ... Read more After School Africa",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-23",
+   "first_seen": "2026-12-23 21:43",
+   "is_new": true,
+   "escalatable": true
+  },
+  {
+   "id": "f93ba528e8421dc0",
+   "title": "Royal Society Wolfson Fellowship 2027 in the UK (Up to £300,000 Over 5 Years for International Senior & Mid-Career Research Leaders)",
+   "url": "https://www.afterschoolafrica.com/97763/royal-society-wolfson-fellowship",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-16",
+   "deadline": "2027-01-22",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Applications are now open for the 2027 Royal Society Wolfson Fellowship, which offers mid- and senior-career scholars a significant opportunity to advance, spearhead innovative projects, and shape the direction of STEM in Britain. Application Deadline & Key Dates (2027 Rounds): Round Opened: 9 December 2026 Nomination Submission Deadline (by UK Host Institution): 22 January 2027 ... Read more After School Africa",
+   "score": 8,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-23",
+   "first_seen": "2026-12-23 21:43",
+   "is_new": true,
+   "escalatable": true
   },
   {
    "id": "ce77e224c8ad02f5",
@@ -5468,6 +5612,43 @@
    "is_new": false,
    "escalatable": false,
    "blocked_reason": "بيتقدم بالترشيح من جهة أو لجنة وطنية — مش تقديم فردي مباشر"
+  },
+  {
+   "id": "5b0143d5fa695711",
+   "title": "JSPS–UNU Postdoctoral Fellowship Programme 2027 in Japan (24 Months & JPY 362,000/Month)",
+   "url": "https://www.afterschoolafrica.com/26238/jsps-unu-postdoctoral-fellowship",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دولة: اليابان",
+   "applicant_type": null,
+   "restricted_to": [
+    "اليابان"
+   ],
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-17",
+   "deadline": "2027-01-31",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "The JSPS–UNU Postdoctoral Fellowship Programme is designed to provide promising, highly qualified, young researchers with the opportunity to conduct advanced research relevant to the main thematic focus areas of the UNU Institute for the Advanced Study of Sustainability (UNU-IAS, Tokyo) in cooperation with host researchers at Japanese universities and research institutions. Application Deadline & Key ... Read more After School Africa",
+   "score": 6,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-23",
+   "first_seen": "2026-12-23 21:43",
+   "is_new": true,
+   "escalatable": false
   },
   {
    "id": "fb46bb383ce4263c",
@@ -8810,6 +8991,41 @@
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
    "is_new": false,
+   "escalatable": false
+  },
+  {
+   "id": "1aeffcbe28daca2d",
+   "title": "Stipendium Hungaricum Scholarship 2027/2028 for Nigerians in Hungary (Tuition-Free, €120–€495/Month Stipend, Accommodation & Medical Insurance)",
+   "url": "https://www.afterschoolafrica.com/124757/stipendium-hungaricum-scholarship-for-nigerians",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": 18,
+   "region_hint": "africa",
+   "published": "2026-12-22",
+   "deadline": "2027-08-31",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "The Federal Government of Nigeria has opened applications for the 2027/2028 Stipendium Hungaricum Scholarship Programme, which offers eligible students tuition-free education and monthly stipends of €120 to €495 for undergraduate, master’s, and doctoral degrees at Hungarian universities. Funded by Hungary, the scholarship also covers accommodation and medical insurance. The Department of Scholarship Awards under the ... Read more After School Africa",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-23",
+   "first_seen": "2026-12-23 21:43",
+   "is_new": true,
    "escalatable": false
   },
   {
@@ -15476,5 +15692,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 38
+ "escalatable_count": 41
 }
