@@ -1,14 +1,14 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-24 08:33 UTC
-- إجمالي الفرص المتاحة: **457**
+- الوقت: 2026-12-24 11:34 UTC
+- إجمالي الفرص المتاحة: **458**
 - جديد في التشغيل ده: **1**
 - مصادر اتقرأت: 17/17
-- لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 35
+- لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 34
 
 ## كل الجديد
 
-- [High-Value Grants: Funding Opportunities Above USD 1 Million](https://www2.fundsforngos.org/listing/high-value-grants-funding-opportunities-above-usd-1-million) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
+- [MEXT Scholarship 2027 in Civil & Environmental Engineering in Japan (Monthly Stipend, Airfare & Tuition Waiver)](https://www.afterschoolafrica.com/124831/mext-scholarship-civil-environmental-engineering-in-japan) — AfterSchoolAfrica — منحة دراسية — أفريقيا (منخفضة) — آخر موعد: 2026-12-28
 
 ## أقرب مواعيد تقديم
 

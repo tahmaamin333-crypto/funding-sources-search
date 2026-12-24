@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24T08:33:57Z",
- "count": 457,
+ "updated_at": "2026-12-24T11:34:25Z",
+ "count": 458,
  "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
@@ -1861,6 +1861,42 @@
    "escalatable": false,
    "blocked_reason": "مقصورة على الهند + سقف السن 20–30 سنة، وأمين 43",
    "applicant_type": null
+  },
+  {
+   "id": "5c5fadae6aaa353b",
+   "title": "MEXT Scholarship 2027 in Civil & Environmental Engineering in Japan (Monthly Stipend, Airfare & Tuition Waiver)",
+   "url": "https://www.afterschoolafrica.com/124831/mext-scholarship-civil-environmental-engineering-in-japan",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": 35,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-19",
+   "deadline": "2026-12-28",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "MEXT Scholarship 2027 applications are open for foreign students to pursue master’s or doctoral degrees in Civil and Environmental Engineering at Nagoya University and Gifu University. Financial aid is provided by the Japanese Government’s MEXT Scholarship Program. Selection will be based on submitted documents and internet interviews. Application Deadline & Key Dates: Electronic Application Submission ... Read more After School Africa",
+   "score": 8,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-24",
+   "first_seen": "2026-12-24 11:34",
+   "is_new": true,
+   "escalatable": false
   },
   {
    "id": "6fc12dde3c67e491",
@@ -9160,7 +9196,7 @@
    "link_code": 403,
    "verified_at": "2026-12-24",
    "first_seen": "2026-12-24 08:33",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
