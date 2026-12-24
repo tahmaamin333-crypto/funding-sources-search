@@ -1,6 +1,18 @@
 {
  "runs": [
   {
+   "at": "2026-12-24T14:29:37Z",
+   "items_total": 460,
+   "new": 2,
+   "sources_ok": 16,
+   "sources_failed": [
+    "AfterSchoolAfrica"
+   ],
+   "dropped_dead_links": 0,
+   "dropped_unverified": 0,
+   "duration_s": 64.1
+  },
+  {
    "at": "2026-12-24T11:34:25Z",
    "items_total": 458,
    "new": 1,
@@ -695,16 +707,6 @@
    "dropped_dead_links": 0,
    "dropped_unverified": 0,
    "duration_s": 15.0
-  },
-  {
-   "at": "2026-12-18T03:13:35Z",
-   "items_total": 269,
-   "new": 0,
-   "sources_ok": 17,
-   "sources_failed": [],
-   "dropped_dead_links": 0,
-   "dropped_unverified": 0,
-   "duration_s": 15.1
   }
  ]
 }

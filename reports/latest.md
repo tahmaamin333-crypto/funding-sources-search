@@ -1,14 +1,19 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-24 11:34 UTC
-- إجمالي الفرص المتاحة: **458**
-- جديد في التشغيل ده: **1**
-- مصادر اتقرأت: 17/17
-- لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 34
+- الوقت: 2026-12-24 14:29 UTC
+- إجمالي الفرص المتاحة: **460**
+- جديد في التشغيل ده: **2**
+- مصادر اتقرأت: 16/17 (فشل: AfterSchoolAfrica)
+- لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
+
+## جديد مناسب لك
+
+- [The AIJN Investigative Story Grants and Mentorship Programme 2027 for independent Africa-based media organizations (USD 10,000 grant)](https://www.opportunitiesforafricans.com/the-aijn-investigative-story-grants-and-mentorship-programme-2027) — Opportunities for Africans — منحة تمويل — أفريقيا — آخر موعد: 2027-01-25
 
 ## كل الجديد
 
-- [MEXT Scholarship 2027 in Civil & Environmental Engineering in Japan (Monthly Stipend, Airfare & Tuition Waiver)](https://www.afterschoolafrica.com/124831/mext-scholarship-civil-environmental-engineering-in-japan) — AfterSchoolAfrica — منحة دراسية — أفريقيا (منخفضة) — آخر موعد: 2026-12-28
+- [The AIJN Investigative Story Grants and Mentorship Programme 2027 for independent Africa-based media organizations (USD 10,000 grant)](https://www.opportunitiesforafricans.com/the-aijn-investigative-story-grants-and-mentorship-programme-2027) — Opportunities for Africans — منحة تمويل — أفريقيا (عالية) — آخر موعد: 2027-01-25
+- [High-Value Grants: Funding Opportunities Above USD 1 Million](https://www.fundsforngos.org/how-to-apply/high-value-grants-funding-opportunities-above-usd-1-million) — FundsforNGOs — منحة تمويل — عالمي (منخفضة)
 
 ## أقرب مواعيد تقديم
 

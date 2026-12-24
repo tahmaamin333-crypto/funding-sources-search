@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24T11:34:25Z",
- "count": 458,
+ "updated_at": "2026-12-24T14:29:37Z",
+ "count": 460,
  "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
@@ -1895,7 +1895,7 @@
    "link_code": 200,
    "verified_at": "2026-12-24",
    "first_seen": "2026-12-24 11:34",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -5306,6 +5306,40 @@
    "verified_at": "2026-12-14",
    "first_seen": "2026-12-14 05:58",
    "is_new": false,
+   "escalatable": false
+  },
+  {
+   "id": "28504af276e4c713",
+   "title": "The AIJN Investigative Story Grants and Mentorship Programme 2027 for independent Africa-based media organizations (USD 10,000 grant)",
+   "url": "https://www.opportunitiesforafricans.com/the-aijn-investigative-story-grants-and-mentorship-programme-2027",
+   "source": "Opportunities for Africans",
+   "org": "Opportunities for Africans",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": "فرد",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-24",
+   "deadline": "2027-01-25",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Application Deadline: 25 January 2027. Applications are now open for the 2027 AIJN Investigative Story Grants and Mentorship Programme. The African Investigative Journalism Network is offering grants of up to… The post The AIJN Investigative Story Grants and Mentorship Programme 2027 for independent Africa-based media organizations (USD 10,000 grant) appeared first on Opportunities For Africans .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-24",
+   "first_seen": "2026-12-24 14:29",
+   "is_new": true,
    "escalatable": false
   },
   {
@@ -9167,6 +9201,40 @@
    "escalatable": false
   },
   {
+   "id": "1b5fcf7621747886",
+   "title": "High-Value Grants: Funding Opportunities Above USD 1 Million",
+   "url": "https://www.fundsforngos.org/how-to-apply/high-value-grants-funding-opportunities-above-usd-1-million",
+   "source": "FundsforNGOs",
+   "org": "FundsforNGOs",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-24",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "[December 2026] Looking for substantial funding to scale your research or development initiatives? Explore major funding opportunities exceeding US$1 million across climate innovation, healthcare, agriculture, humanitarian action and sustainable development. These high-value grants offer significant support for ambitious projects, research institutions, NGOs and development organizations. Check the latest calls and upcoming application deadlines for 2027…. [Read More]... [Read More] The post High-Value Grants: Funding Opportunities Above USD 1 Million first appeared on fundsforNGOs - Grants and Resources for Sustainability .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-24",
+   "first_seen": "2026-12-24 14:29",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+  },
+  {
    "id": "60135cf172d5f2f6",
    "title": "High-Value Grants: Funding Opportunities Above USD 1 Million",
    "url": "https://www2.fundsforngos.org/listing/high-value-grants-funding-opportunities-above-usd-1-million",
@@ -9198,7 +9266,8 @@
    "first_seen": "2026-12-24 08:33",
    "is_new": false,
    "escalatable": false,
-   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال",
+   "duplicate_of": "1b5fcf7621747886"
   },
   {
    "id": "3cfb33b7eed2c008",
