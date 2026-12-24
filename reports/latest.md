@@ -1,26 +1,10 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-23 21:43 UTC
+- الوقت: 2026-12-24 01:56 UTC
 - إجمالي الفرص المتاحة: **456**
-- جديد في التشغيل ده: **6**
-- مصادر اتقرأت: 17/17
-- لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 35
-
-## جديد مناسب لك
-
-- [Royal Society Wolfson Fellowship 2027 in the UK (Up to £300,000 Over 5 Years for International Senior & Mid-Career Research Leaders)](https://www.afterschoolafrica.com/97763/royal-society-wolfson-fellowship) — AfterSchoolAfrica — زمالة — أفريقيا — آخر موعد: 2027-01-22
-- [Applications Open for the 2027-28 Cohort of Atlantic Fellows for Social and Economic Equity in London](https://www.afterschoolafrica.com/89985/atlantic-fellows-for-social-and-economic-equity) — AfterSchoolAfrica — فرصة تمويل — أفريقيا — آخر موعد: 2027-01-11
-- [University of Cambridge Visiting Fellowships for Scholars from the Global South 2028](https://www.afterschoolafrica.com/91466/university-of-cambridge-centre-for-research-in-the-arts-humanities-and-social-sciences-crassh-visiting-fellowships-2025-for-scholars-from-the-global-south) — AfterSchoolAfrica — زمالة — أفريقيا — آخر موعد: 2027-01-22
-- [Stipendium Hungaricum Scholarship 2027/2028 for Nigerians in Hungary (Tuition-Free, €120–€495/Month Stipend, Accommodation & Medical Insurance)](https://www.afterschoolafrica.com/124757/stipendium-hungaricum-scholarship-for-nigerians) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2027-08-31
-
-## كل الجديد
-
-- [Royal Society Wolfson Fellowship 2027 in the UK (Up to £300,000 Over 5 Years for International Senior & Mid-Career Research Leaders)](https://www.afterschoolafrica.com/97763/royal-society-wolfson-fellowship) — AfterSchoolAfrica — زمالة — أفريقيا (عالية) — آخر موعد: 2027-01-22
-- [Applications Open for the 2027-28 Cohort of Atlantic Fellows for Social and Economic Equity in London](https://www.afterschoolafrica.com/89985/atlantic-fellows-for-social-and-economic-equity) — AfterSchoolAfrica — فرصة تمويل — أفريقيا (عالية) — آخر موعد: 2027-01-11
-- [University of Cambridge Visiting Fellowships for Scholars from the Global South 2028](https://www.afterschoolafrica.com/91466/university-of-cambridge-centre-for-research-in-the-arts-humanities-and-social-sciences-crassh-visiting-fellowships-2025-for-scholars-from-the-global-south) — AfterSchoolAfrica — زمالة — أفريقيا (عالية) — آخر موعد: 2027-01-22
-- [Stipendium Hungaricum Scholarship 2027/2028 for Nigerians in Hungary (Tuition-Free, €120–€495/Month Stipend, Accommodation & Medical Insurance)](https://www.afterschoolafrica.com/124757/stipendium-hungaricum-scholarship-for-nigerians) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-08-31
-- [US Chateaubriand Fellowships 2027–2028 in France (STEM & Humanities/Social Sciences — Up to €1,850/Month)](https://www.afterschoolafrica.com/100202/chateaubriand-fellowship) — AfterSchoolAfrica — زمالة — دولة: نيجيريا (منخفضة) — آخر موعد: 2027-01-18
-- [JSPS–UNU Postdoctoral Fellowship Programme 2027 in Japan (24 Months & JPY 362,000/Month)](https://www.afterschoolafrica.com/26238/jsps-unu-postdoctoral-fellowship) — AfterSchoolAfrica — زمالة — دولة: اليابان (منخفضة) — آخر موعد: 2027-01-31
+- جديد في التشغيل ده: **0**
+- مصادر اتقرأت: 16/17 (فشل: AfterSchoolAfrica)
+- لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
 ## أقرب مواعيد تقديم
 
