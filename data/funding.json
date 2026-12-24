@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24T08:08:59Z",
- "count": 456,
+ "updated_at": "2026-12-24T08:33:57Z",
+ "count": 457,
  "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
@@ -9129,6 +9129,40 @@
    "first_seen": "2026-12-21 20:28",
    "is_new": false,
    "escalatable": false
+  },
+  {
+   "id": "60135cf172d5f2f6",
+   "title": "High-Value Grants: Funding Opportunities Above USD 1 Million",
+   "url": "https://www2.fundsforngos.org/listing/high-value-grants-funding-opportunities-above-usd-1-million",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-24",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "[December 2026] Looking for substantial funding to scale your research or development initiatives? Explore major funding opportunities exceeding US$1 million across climate innovation, healthcare, agriculture, humanitarian action and sustainable development. These high-value grants offer significant support for ambitious projects, research institutions, NGOs and development organizations. Check the latest calls and upcoming application deadlines for 2027.... [Read More] The post High-Value Grants: Funding Opportunities Above USD 1 Million first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-24",
+   "first_seen": "2026-12-24 08:33",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "3cfb33b7eed2c008",
