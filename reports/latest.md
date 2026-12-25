@@ -1,21 +1,10 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-25 04:58 UTC
+- الوقت: 2026-12-25 07:24 UTC
 - إجمالي الفرص المتاحة: **500**
-- جديد في التشغيل ده: **4**
+- جديد في التشغيل ده: **0**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
-
-## جديد مناسب لك
-
-- [Elevate Africa Fellowship 2027 for African Professionals](https://opportunitydesk.org/2026/12/25/elevate-africa-fellowship-2027) — Opportunity Desk — زمالة — أفريقيا — آخر موعد: 2027-01-03
-
-## كل الجديد
-
-- [Elevate Africa Fellowship 2027 for African Professionals](https://opportunitydesk.org/2026/12/25/elevate-africa-fellowship-2027) — Opportunity Desk — زمالة — أفريقيا (عالية) — آخر موعد: 2027-01-03
-- [Women & Girls Accelerator Program (W-GAP) 2027](https://opportunitydesk.org/2026/12/25/women-girls-accelerator-program-2027) — Opportunity Desk — مسرعة أعمال — عالمي (منخفضة) — آخر موعد: 2027-01-04
-- [Physical AI Fellowship 2027 for Startups](https://opportunitydesk.org/2026/12/25/physical-ai-fellowship-2027) — Opportunity Desk — زمالة — عالمي (منخفضة) — آخر موعد: 2027-01-29
-- [Constellations Fellowship Spring 2027 ($1,000 stipend)](https://opportunitydesk.org/2026/12/25/constellations-fellowship-spring-2027) — Opportunity Desk — زمالة — عالمي (منخفضة) — آخر موعد: 2027-01-03
 
 ## أقرب مواعيد تقديم
 

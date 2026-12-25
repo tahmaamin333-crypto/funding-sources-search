@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-25T04:58:32Z",
+ "updated_at": "2026-12-25T07:24:34Z",
  "count": 500,
- "new_count": 3,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -2659,7 +2659,7 @@
    "link_code": 200,
    "verified_at": "2026-12-25",
    "first_seen": "2026-12-25 04:58",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -2692,8 +2692,9 @@
    "link_code": 200,
    "verified_at": "2026-12-25",
    "first_seen": "2026-12-25 04:58",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "لطلبة حاليين أو خريجين آخر سنتين بس — أمين 43 ومش طالب"
   },
   {
    "id": "c4989d9aa2a4b738",
@@ -2829,8 +2830,9 @@
    "link_code": 200,
    "verified_at": "2026-12-25",
    "first_seen": "2026-12-25 04:58",
-   "is_new": true,
-   "escalatable": false
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "مخصص للنساء والفتيات — أمين مش مؤهل"
   },
   {
    "id": "90b5d03330b900ab",
@@ -5825,7 +5827,8 @@
    "verified_at": "2026-12-25",
    "first_seen": "2026-12-25 02:04",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "خارج مجالات أمين: منح صحافة استقصائية (نسخة Opportunity Desk لنفس الفرصة المسجلة قبل كده)"
   },
   {
    "id": "28504af276e4c713",
@@ -6132,8 +6135,9 @@
    "link_code": 200,
    "verified_at": "2026-12-25",
    "first_seen": "2026-12-25 04:58",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "محتاجة كيان: زمالة للشركات الناشئة (Startups) مش أفراد"
   },
   {
    "id": "0a917f4469d0fc5c",
@@ -17247,5 +17251,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 54
+ "escalatable_count": 52
 }

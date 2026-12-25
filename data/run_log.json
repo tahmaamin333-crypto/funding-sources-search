@@ -1,6 +1,16 @@
 {
  "runs": [
   {
+   "at": "2026-12-25T07:24:34Z",
+   "items_total": 500,
+   "new": 0,
+   "sources_ok": 17,
+   "sources_failed": [],
+   "dropped_dead_links": 0,
+   "dropped_unverified": 0,
+   "duration_s": 7.3
+  },
+  {
    "at": "2026-12-25T04:58:32Z",
    "items_total": 500,
    "new": 4,
@@ -694,19 +704,6 @@
    "dropped_dead_links": 0,
    "dropped_unverified": 0,
    "duration_s": 94.6
-  },
-  {
-   "at": "2026-12-18T20:16:37Z",
-   "items_total": 292,
-   "new": 0,
-   "sources_ok": 15,
-   "sources_failed": [
-    "Opportunity Desk",
-    "Opportunity Desk - Grants"
-   ],
-   "dropped_dead_links": 0,
-   "dropped_unverified": 0,
-   "duration_s": 121.1
   }
  ]
 }
