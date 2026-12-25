@@ -1,6 +1,18 @@
 {
  "runs": [
   {
+   "at": "2026-12-25T11:39:38Z",
+   "items_total": 500,
+   "new": 0,
+   "sources_ok": 16,
+   "sources_failed": [
+    "FundsforNGOs (2)"
+   ],
+   "dropped_dead_links": 0,
+   "dropped_unverified": 0,
+   "duration_s": 13.6
+  },
+  {
    "at": "2026-12-25T07:24:34Z",
    "items_total": 500,
    "new": 0,
@@ -692,18 +704,6 @@
    "dropped_dead_links": 0,
    "dropped_unverified": 0,
    "duration_s": 167.6
-  },
-  {
-   "at": "2026-12-18T22:44:23Z",
-   "items_total": 292,
-   "new": 0,
-   "sources_ok": 16,
-   "sources_failed": [
-    "Opportunity Desk"
-   ],
-   "dropped_dead_links": 0,
-   "dropped_unverified": 0,
-   "duration_s": 94.6
   }
  ]
 }
