@@ -1,5 +1,39 @@
 {
- "updated_at": "2026-12-24T23:13:10Z",
- "count": 0,
- "items": []
+ "updated_at": "2026-12-25T02:04:29Z",
+ "count": 1,
+ "items": [
+  {
+   "id": "c171d9378cd5e8a3",
+   "title": "BlueDot Impact Deep Field Fellowship 2027 (Funded trip to San Francisco + $10,000 stipend)",
+   "url": "https://opportunitydesk.org/2026/12/25/bluedot-impact-deep-field-fellowship-2027",
+   "source": "Opportunity Desk",
+   "org": "Opportunity Desk",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-25",
+   "deadline": "2027-01-24",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "Deadline: January 24, 2027 Applications for the BlueDot Impact Deep Field Fellowship 2027 are now open. AI companies are trying to build machines that are more capable than all humans at all tasks. If they succeed, it will be the most transformative thing that has ever happened to our species. It could lead to a [...]",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-25",
+   "first_seen": "2026-12-25 02:04",
+   "is_new": true,
+   "escalatable": true
+  }
+ ]
 }

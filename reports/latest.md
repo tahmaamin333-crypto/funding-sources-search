@@ -1,10 +1,19 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-24 23:13 UTC
-- إجمالي الفرص المتاحة: **494**
-- جديد في التشغيل ده: **0**
+- الوقت: 2026-12-25 02:04 UTC
+- إجمالي الفرص المتاحة: **496**
+- جديد في التشغيل ده: **2**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
+
+## جديد مناسب لك
+
+- [AIJN Investigative Story Grants & Mentorship Programme 2027 (up to $10,000)](https://opportunitydesk.org/2026/12/25/aijn-investigative-story-grants-mentorship-programme-2027) — Opportunity Desk - Grants — منحة تمويل — أفريقيا — آخر موعد: 2027-01-25
+
+## كل الجديد
+
+- [AIJN Investigative Story Grants & Mentorship Programme 2027 (up to $10,000)](https://opportunitydesk.org/2026/12/25/aijn-investigative-story-grants-mentorship-programme-2027) — Opportunity Desk - Grants — منحة تمويل — أفريقيا (عالية) — آخر موعد: 2027-01-25
+- [BlueDot Impact Deep Field Fellowship 2027 (Funded trip to San Francisco + $10,000 stipend)](https://opportunitydesk.org/2026/12/25/bluedot-impact-deep-field-fellowship-2027) — Opportunity Desk — زمالة — عالمي (منخفضة) — آخر موعد: 2027-01-24
 
 ## أقرب مواعيد تقديم
 
