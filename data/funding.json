@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-25T02:04:29Z",
- "count": 496,
- "new_count": 1,
+ "updated_at": "2026-12-25T04:58:32Z",
+ "count": 500,
+ "new_count": 3,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -2629,6 +2629,73 @@
    "applicant_type": null
   },
   {
+   "id": "b6d321c85b8a2812",
+   "title": "Elevate Africa Fellowship 2027 for African Professionals",
+   "url": "https://opportunitydesk.org/2026/12/25/elevate-africa-fellowship-2027",
+   "source": "Opportunity Desk",
+   "org": "Opportunity Desk",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": 10,
+   "region_hint": "global",
+   "published": "2026-12-25",
+   "deadline": "2027-01-03",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Deadline: January 3, 2027 Applications are open for the Elevate Africa Fellowship 2027. The Elevate Africa Fellowship (EAF) is a prestigious mid‑career pan‑African leadership program for professionals with a sustained track record of driving positive change across Africa. Designed for mid-career leaders with at least 10 years of experience, EAF helps fellows refine leadership capabilities [...]",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-25",
+   "first_seen": "2026-12-25 04:58",
+   "is_new": true,
+   "escalatable": true
+  },
+  {
+   "id": "209188a7dee60959",
+   "title": "Constellations Fellowship Spring 2027 ($1,000 stipend)",
+   "url": "https://opportunitydesk.org/2026/12/25/constellations-fellowship-spring-2027",
+   "source": "Opportunity Desk",
+   "org": "Opportunity Desk",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-25",
+   "deadline": "2027-01-03",
+   "tags": [
+    "تمويل",
+    "تعليم"
+   ],
+   "summary": "Deadline: January 3, 2027 Applications for the Constellations Fellowship Spring 2027 are open. The Constellations Fellowship offers 12-14 weeks of 100% remote, entry-level career experience in the field of climate change. Fellows gain real-life, hands-on professional development and career-building skills. They are fostering the next generation of climate leaders by connecting students and recent graduates [...]",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-25",
+   "first_seen": "2026-12-25 04:58",
+   "is_new": true,
+   "escalatable": true
+  },
+  {
    "id": "c4989d9aa2a4b738",
    "title": "Johnson & Wales University (JWU) Global Full Tuition Scholarship 2027 in the USA (100% Tuition)",
    "url": "https://www.afterschoolafrica.com/124828/jwu-global-full-tuition-scholarship",
@@ -2731,6 +2798,39 @@
    "first_seen": "2026-12-10 15:51",
    "is_new": false,
    "escalatable": true
+  },
+  {
+   "id": "ace276486858645f",
+   "title": "Women & Girls Accelerator Program (W-GAP) 2027",
+   "url": "https://opportunitydesk.org/2026/12/25/women-girls-accelerator-program-2027",
+   "source": "Opportunity Desk",
+   "org": "Opportunity Desk",
+   "support_type": "مسرعة أعمال",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": 40,
+   "min_age": 25,
+   "region_hint": "global",
+   "published": "2026-12-25",
+   "deadline": "2027-01-04",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "Deadline: January 4, 2027 Applications are open for the Women & Girls Accelerator Program (W-GAP) 2027. The Women and Girls Accelerator Program (W-GAP) is a flagship program of YEPI that supports and accelerates women-owned enterprises by advancing their participation in the entrepreneurship and digital economy. W-GAP is a one-year business accelerator program that will bring [...]",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-25",
+   "first_seen": "2026-12-25 04:58",
+   "is_new": true,
+   "escalatable": false
   },
   {
    "id": "90b5d03330b900ab",
@@ -5691,7 +5791,7 @@
    "link_code": 200,
    "verified_at": "2026-12-25",
    "first_seen": "2026-12-25 02:04",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -5724,7 +5824,7 @@
    "link_code": 200,
    "verified_at": "2026-12-25",
    "first_seen": "2026-12-25 02:04",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -6001,6 +6101,39 @@
    "is_new": false,
    "escalatable": false,
    "applicant_type": null
+  },
+  {
+   "id": "eeaa94636dc1752c",
+   "title": "Physical AI Fellowship 2027 for Startups",
+   "url": "https://opportunitydesk.org/2026/12/25/physical-ai-fellowship-2027",
+   "source": "Opportunity Desk",
+   "org": "Opportunity Desk",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-25",
+   "deadline": "2027-01-29",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "Deadline: January 29, 2027 Applications are invited for the Physical AI Fellowship 2027. The Physical AI Fellowship, powered by AWS, NVIDIA, and MassRobotics, is an 8-week virtual program designed to accelerate high-potential startups at the intersection of robotics and physical AI. Fellows gain access to experts from AWS science and engineering, AWS compute and cloud [...]",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-25",
+   "first_seen": "2026-12-25 04:58",
+   "is_new": true,
+   "escalatable": true
   },
   {
    "id": "0a917f4469d0fc5c",
@@ -17114,5 +17247,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 51
+ "escalatable_count": 54
 }
