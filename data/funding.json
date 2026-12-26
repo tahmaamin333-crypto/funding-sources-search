@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T23:16:42Z",
+ "updated_at": "2026-12-26T02:11:02Z",
  "count": 501,
  "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
@@ -1896,7 +1896,7 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false
   },
   {
    "id": "09e4cd5517bed205",
@@ -2484,7 +2484,7 @@
    "priority": "منخفضة",
    "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
    "link_code": 403,
-   "verified_at": "2026-12-11",
+   "verified_at": "2026-12-26",
    "first_seen": "2026-12-11 12:57",
    "is_new": false,
    "escalatable": false,
@@ -2519,7 +2519,7 @@
    "priority": "منخفضة",
    "link_state": "شغال",
    "link_code": 200,
-   "verified_at": "2026-12-11",
+   "verified_at": "2026-12-26",
    "first_seen": "2026-12-11 03:53",
    "is_new": false,
    "escalatable": false,
@@ -2760,7 +2760,7 @@
    "priority": "منخفضة",
    "link_state": "شغال",
    "link_code": 200,
-   "verified_at": "2026-12-11",
+   "verified_at": "2026-12-26",
    "first_seen": "2026-12-11 17:29",
    "is_new": false,
    "escalatable": false,
@@ -3347,7 +3347,7 @@
    "priority": "متوسطة",
    "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
    "link_code": 403,
-   "verified_at": "2026-12-11",
+   "verified_at": "2026-12-26",
    "first_seen": "2026-12-11 08:55",
    "is_new": false,
    "escalatable": false,
@@ -3760,7 +3760,7 @@
    "priority": "منخفضة",
    "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
    "link_code": 403,
-   "verified_at": "2026-12-11",
+   "verified_at": "2026-12-26",
    "first_seen": "2026-12-11 06:54",
    "is_new": false,
    "escalatable": false
@@ -4861,7 +4861,7 @@
    "priority": "منخفضة",
    "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
    "link_code": 403,
-   "verified_at": "2026-12-11",
+   "verified_at": "2026-12-26",
    "first_seen": "2026-12-11 08:55",
    "is_new": false,
    "escalatable": false,
@@ -6237,7 +6237,7 @@
    "priority": "منخفضة",
    "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
    "link_code": 403,
-   "verified_at": "2026-12-11",
+   "verified_at": "2026-12-26",
    "first_seen": "2026-12-11 06:54",
    "is_new": false,
    "escalatable": false
@@ -6270,7 +6270,7 @@
    "priority": "منخفضة",
    "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
    "link_code": 403,
-   "verified_at": "2026-12-11",
+   "verified_at": "2026-12-26",
    "first_seen": "2026-12-11 06:54",
    "is_new": false,
    "escalatable": false
@@ -7387,7 +7387,7 @@
    "priority": "منخفضة",
    "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
    "link_code": 403,
-   "verified_at": "2026-12-11",
+   "verified_at": "2026-12-26",
    "first_seen": "2026-12-11 06:54",
    "is_new": false,
    "escalatable": false
@@ -7421,7 +7421,7 @@
    "priority": "منخفضة",
    "link_state": "شغال",
    "link_code": 200,
-   "verified_at": "2026-12-11",
+   "verified_at": "2026-12-26",
    "first_seen": "2026-12-11 03:53",
    "is_new": false,
    "escalatable": false,
@@ -8666,7 +8666,7 @@
    "priority": "منخفضة",
    "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
    "link_code": 403,
-   "verified_at": "2026-12-11",
+   "verified_at": "2026-12-26",
    "first_seen": "2026-12-11 08:55",
    "is_new": false,
    "escalatable": false
@@ -8699,7 +8699,7 @@
    "priority": "منخفضة",
    "link_state": "شغال",
    "link_code": 200,
-   "verified_at": "2026-12-11",
+   "verified_at": "2026-12-26",
    "first_seen": "2026-12-11 06:54",
    "is_new": false,
    "escalatable": false
@@ -9311,7 +9311,7 @@
    "priority": "منخفضة",
    "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
    "link_code": 403,
-   "verified_at": "2026-12-11",
+   "verified_at": "2026-12-26",
    "first_seen": "2026-12-11 08:55",
    "is_new": false,
    "escalatable": false
@@ -9381,7 +9381,7 @@
    "priority": "منخفضة",
    "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
    "link_code": 403,
-   "verified_at": "2026-12-11",
+   "verified_at": "2026-12-26",
    "first_seen": "2026-12-11 06:54",
    "is_new": false,
    "escalatable": false
@@ -16324,7 +16324,7 @@
    "link_code": 403,
    "verified_at": "2026-12-25",
    "first_seen": "2026-12-25 23:16",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -17287,5 +17287,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 52
+ "escalatable_count": 51
 }
