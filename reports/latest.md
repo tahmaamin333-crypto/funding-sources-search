@@ -1,14 +1,10 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-26 17:40 UTC
+- الوقت: 2026-12-26 20:35 UTC
 - إجمالي الفرص المتاحة: **503**
-- جديد في التشغيل ده: **1**
+- جديد في التشغيل ده: **0**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
-
-## كل الجديد
-
-- [The British Council Study UK GREAT Scholarships 2027/2028 for postgraduate study in the United Kingdom (£10,000 towards their tuition fee)](https://www.opportunitiesforafricans.com/the-british-council-study-uk-great-scholarships-2027-2028) — Opportunities for Africans — منحة دراسية — أفريقيا (متوسطة)
 
 ## أقرب مواعيد تقديم
 
