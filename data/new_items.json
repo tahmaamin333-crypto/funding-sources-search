@@ -1,5 +1,39 @@
 {
- "updated_at": "2026-12-26T11:04:08Z",
- "count": 0,
- "items": []
+ "updated_at": "2026-12-26T13:32:03Z",
+ "count": 1,
+ "items": [
+  {
+   "id": "69ecb5491bf6ffa4",
+   "title": "The Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program 2027 for public health professionals (Fully Funded)",
+   "url": "https://www.opportunitiesforafricans.com/the-public-health-emergency-preparedness-response-and-recovery-pheprr-fellowship-program-2027",
+   "source": "Opportunities for Africans",
+   "org": "Opportunities for Africans",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": "فرد",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-26",
+   "deadline": "2027-01-31",
+   "tags": [
+    "تمويل",
+    "تعليم"
+   ],
+   "summary": "Application Deadline: 31 January 2027 Applications are now open for the 2027 Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program. The PHEPRR Fellowship is a 6-month training program… The post The Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program 2027 for public health professionals (Fully Funded) appeared first on Opportunities For Africans .",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-26",
+   "first_seen": "2026-12-26 13:32",
+   "is_new": true,
+   "escalatable": true
+  }
+ ]
 }

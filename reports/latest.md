@@ -1,10 +1,14 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-26 11:04 UTC
-- إجمالي الفرص المتاحة: **501**
-- جديد في التشغيل ده: **0**
+- الوقت: 2026-12-26 13:32 UTC
+- إجمالي الفرص المتاحة: **502**
+- جديد في التشغيل ده: **1**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
+
+## كل الجديد
+
+- [The Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program 2027 for public health professionals (Fully Funded)](https://www.opportunitiesforafricans.com/the-public-health-emergency-preparedness-response-and-recovery-pheprr-fellowship-program-2027) — Opportunities for Africans — زمالة — أفريقيا (متوسطة) — آخر موعد: 2027-01-31
 
 ## أقرب مواعيد تقديم
 
