@@ -1,14 +1,14 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-26 13:32 UTC
-- إجمالي الفرص المتاحة: **502**
+- الوقت: 2026-12-26 17:40 UTC
+- إجمالي الفرص المتاحة: **503**
 - جديد في التشغيل ده: **1**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
 ## كل الجديد
 
-- [The Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program 2027 for public health professionals (Fully Funded)](https://www.opportunitiesforafricans.com/the-public-health-emergency-preparedness-response-and-recovery-pheprr-fellowship-program-2027) — Opportunities for Africans — زمالة — أفريقيا (متوسطة) — آخر موعد: 2027-01-31
+- [The British Council Study UK GREAT Scholarships 2027/2028 for postgraduate study in the United Kingdom (£10,000 towards their tuition fee)](https://www.opportunitiesforafricans.com/the-british-council-study-uk-great-scholarships-2027-2028) — Opportunities for Africans — منحة دراسية — أفريقيا (متوسطة)
 
 ## أقرب مواعيد تقديم
 
