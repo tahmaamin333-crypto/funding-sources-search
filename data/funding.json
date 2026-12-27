@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-27T13:37:52Z",
- "count": 508,
- "new_count": 1,
+ "updated_at": "2026-12-27T16:32:49Z",
+ "count": 509,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -3663,6 +3663,39 @@
    "blocked_reason": "شرط السن: لازم مولود في 1 يناير 1998 أو بعده (يعني 29 سنة أو أقل)، وأمين 43"
   },
   {
+   "id": "cc316f41356b7e9e",
+   "title": "2027 ICFJ/ONE Michael Elliott Award for Excellence in African Storytelling (US$5,000 cash prize & professional development program at The Economist’s HQ in London, UK).",
+   "url": "https://www.opportunitiesforafricans.com/2027-icfj-one-michael-elliott-award-for-excellence-in-african-storytelling",
+   "source": "Opportunities for Africans",
+   "org": "Opportunities for Africans",
+   "support_type": "جائزة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-27",
+   "deadline": "2027-01-08",
+   "tags": [
+    "تمويل",
+    "جغرافيا"
+   ],
+   "summary": "Application Deadline: Friday, January 8, 2027. Applications are now open for the 2027 ICFJ/ONE Michael Elliott Award for Excellence in African Storytelling. The International Center for Journalists (ICFJ), the ONE… The post 2027 ICFJ/ONE Michael Elliott Award for Excellence in African Storytelling (US$5,000 cash prize & professional development program at The Economist’s HQ in London, UK). appeared first on Opportunities For Africans .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-27",
+   "first_seen": "2026-12-27 16:32",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
    "id": "2c8ee9fa6c94063d",
    "title": "Europubhealth+ Erasmus Mundus Master’s Scholarships 2027–2029: Application Guide",
    "url": "https://www.afterschoolafrica.com/123920/europubhealth-erasmus-mundus-masters-scholarships",
@@ -4318,8 +4351,9 @@
    "link_code": 200,
    "verified_at": "2026-12-27",
    "first_seen": "2026-12-27 13:37",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "منحة بكالوريوس هندسة للطلبة الدوليين في ستراثكلايد، وجزئية (خصم 15% من المصاريف بس) — مش مناسبة"
   },
   {
    "id": "fd764f12ad5c55de",
@@ -17536,5 +17570,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 52
+ "escalatable_count": 51
 }
