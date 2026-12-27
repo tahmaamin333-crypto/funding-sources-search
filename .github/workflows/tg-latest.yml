@@ -1,0 +1,21 @@
+name: tg-latest
+on:
+  workflow_dispatch:
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: send latest
+        env:
+          T: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          C: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ -z "$T" ] || [ -z "$C" ]; then echo "غير مضبوط"; exit 0; fi
+          F=data/new_items.json
+          N=$(jq '(.items // [])|length' "$F" 2>/dev/null || echo 0)
+          if [ "$N" -eq 0 ]; then F=data/funding.json; N=$(jq '(.items // . // [])|length' "$F" 2>/dev/null || echo 0); LBL="آخر فرص محفوظة"; else LBL="جديد آخر تشغيل"; fi
+          BODY=$(jq -r '(.items // . // [])[:8][] | "• " + (.title // .name // "") + "\n" + (.url // .link // "")' "$F" 2>/dev/null)
+          MSG=$(printf "📌 مصادر التمويل — %s\nعدد الفرص: %s\n\n%s" "$LBL" "$N" "$BODY")
+          curl -sS -X POST "https://api.telegram.org/bot${T}/sendMessage" --data-urlencode "chat_id=${C}" --data-urlencode "text=${MSG}" --data-urlencode "disable_web_page_preview=true" -o /tmp/tg.json
+          jq -c '{ok, message_id: .result.message_id, error: .description}' /tmp/tg.json
