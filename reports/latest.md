@@ -1,10 +1,18 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-27 10:38 UTC
-- إجمالي الفرص المتاحة: **507**
-- جديد في التشغيل ده: **0**
+- الوقت: 2026-12-27 13:37 UTC
+- إجمالي الفرص المتاحة: **508**
+- جديد في التشغيل ده: **1**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
+
+## جديد مناسب لك
+
+- [University of Strathclyde Faculty of Engineering International Scholarship for Undergraduate Study, UK – September 2027](https://www.afterschoolafrica.com/124821/university-of-strathclyde-faculty-of-engineering-international-scholarship) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2027-01-13
+
+## كل الجديد
+
+- [University of Strathclyde Faculty of Engineering International Scholarship for Undergraduate Study, UK – September 2027](https://www.afterschoolafrica.com/124821/university-of-strathclyde-faculty-of-engineering-international-scholarship) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-01-13
 
 ## أقرب مواعيد تقديم
 

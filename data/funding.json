@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-27T10:38:34Z",
- "count": 507,
- "new_count": 0,
+ "updated_at": "2026-12-27T13:37:52Z",
+ "count": 508,
+ "new_count": 1,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -4284,6 +4284,42 @@
    "first_seen": "2026-12-17 06:42",
    "is_new": false,
    "escalatable": false
+  },
+  {
+   "id": "f2f57dbac6230aca",
+   "title": "University of Strathclyde Faculty of Engineering International Scholarship for Undergraduate Study, UK – September 2027",
+   "url": "https://www.afterschoolafrica.com/124821/university-of-strathclyde-faculty-of-engineering-international-scholarship",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-27",
+   "deadline": "2027-01-13",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "University of Strathclyde’s Faculty of Engineering is offering an International Scholarship for eligible undergraduate, self-funded, international (non-EU) students starting full-time courses in September 2027. The scholarship provides a 15% tuition fee reduction each year, typically equivalent to £4,670 in the first year. Application Deadline & Key Dates (September 2027 Intake): UCAS Equal Consideration Deadline: 13 ... Read more After School Africa",
+   "score": 8,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-27",
+   "first_seen": "2026-12-27 13:37",
+   "is_new": true,
+   "escalatable": true
   },
   {
    "id": "fd764f12ad5c55de",
@@ -17500,5 +17536,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 51
+ "escalatable_count": 52
 }
