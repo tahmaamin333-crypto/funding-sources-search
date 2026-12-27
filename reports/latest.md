@@ -1,18 +1,10 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-27 16:32 UTC
+- الوقت: 2026-12-27 19:19 UTC
 - إجمالي الفرص المتاحة: **509**
-- جديد في التشغيل ده: **1**
-- مصادر اتقرأت: 17/17
+- جديد في التشغيل ده: **0**
+- مصادر اتقرأت: 16/17 (فشل: AfriLabs)
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
-
-## جديد مناسب لك
-
-- [2027 ICFJ/ONE Michael Elliott Award for Excellence in African Storytelling (US$5,000 cash prize & professional development program at The Economist’s HQ in London, UK).](https://www.opportunitiesforafricans.com/2027-icfj-one-michael-elliott-award-for-excellence-in-african-storytelling) — Opportunities for Africans — جائزة — أفريقيا — آخر موعد: 2027-01-08
-
-## كل الجديد
-
-- [2027 ICFJ/ONE Michael Elliott Award for Excellence in African Storytelling (US$5,000 cash prize & professional development program at The Economist’s HQ in London, UK).](https://www.opportunitiesforafricans.com/2027-icfj-one-michael-elliott-award-for-excellence-in-african-storytelling) — Opportunities for Africans — جائزة — أفريقيا (عالية) — آخر موعد: 2027-01-08
 
 ## أقرب مواعيد تقديم
 
