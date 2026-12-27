@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-27T02:25:38Z",
+ "updated_at": "2026-12-27T05:22:46Z",
  "count": 507,
- "new_count": 1,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -2069,8 +2069,9 @@
    "link_code": 200,
    "verified_at": "2026-12-27",
    "first_seen": "2026-12-27 02:25",
-   "is_new": true,
-   "escalatable": false
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "للطالبات النيجيريات 20 سنة أو أقل الدارسين في جامعات نيجيريا العامة — أمين مش مؤهل"
   },
   {
    "id": "0bd5ba29209060ba",
@@ -2867,8 +2868,9 @@
    "link_code": 200,
    "verified_at": "2026-12-27",
    "first_seen": "2026-12-27 02:25",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "منحة جزئية 75% من مصاريف MBA كامبريدج + لازم GMAT/GRE وقبول الجامعة، والباقي والمعيشة على المتقدم. الموعد الحقيقي للمنحة 31 مايو 2027 (4 يناير ده جولة قبول MBA)"
   },
   {
    "id": "ace276486858645f",
@@ -4521,8 +4523,9 @@
    "link_code": 200,
    "verified_at": "2026-12-27",
    "first_seen": "2026-12-27 02:25",
-   "is_new": true,
-   "escalatable": false
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "منح ماجستير اقتصاد (رسوم تقديم 100 يورو + باقي المصاريف والمعيشة) — مش زيرو كوست"
   },
   {
    "id": "fb7d5c75818259ac",
@@ -4557,8 +4560,9 @@
    "link_code": 200,
    "verified_at": "2026-12-27",
    "first_seen": "2026-12-27 02:25",
-   "is_new": true,
-   "escalatable": false
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "منحة بكالوريوس هندسة نووية للطلبة الجدد في UNSW وجزئية (AUD 10k/سنة) — مش مناسبة"
   },
   {
    "id": "75ad742d6960da41",
@@ -17496,5 +17500,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 52
+ "escalatable_count": 51
 }
