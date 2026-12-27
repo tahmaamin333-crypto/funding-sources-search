@@ -1,10 +1,24 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-26 23:32 UTC
-- إجمالي الفرص المتاحة: **503**
-- جديد في التشغيل ده: **0**
+- الوقت: 2026-12-27 02:25 UTC
+- إجمالي الفرص المتاحة: **507**
+- جديد في التشغيل ده: **4**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
+
+## جديد مناسب لك
+
+- [UNSW Nuclear Engineering Scholarship and Awards Program in Australia (Up to AUD $10,000/yr)](https://www.afterschoolafrica.com/114549/nuclear-engineering-undergraduate-award) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2027-01-15
+- [Female Scholars Foundation (FSF) University Scholarship 2026 in Nigeria (Full Tuition, Accommodation, Books & Stipend)](https://www.afterschoolafrica.com/100012/female-scholars-foundation-scholarship) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2026-12-31
+- [Cambridge MBA 2027 Boustany Foundation MBA Scholarship & Admissions (75% Tuition + Monaco Internship)](https://www.afterschoolafrica.com/81956/boustany-foundation-cambridge-university-mba-scholarship) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2027-01-04
+- [Barcelona School of Economics (BSE) Master’s Scholarships & Tuition Waivers 2027–2028 in Spain (Up to €18,500–€20,000 Tuition Coverage)](https://www.afterschoolafrica.com/92848/barcelona-school-of-economics-bse-masters-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2027-01-15
+
+## كل الجديد
+
+- [UNSW Nuclear Engineering Scholarship and Awards Program in Australia (Up to AUD $10,000/yr)](https://www.afterschoolafrica.com/114549/nuclear-engineering-undergraduate-award) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-01-15
+- [Female Scholars Foundation (FSF) University Scholarship 2026 in Nigeria (Full Tuition, Accommodation, Books & Stipend)](https://www.afterschoolafrica.com/100012/female-scholars-foundation-scholarship) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2026-12-31
+- [Cambridge MBA 2027 Boustany Foundation MBA Scholarship & Admissions (75% Tuition + Monaco Internship)](https://www.afterschoolafrica.com/81956/boustany-foundation-cambridge-university-mba-scholarship) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-01-04
+- [Barcelona School of Economics (BSE) Master’s Scholarships & Tuition Waivers 2027–2028 in Spain (Up to €18,500–€20,000 Tuition Coverage)](https://www.afterschoolafrica.com/92848/barcelona-school-of-economics-bse-masters-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-01-15
 
 ## أقرب مواعيد تقديم
 

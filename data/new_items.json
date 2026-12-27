@@ -1,5 +1,41 @@
 {
- "updated_at": "2026-12-26T23:32:55Z",
- "count": 0,
- "items": []
+ "updated_at": "2026-12-27T02:25:38Z",
+ "count": 1,
+ "items": [
+  {
+   "id": "ff035493d4d7716e",
+   "title": "Cambridge MBA 2027 Boustany Foundation MBA Scholarship & Admissions (75% Tuition + Monaco Internship)",
+   "url": "https://www.afterschoolafrica.com/81956/boustany-foundation-cambridge-university-mba-scholarship",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-27",
+   "deadline": "2027-01-04",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Applications are now open for the 2024 Boustany Foundation Cambridge University MBA Scholarship. Qualified, interested candidates who want to expand their business knowledge can now submit their applications. Suggested: University Of Glasgow African Excellence Full Tuition Scholarships 2024/2025 For African Students Application Deadline & Key Dates: Round 3: 4 January 2027 Round 4: 22 March ... Read more After School Africa",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-27",
+   "first_seen": "2026-12-27 02:25",
+   "is_new": true,
+   "escalatable": true
+  }
+ ]
 }

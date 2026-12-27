@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-26T23:32:55Z",
- "count": 503,
- "new_count": 0,
+ "updated_at": "2026-12-27T02:25:38Z",
+ "count": 507,
+ "new_count": 1,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -2038,6 +2038,41 @@
    "escalatable": false
   },
   {
+   "id": "9e32f9c452a0f2ea",
+   "title": "Female Scholars Foundation (FSF) University Scholarship 2026 in Nigeria (Full Tuition, Accommodation, Books & Stipend)",
+   "url": "https://www.afterschoolafrica.com/100012/female-scholars-foundation-scholarship",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-27",
+   "deadline": "2026-12-31",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Female Scholars Foundation is a non-profit organization established to provide university sponsorship, guidance, and mentorship to young women in rural communities. The goal is to equip them with the skills and opportunities they need to thrive in modern society and pursue reputable professional careers worldwide. Application Deadline & Key Dates (2026 Cycle): Application Deadline: Thursday, ... Read more After School Africa",
+   "score": 6,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-27",
+   "first_seen": "2026-12-27 02:25",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
    "id": "0bd5ba29209060ba",
    "title": "The Best Oil and Gas Scholarships for Undergraduate Students in Nigeria",
    "url": "https://www.afterschoolafrica.com/124793/oil-and-gas-scholarships",
@@ -2451,7 +2486,7 @@
    "priority": "منخفضة",
    "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
    "link_code": 403,
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-27",
    "first_seen": "2026-12-12 13:23",
    "is_new": false,
    "escalatable": false
@@ -2798,6 +2833,41 @@
    "verified_at": "2026-12-25",
    "first_seen": "2026-12-10 15:51",
    "is_new": false,
+   "escalatable": true
+  },
+  {
+   "id": "ff035493d4d7716e",
+   "title": "Cambridge MBA 2027 Boustany Foundation MBA Scholarship & Admissions (75% Tuition + Monaco Internship)",
+   "url": "https://www.afterschoolafrica.com/81956/boustany-foundation-cambridge-university-mba-scholarship",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-27",
+   "deadline": "2027-01-04",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Applications are now open for the 2024 Boustany Foundation Cambridge University MBA Scholarship. Qualified, interested candidates who want to expand their business knowledge can now submit their applications. Suggested: University Of Glasgow African Excellence Full Tuition Scholarships 2024/2025 For African Students Application Deadline & Key Dates: Round 3: 4 January 2027 Round 4: 22 March ... Read more After School Africa",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-27",
+   "first_seen": "2026-12-27 02:25",
+   "is_new": true,
    "escalatable": true
   },
   {
@@ -4420,6 +4490,77 @@
    "blocked_reason": "منظمات غير حكومية وخيرية أوكرانية بخبرة سنتين+ في مناطق أوكرانية محددة — مش أفراد ومصر مش مؤهلة"
   },
   {
+   "id": "cdea63d1275e31cb",
+   "title": "Barcelona School of Economics (BSE) Master’s Scholarships & Tuition Waivers 2027–2028 in Spain (Up to €18,500–€20,000 Tuition Coverage)",
+   "url": "https://www.afterschoolafrica.com/92848/barcelona-school-of-economics-bse-masters-scholarships",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-27",
+   "deadline": "2027-01-15",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "International students who want to pursue their master’s degree are encouraged to apply for the Barcelona School Of Economics is Offering Fully Funded BSE Scholarships 2025 which offers complete and partial scholarship options for applicants. Apply below: Application Deadline & Key Dates (2027–2028 Entry): First-Round Application & Full Funding Consideration Deadline: Friday, 15 January 2027 ... Read more After School Africa",
+   "score": 6,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-27",
+   "first_seen": "2026-12-27 02:25",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
+   "id": "fb7d5c75818259ac",
+   "title": "UNSW Nuclear Engineering Scholarship and Awards Program in Australia (Up to AUD $10,000/yr)",
+   "url": "https://www.afterschoolafrica.com/114549/nuclear-engineering-undergraduate-award",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-26",
+   "deadline": "2027-01-15",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Students pursuing careers in advanced energy systems and nuclear technologies can apply for the Nuclear Engineering Undergraduate Award 2026 at the University of New South Wales (UNSW). This award targets high-performing undergraduate students in their honours year, aiming to enhance the skilled workforce in the nuclear science and engineering sector amid rising global demand for ... Read more After School Africa",
+   "score": 8,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-27",
+   "first_seen": "2026-12-27 02:25",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
    "id": "75ad742d6960da41",
    "title": "Euroculture Erasmus Mundus Joint Master Scholarships 2027–2029: €1,400 Monthly Application Call",
    "url": "https://www.afterschoolafrica.com/123913/euroculture-erasmus-mundus-joint-master-scholarships",
@@ -5377,7 +5518,7 @@
    "priority": "متوسطة",
    "link_state": "شغال",
    "link_code": 200,
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-27",
    "first_seen": "2026-12-12 10:18",
    "is_new": false,
    "escalatable": false,
@@ -6342,7 +6483,8 @@
    "verified_at": "2026-12-26",
    "first_seen": "2026-12-26 13:32",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false,
+   "blocked_reason": "مخصص لمواطني ومقيمي دول غرب أفريقيا فقط + 5 سنين خبرة في الصحة العامة (أمين في مصر)"
   },
   {
    "id": "a7cffdc1913b0b03",
@@ -10433,7 +10575,7 @@
    "first_seen": "2026-12-26 17:40",
    "is_new": false,
    "escalatable": false,
-   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+   "blocked_reason": "بدون موعد صريح (المواعيد مختلفة حسب الجامعة) + منح دراسات عليا للطلبة بس"
   },
   {
    "id": "9b7b6f4da6e44337",
@@ -16393,7 +16535,7 @@
    "first_seen": "2026-12-25 23:16",
    "is_new": false,
    "escalatable": false,
-   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+   "blocked_reason": "طلبة بس (Students only) والمنظمات والمهنيين مستبعدين من المسابقة"
   },
   {
    "id": "2e1630bb775b39e9",
