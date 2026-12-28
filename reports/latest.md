@@ -1,16 +1,27 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-28 04:05 UTC
-- إجمالي الفرص المتاحة: **512**
-- جديد في التشغيل ده: **3**
+- الوقت: 2026-12-28 06:57 UTC
+- إجمالي الفرص المتاحة: **520**
+- جديد في التشغيل ده: **8**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
+## جديد مناسب لك
+
+- [Open Call for African Women Artists to Showcase Their Work](https://www2.fundsforngos.org/fellowships/open-call-for-african-women-artists-to-showcase-their-work) — FundsforNGOs (2) — فرصة تمويل — أفريقيا
+- [Request for Applications: Alfanar Funding and Support for Local Organisations](https://www2.fundsforngos.org/fellowships/request-for-applications-alfanar-funding-and-support-for-local-organisations) — FundsforNGOs (2) — منحة تمويل — مصر — آخر موعد: 2027-01-22
+- [Call for Applications: Asia House Fellowship](https://www2.fundsforngos.org/fellowships/call-for-applications-asia-house-fellowship) — FundsforNGOs (2) — زمالة — الشرق الأوسط — آخر موعد: 2027-01-31
+
 ## كل الجديد
 
-- [Top 10 Scholarships in Belgium for International Students](https://www.scholars4dev.com/top-10-scholarships-in-belgium-for-international-students) — Scholars4Dev — منحة دراسية — عالمي (متوسطة) — آخر موعد: 2027-02-28
-- [Illinois Wesleyan University International Students Scholarships](https://www.scholars4dev.com/illinois-wesleyan-university-international-students-scholarships) — Scholars4Dev — منحة دراسية — عالمي (متوسطة) — آخر موعد: 2027-03-15
-- [New Scholarships in Belgium, Japan, the UK and the USA](https://www.scholars4dev.com/new-scholarships-in-belgium-japan-the-uk-and-the-usa) — Scholars4Dev — منحة دراسية — دولة: بريطانيا (منخفضة) — آخر موعد: 2027-03-31
+- [Open Call for African Women Artists to Showcase Their Work](https://www2.fundsforngos.org/fellowships/open-call-for-african-women-artists-to-showcase-their-work) — FundsforNGOs (2) — فرصة تمويل — أفريقيا (عالية)
+- [Request for Applications: Alfanar Funding and Support for Local Organisations](https://www2.fundsforngos.org/fellowships/request-for-applications-alfanar-funding-and-support-for-local-organisations) — FundsforNGOs (2) — منحة تمويل — مصر (عالية) — آخر موعد: 2027-01-22
+- [Call for Applications: Asia House Fellowship](https://www2.fundsforngos.org/fellowships/call-for-applications-asia-house-fellowship) — FundsforNGOs (2) — زمالة — الشرق الأوسط (عالية) — آخر موعد: 2027-01-31
+- [Apply Now: Global AI Accelerator for Media Grant Programme](https://www2.fundsforngos.org/fellowships/apply-now-global-ai-accelerator-for-media-grant-programme) — FundsforNGOs (2) — مسرعة أعمال — عالمي (متوسطة)
+- [Call for Applications: International Research Fellowship Programme (Ukraine)](https://www2.fundsforngos.org/fellowships/call-for-applications-international-research-fellowship-programme-ukraine) — FundsforNGOs (2) — زمالة — عالمي (منخفضة) — آخر موعد: 2027-01-15
+- [Call for Applications: Collaboration and Innovation Fund (Ireland)](https://www2.fundsforngos.org/fellowships/collaboration-and-incall-for-applications-collaboration-and-innovation-fund-irelandnovation-fund-2027-supporting-adult-literacy-and) — FundsforNGOs (2) — منحة تمويل — دولة: أيرلندا (منخفضة) — آخر موعد: 2027-01-28
+- [Call for Applications: Critical and Digital Technologies (Denmark)](https://www2.fundsforngos.org/fellowships/call-for-applications-critical-and-digital-technologies-denmark) — FundsforNGOs (2) — فرصة تمويل — دولة: الدنمارك (منخفضة) — آخر موعد: 2027-03-02
+- [Call for Proposals: Biosolutions Grand Solutions (Denmark)](https://www2.fundsforngos.org/fellowships/call-for-proposals-biosolutions-grand-solutions-denmark) — FundsforNGOs (2) — فرصة تمويل — دولة: الدنمارك (منخفضة) — آخر موعد: 2027-03-02
 
 ## أقرب مواعيد تقديم
 
