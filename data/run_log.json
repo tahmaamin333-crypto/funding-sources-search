@@ -1,6 +1,16 @@
 {
  "runs": [
   {
+   "at": "2026-12-28T21:08:19Z",
+   "items_total": 513,
+   "new": 0,
+   "sources_ok": 17,
+   "sources_failed": [],
+   "dropped_dead_links": 0,
+   "dropped_unverified": 0,
+   "duration_s": 11.7
+  },
+  {
    "at": "2026-12-28T18:15:58Z",
    "items_total": 513,
    "new": 3,
@@ -648,22 +658,6 @@
    "dropped_dead_links": 0,
    "dropped_unverified": 0,
    "duration_s": 15.1
-  },
-  {
-   "at": "2026-12-22T04:53:11Z",
-   "items_total": 330,
-   "new": 1,
-   "sources_ok": 12,
-   "sources_failed": [
-    "FundsforNGOs",
-    "FundsforNGOs (2)",
-    "Opportunity Desk - Grants",
-    "AfterSchoolAfrica",
-    "AfriLabs"
-   ],
-   "dropped_dead_links": 0,
-   "dropped_unverified": 0,
-   "duration_s": 116.8
   }
  ]
 }

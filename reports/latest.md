@@ -1,20 +1,10 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-28 18:15 UTC
+- الوقت: 2026-12-28 21:08 UTC
 - إجمالي الفرص المتاحة: **513**
-- جديد في التشغيل ده: **3**
-- مصادر اتقرأت: 14/17 (فشل: FundsforNGOs, FundsforNGOs (2), AfriLabs)
+- جديد في التشغيل ده: **0**
+- مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
-
-## جديد مناسب لك
-
-- [Rochas Foundation WAEC and JAMB Examination Fee Support Programme 2027 in Nigeria (1,000 Fee-Waiver Places)](https://www.afterschoolafrica.com/124968/rochas-foundation-waec-and-jamb-examination-fee-support-programme) — AfterSchoolAfrica — برنامج تدريب — أفريقيا — آخر موعد: 2027-01-08
-
-## كل الجديد
-
-- [Rochas Foundation WAEC and JAMB Examination Fee Support Programme 2027 in Nigeria (1,000 Fee-Waiver Places)](https://www.afterschoolafrica.com/124968/rochas-foundation-waec-and-jamb-examination-fee-support-programme) — AfterSchoolAfrica — برنامج تدريب — أفريقيا (عالية) — آخر موعد: 2027-01-08
-- [K-12 Formative Education Grant Competition 2027 (up to $40,000 in grants)](https://opportunitydesk.org/2026/12/28/k-12-formative-education-grant-competition-2027) — Opportunity Desk - Grants — منحة تمويل — عالمي (متوسطة) — آخر موعد: 2027-01-10
-- [Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program 2027](https://opportunitydesk.org/2026/12/28/pheprr-fellowship-program-2027) — Opportunity Desk — زمالة — دولة: أمريكا (منخفضة) — آخر موعد: 2027-01-31
 
 ## أقرب مواعيد تقديم
 

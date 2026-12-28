@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-28T18:15:58Z",
+ "updated_at": "2026-12-28T21:08:19Z",
  "count": 513,
- "new_count": 1,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -3625,7 +3625,7 @@
    "link_code": 200,
    "verified_at": "2026-12-28",
    "first_seen": "2026-12-28 18:15",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -3937,7 +3937,7 @@
    "link_code": 200,
    "verified_at": "2026-12-28",
    "first_seen": "2026-12-28 18:15",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -6658,8 +6658,9 @@
    "link_code": 200,
    "verified_at": "2026-12-28",
    "first_seen": "2026-12-28 18:15",
-   "is_new": true,
-   "escalatable": false
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "مخصص لمقيمي دول غرب أفريقيا + 5 سنين خبرة في الصحة العامة (نسخة تانية من نفس الإعلان)"
   },
   {
    "id": "78f0d3335e824a71",
