@@ -475,6 +475,9 @@ def collect(sources):
                 log(f"  ! {src['name']}: تعذر قراءة الـfeed ({e})")
                 continue
             for r in rows:
+                if ARTICLE_PATH_RE.search(r.get("url") or ""):
+                    ARTICLE_SKIPS.append((r["url"], src["name"]))
+                    continue
                 r["source_name"] = src["name"]
                 r["source_url"] = src["url"]
                 r["region_hint"] = src.get("region", "global")
@@ -494,6 +497,9 @@ def collect(sources):
                 rows = []
                 log(f"  ! {api['name']}: تعذر قراءة الـJSON ({e})")
             for r in rows:
+                if ARTICLE_PATH_RE.search(r.get("url") or ""):
+                    ARTICLE_SKIPS.append((r["url"], api["name"]))
+                    continue
                 r["source_name"] = api["name"]
                 r["source_url"] = api["url"]
                 r["region_hint"] = api.get("region", "global")
@@ -506,6 +512,10 @@ def collect(sources):
 
 # ---------- أدوات مساعدة ----------
 TRACK_RE = re.compile(r"[?&](utm_[^=&]+|fbclid|gclid|mc_cid|mc_eid)=[^&]*")
+
+# مسار المقالات الإرشادية (مش فرص تقديم) — فلتر بنمط المسار مش العنوان
+ARTICLE_PATH_RE = re.compile(r"/articles-searching-grants-and-donors/", re.I)
+ARTICLE_SKIPS = []
 
 
 def canon_url(url):
@@ -797,6 +807,26 @@ def main():
         "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
         "items": keep,
     })
+    # المقالات/الأدلة المستبعدة تتسجل في blocked.json عشان نعرف لو مصدر بدأ يضخ مقالات
+    if ARTICLE_SKIPS:
+        bpath = os.path.join(DATA, "blocked.json")
+        bdoc = load_json(bpath, {})
+        bmap = bdoc.get("blocked")
+        if not isinstance(bmap, dict):
+            bmap = {}
+        added_articles = 0
+        for sk_url, sk_src in ARTICLE_SKIPS:
+            key = (sk_url or "").strip()
+            if not key or key in bmap:
+                continue
+            bmap[key] = {"reason": "مقال أو دليل — مش فرصة", "date": started.strftime("%Y-%m-%d")}
+            added_articles += 1
+        if added_articles:
+            bdoc["blocked"] = bmap
+            bdoc.setdefault("note", "حجب التصعيد: الفرص اللي مش مناسبة لأمين نهائيًا أو مش فرصة أصلًا")
+            write_json(bpath, bdoc)
+            log(f"مقالات مستبعدة: {added_articles} اتسجلت في blocked.json")
+
     write_json(os.path.join(DATA, "new_items.json"), {
         "updated_at": started.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "count": len(new_items),
