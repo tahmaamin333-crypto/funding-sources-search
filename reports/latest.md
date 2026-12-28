@@ -1,21 +1,21 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-28 09:54 UTC
-- إجمالي الفرص المتاحة: **524**
-- جديد في التشغيل ده: **4**
+- الوقت: 2026-12-28 12:47 UTC
+- إجمالي الفرص المتاحة: **527**
+- جديد في التشغيل ده: **3**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
 ## جديد مناسب لك
 
-- [Call for Proposals: EU CERC Grants for Business Support Organisations Advancing Circular Economy](https://www2.fundsforngos.org/fellowships/call-for-proposals-eu-cerc-grants-for-business-support-organisations-advancing-circular-economy) — FundsforNGOs (2) — منحة تمويل — أفريقيا
+- [FASPE Fellowship 2027 in Germany and Poland (Fully Funded)](https://www.afterschoolafrica.com/124959/faspe-fellowship) — AfterSchoolAfrica — زمالة — أفريقيا — آخر موعد: 2027-01-03
+- [University College London (UCL) Research Excellence Scholarship 2027/28 in the UK (Up to 40 Fully Funded PhD Awards, £23,805+ Stipend & £1,200 Research Grant)](https://www.afterschoolafrica.com/124952/ucl-research-excellence-scholarship) — AfterSchoolAfrica — منحة دراسية — أفريقيا
 
 ## كل الجديد
 
-- [Call for Proposals: EU CERC Grants for Business Support Organisations Advancing Circular Economy](https://www2.fundsforngos.org/fellowships/call-for-proposals-eu-cerc-grants-for-business-support-organisations-advancing-circular-economy) — FundsforNGOs (2) — منحة تمويل — أفريقيا (عالية)
-- [Call for Proposals: IOM Consultancy to Assess Online Recruitment into Cyber-Scam Trafficking (Ethiopia)](https://www2.fundsforngos.org/fellowships/call-for-proposals-iom-consultancy-to-assess-online-recruitment-into-cyber-scam-trafficking-ethiopia) — FundsforNGOs (2) — فرصة تمويل — عالمي (متوسطة)
-- [Call for Proposals: Building STEM Pathways from School to Digital and Innovation Ecosystems for Girls in Kigoma (Tanzania)](https://www2.fundsforngos.org/fellowships/call-for-proposals-building-stem-pathways-from-school-to-digital-and-innovation-ecosystems-for-girls-in-kigoma-tanzania) — FundsforNGOs (2) — فرصة تمويل — دولة: تنزانيا (منخفضة)
-- [Applications Open for Community Development Fund Support (Zambia)](https://www2.fundsforngos.org/individuals/applications-open-for-community-development-fund-support-zambia) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
+- [FASPE Fellowship 2027 in Germany and Poland (Fully Funded)](https://www.afterschoolafrica.com/124959/faspe-fellowship) — AfterSchoolAfrica — زمالة — أفريقيا (عالية) — آخر موعد: 2027-01-03
+- [University College London (UCL) Research Excellence Scholarship 2027/28 in the UK (Up to 40 Fully Funded PhD Awards, £23,805+ Stipend & £1,200 Research Grant)](https://www.afterschoolafrica.com/124952/ucl-research-excellence-scholarship) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية)
+- [Applications Open for Community Development Fund Support (Zambia)](https://www.fundsforngos.org/how-to-apply/applications-open-for-community-development-fund-support-zambia) — FundsforNGOs — منحة تمويل — عالمي (منخفضة)
 
 ## أقرب مواعيد تقديم
 
