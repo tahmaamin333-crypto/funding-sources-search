@@ -1,5 +1,40 @@
 {
- "updated_at": "2026-12-28T15:42:34Z",
- "count": 0,
- "items": []
+ "updated_at": "2026-12-28T18:15:58Z",
+ "count": 1,
+ "items": [
+  {
+   "id": "faf03969858537b8",
+   "title": "K-12 Formative Education Grant Competition 2027 (up to $40,000 in grants)",
+   "url": "https://opportunitydesk.org/2026/12/28/k-12-formative-education-grant-competition-2027",
+   "source": "Opportunity Desk - Grants",
+   "org": "Opportunity Desk - Grants",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": "فرد",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-28",
+   "deadline": "2027-01-10",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم"
+   ],
+   "summary": "Deadline: January 10, 2027 Applications are open for the K-12 Formative Education Grant Competition 2027. The Transformative Education Lab (TLab) at Boston College invites K–12 educators and school professionals worldwide to apply for the inaugural Formative Education Grant Competition. This grant honors the many ways educators help students grow not only in knowledge, but as [...]",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-28",
+   "first_seen": "2026-12-28 18:15",
+   "is_new": true,
+   "escalatable": true
+  }
+ ]
 }
