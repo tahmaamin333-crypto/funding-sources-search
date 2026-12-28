@@ -1,5 +1,41 @@
 {
- "updated_at": "2026-12-27T22:18:44Z",
- "count": 0,
- "items": []
+ "updated_at": "2026-12-28T01:12:13Z",
+ "count": 1,
+ "items": [
+  {
+   "id": "e633cd1eaba5dc8f",
+   "title": "Bert C. Bach Fine & Performing Arts Scholars Program 2027/28 at ETSU, USA (Up to US$5,000/Year, 20 Spots)",
+   "url": "https://www.afterschoolafrica.com/124981/bert-c-bach-fine-performing-arts-scholars-program-2027-28-at-etsu-usa-up-to-us5000-year-20-spots",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "برنامج تدريب",
+   "eligible": "open to applicants already accepted to ETSU who will be incoming first-time first years (freshmen)",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": "فرد",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-28",
+   "deadline": "2027-03-01",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "The East Tennessee State University (ETSU) Bert C. Bach Fine & Performing Arts Scholars programme offers 20 scholarships each year for fall matriculation. The application deadline is March 1st for the following Fall semester, and is currently only open to applicants already accepted to ETSU who will be incoming first-time first years (freshmen). Application Deadline ... Read more After School Africa",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-28",
+   "first_seen": "2026-12-28 01:12",
+   "is_new": true,
+   "escalatable": true
+  }
+ ]
 }
