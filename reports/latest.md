@@ -1,21 +1,16 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-28 01:12 UTC
-- إجمالي الفرص المتاحة: **509**
+- الوقت: 2026-12-28 04:05 UTC
+- إجمالي الفرص المتاحة: **512**
 - جديد في التشغيل ده: **3**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
-## جديد مناسب لك
-
-- [Bert C. Bach Fine & Performing Arts Scholars Program 2027/28 at ETSU, USA (Up to US$5,000/Year, 20 Spots)](https://www.afterschoolafrica.com/124981/bert-c-bach-fine-performing-arts-scholars-program-2027-28-at-etsu-usa-up-to-us5000-year-20-spots) — AfterSchoolAfrica — برنامج تدريب — أفريقيا — آخر موعد: 2027-03-01
-- [Leeds Conservatoire Undergraduate Principal’s Scholarships 2027 in the UK (£5,000 Tuition Waiver for International Music & Drama Students)](https://www.afterschoolafrica.com/124980/leeds-conservatoire-undergraduate-principals-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2027-04-30
-
 ## كل الجديد
 
-- [Bert C. Bach Fine & Performing Arts Scholars Program 2027/28 at ETSU, USA (Up to US$5,000/Year, 20 Spots)](https://www.afterschoolafrica.com/124981/bert-c-bach-fine-performing-arts-scholars-program-2027-28-at-etsu-usa-up-to-us5000-year-20-spots) — AfterSchoolAfrica — برنامج تدريب — أفريقيا (عالية) — آخر موعد: 2027-03-01
-- [Leeds Conservatoire Undergraduate Principal’s Scholarships 2027 in the UK (£5,000 Tuition Waiver for International Music & Drama Students)](https://www.afterschoolafrica.com/124980/leeds-conservatoire-undergraduate-principals-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-04-30
-- [York Science Scholars Award (YSSA) 2027 at York University, Canada (C$10,000 in Two Instalments + 12-Week Paid Summer Research)](https://www.afterschoolafrica.com/124978/york-science-scholars-award-yssa) — AfterSchoolAfrica — جائزة — أفريقيا (منخفضة) — آخر موعد: 2027-02-23
+- [Top 10 Scholarships in Belgium for International Students](https://www.scholars4dev.com/top-10-scholarships-in-belgium-for-international-students) — Scholars4Dev — منحة دراسية — عالمي (متوسطة) — آخر موعد: 2027-02-28
+- [Illinois Wesleyan University International Students Scholarships](https://www.scholars4dev.com/illinois-wesleyan-university-international-students-scholarships) — Scholars4Dev — منحة دراسية — عالمي (متوسطة) — آخر موعد: 2027-03-15
+- [New Scholarships in Belgium, Japan, the UK and the USA](https://www.scholars4dev.com/new-scholarships-in-belgium-japan-the-uk-and-the-usa) — Scholars4Dev — منحة دراسية — دولة: بريطانيا (منخفضة) — آخر موعد: 2027-03-31
 
 ## أقرب مواعيد تقديم
 

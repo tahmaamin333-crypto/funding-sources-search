@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T01:12:13Z",
- "count": 509,
+ "updated_at": "2026-12-28T04:05:55Z",
+ "count": 512,
  "new_count": 1,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
@@ -8538,8 +8538,9 @@
    "link_code": 200,
    "verified_at": "2026-12-28",
    "first_seen": "2026-12-28 01:12",
-   "is_new": true,
-   "escalatable": false
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "منحة بكالوريوس للطلبة الجدد في جامعة يورك كندا + سقف سن 30 — أمين 43"
   },
   {
    "id": "d676b3e1b5b92e3a",
@@ -8639,6 +8640,40 @@
    "is_new": false,
    "escalatable": false,
    "applicant_type": null
+  },
+  {
+   "id": "f2504bd56dd448ca",
+   "title": "Top 10 Scholarships in Belgium for International Students",
+   "url": "https://www.scholars4dev.com/top-10-scholarships-in-belgium-for-international-students",
+   "source": "Scholars4Dev",
+   "org": "Scholars4Dev",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "developing",
+   "published": "2026-12-28",
+   "deadline": "2027-02-28",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم"
+   ],
+   "summary": "Do you want to study in Belgium in 2027? Know more about the top scholarships in Belgium for international students, from the Belgian and Flemish governments, Belgian universities and foundations. Read more » The post Top 10 Scholarships in Belgium for International Students first appeared on Scholars4DeV .",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-28",
+   "first_seen": "2026-12-28 04:05",
+   "is_new": true,
+   "escalatable": false
   },
   {
    "id": "48abf825f506643f",
@@ -8816,8 +8851,9 @@
    "link_code": 200,
    "verified_at": "2026-12-28",
    "first_seen": "2026-12-28 01:12",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "منحة بكالوريوس فنون أداء في ETSU أمريكا — مش مجال أمين"
   },
   {
    "id": "2c008c472f6046bd",
@@ -9361,6 +9397,40 @@
    "applicant_type": null
   },
   {
+   "id": "70249dfcf910725d",
+   "title": "Illinois Wesleyan University International Students Scholarships",
+   "url": "https://www.scholars4dev.com/illinois-wesleyan-university-international-students-scholarships",
+   "source": "Scholars4Dev",
+   "org": "Scholars4Dev",
+   "support_type": "منحة دراسية",
+   "eligible": "open to international students from all countries",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "developing",
+   "published": "2026-12-28",
+   "deadline": "2027-03-15",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم"
+   ],
+   "summary": "2027 Illinois Wesleyan University Scholarships are open to international students from all countries. The merit scholarships of US$15,000 to US$38,000 a year and two full-tuition President's Scholarships are towards a Bachelor's degree at Illinois Wesleyan University in the USA. The preferred deadline is 15 March 2027 for courses starting Fall 2027. Read more » The post Illinois Wesleyan University International Students Scholarships first appeared on Scholars4DeV .",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-28",
+   "first_seen": "2026-12-28 04:05",
+   "is_new": true,
+   "escalatable": true
+  },
+  {
    "id": "f4288e7bea993ee8",
    "title": "Call for Applications: ZMINA:Resilience Support for International Showcasing of Co-Creation Projects Round 3",
    "url": "https://www2.fundsforngos.org/arts-culture-2/call-for-applications-zminaresilience-support-for-international-showcasing-of-co-creation-projects-round-3",
@@ -9567,6 +9637,39 @@
    "is_new": false,
    "escalatable": false,
    "blocked_reason": "لازم ترشيح من اللجنة الوطنية لليونسكو أو منظمة شريكة رسميًا — مش تقديم فردي مباشر"
+  },
+  {
+   "id": "acf2a14e187542c6",
+   "title": "New Scholarships in Belgium, Japan, the UK and the USA",
+   "url": "https://www.scholars4dev.com/new-scholarships-in-belgium-japan-the-uk-and-the-usa",
+   "source": "Scholars4Dev",
+   "org": "Scholars4Dev",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دولة: بريطانيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "developing",
+   "published": "2026-12-28",
+   "deadline": "2027-03-31",
+   "tags": [
+    "تمويل",
+    "تعليم"
+   ],
+   "summary": "The latest scholarships added or updated on Scholars4Dev, with the most generous and most widely open first. UNICAF Scholarships for Online Degrees at UK Universities UNICAF Do you want to pursue a UK Master’s degree online? More than $100 million worth of Unicaf scholarships have been awarded to over 80,000 students around the world so […] The post New Scholarships in Belgium, Japan, the UK and the USA first appeared on Scholars4DeV .",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-28",
+   "first_seen": "2026-12-28 04:05",
+   "is_new": true,
+   "escalatable": false
   },
   {
    "id": "b89169fc93d88e65",
@@ -9908,8 +10011,9 @@
    "link_code": 200,
    "verified_at": "2026-12-28",
    "first_seen": "2026-12-28 01:12",
-   "is_new": true,
-   "escalatable": false
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "منحة بكالوريوس موسيقى ودراما في ليدز — مش مجال أمين"
   },
   {
    "id": "8e807675b1277ebb",
