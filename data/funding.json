@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-28T06:57:11Z",
- "count": 520,
- "new_count": 2,
+ "updated_at": "2026-12-28T09:54:27Z",
+ "count": 524,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -4487,7 +4487,7 @@
    "link_code": 403,
    "verified_at": "2026-12-28",
    "first_seen": "2026-12-28 06:57",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -5626,8 +5626,9 @@
    "link_code": 403,
    "verified_at": "2026-12-28",
    "first_seen": "2026-12-28 06:57",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "لمنظمات مسجلة قانونيًا في مصر والأردن ولبنان — أمين مفيش عنده كيان مسجل"
   },
   {
    "id": "01f002737f46911f",
@@ -6210,7 +6211,7 @@
    "link_code": 403,
    "verified_at": "2026-12-28",
    "first_seen": "2026-12-28 06:57",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -6553,8 +6554,9 @@
    "link_code": 403,
    "verified_at": "2026-12-28",
    "first_seen": "2026-12-28 06:57",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "لل مهنيين في بداية مشوارهم (early-career) — أمين بخبرة 15 سنة"
   },
   {
    "id": "69ecb5491bf6ffa4",
@@ -9189,8 +9191,9 @@
    "link_code": 403,
    "verified_at": "2026-12-28",
    "first_seen": "2026-12-28 06:57",
-   "is_new": true,
-   "escalatable": false
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "صندوق ابتكار دنماركي لمشاريع مؤسسات وشركات — محتاج كيان"
   },
   {
    "id": "1087c535beb05fe5",
@@ -9222,8 +9225,9 @@
    "link_code": 403,
    "verified_at": "2026-12-28",
    "first_seen": "2026-12-28 06:57",
-   "is_new": true,
-   "escalatable": false
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "صندوق ابتكار دنماركي لمشاريع مؤسسات — محتاج كيان"
   },
   {
    "id": "52c13a1bcf2bc77d",
@@ -10926,6 +10930,145 @@
    "escalatable": false
   },
   {
+   "id": "c84e25f45f103d47",
+   "title": "Applications Open for Community Development Fund Support (Zambia)",
+   "url": "https://www2.fundsforngos.org/individuals/applications-open-for-community-development-fund-support-zambia",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-28",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تعليم"
+   ],
+   "summary": "Mazabuka Municipal Council invites applications for the 2027 Constituency Development Fund (CDF) to support education, vocational training, economic empowerment and community development in Zambia. The funding programme covers secondary school bursaries, skills development bursaries, empowerment grants and community projects, with applications submitted through an online application process. Opportunity at a Glance Opportunity: 2027 Constituency Development... [Read More] The post Applications Open for Community Development Fund Support (Zambia) first appeared on fundsforNGOs .",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-28",
+   "first_seen": "2026-12-28 09:54",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+  },
+  {
+   "id": "c5fb5d9cf8695b60",
+   "title": "Call for Proposals: Building STEM Pathways from School to Digital and Innovation Ecosystems for Girls in Kigoma (Tanzania)",
+   "url": "https://www2.fundsforngos.org/fellowships/call-for-proposals-building-stem-pathways-from-school-to-digital-and-innovation-ecosystems-for-girls-in-kigoma-tanzania",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دولة: تنزانيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-28",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "تعليم"
+   ],
+   "summary": "Enabel invites eligible public actors, private nonprofit organisations and foundations to submit proposals that strengthen girls’ participation, confidence and sustained engagement in Science, Technology, Engineering and Mathematics (STEM) and Information and Communication Technology (ICT) in Kigoma Region, Tanzania. Grants ranging from EUR 50,000 to EUR 75,000 are available to support practical learning, mentoring, skills development,... [Read More] The post Call for Proposals: Building STEM Pathways from School to Digital and Innovation Ecosystems for Girls in Kigoma (Tanzania) first appeared on fundsforNGOs .",
+   "score": 6,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-28",
+   "first_seen": "2026-12-28 09:54",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+  },
+  {
+   "id": "f64b4e50a3e8c3ab",
+   "title": "Call for Proposals: IOM Consultancy to Assess Online Recruitment into Cyber-Scam Trafficking (Ethiopia)",
+   "url": "https://www2.fundsforngos.org/fellowships/call-for-proposals-iom-consultancy-to-assess-online-recruitment-into-cyber-scam-trafficking-ethiopia",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "فرصة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": "فرد",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-28",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "جغرافيا"
+   ],
+   "summary": "The International Organization for Migration (IOM) invites qualified individuals, teams, NGOs, research organisations and private companies to conduct an assessment of online recruitment practices targeting Ethiopian nationals for trafficking into cyber-scam centres in Southeast Asia. With a maximum budget of £30,000, the consultancy aims to strengthen the evidence base on digital recruitment practices and inform... [Read More] The post Call for Proposals: IOM Consultancy to Assess Online Recruitment into Cyber-Scam Trafficking (Ethiopia) first appeared on fundsforNGOs .",
+   "score": 7,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-28",
+   "first_seen": "2026-12-28 09:54",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+  },
+  {
+   "id": "1891811fdf61d484",
+   "title": "Call for Proposals: EU CERC Grants for Business Support Organisations Advancing Circular Economy",
+   "url": "https://www2.fundsforngos.org/fellowships/call-for-proposals-eu-cerc-grants-for-business-support-organisations-advancing-circular-economy",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-28",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "The EU Circular Economy Resource Centre (EU CERC) has launched a Call for Proposals to select two Business Support Organisations (BSOs) to implement business development programmes supporting circular economy enterprises in West Africa. With a total funding allocation of EUR 200,000, the initiative offers grants ranging from EUR 80,000 to EUR 100,000 to eligible organisations... [Read More] The post Call for Proposals: EU CERC Grants for Business Support Organisations Advancing Circular Economy first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-28",
+   "first_seen": "2026-12-28 09:54",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+  },
+  {
    "id": "5611f6da5c8a1ca6",
    "title": "Open Call for African Women Artists to Showcase Their Work",
    "url": "https://www2.fundsforngos.org/fellowships/open-call-for-african-women-artists-to-showcase-their-work",
@@ -10957,9 +11100,9 @@
    "link_code": 403,
    "verified_at": "2026-12-28",
    "first_seen": "2026-12-28 06:57",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
-   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+   "blocked_reason": "جايزة فنية للنساء فقط — أمين مش مؤهل"
   },
   {
    "id": "004c754c80d9c2c1",
@@ -10993,9 +11136,9 @@
    "link_code": 403,
    "verified_at": "2026-12-28",
    "first_seen": "2026-12-28 06:57",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
-   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+   "blocked_reason": "لمؤسسات إعلامية — محتاج كيان، ومفيش موعد صريح"
   },
   {
    "id": "ca19e879f53a7c7a",
@@ -17950,5 +18093,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 53
+ "escalatable_count": 51
 }

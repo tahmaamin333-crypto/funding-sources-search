@@ -1,27 +1,21 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-28 06:57 UTC
-- إجمالي الفرص المتاحة: **520**
-- جديد في التشغيل ده: **8**
+- الوقت: 2026-12-28 09:54 UTC
+- إجمالي الفرص المتاحة: **524**
+- جديد في التشغيل ده: **4**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
 ## جديد مناسب لك
 
-- [Open Call for African Women Artists to Showcase Their Work](https://www2.fundsforngos.org/fellowships/open-call-for-african-women-artists-to-showcase-their-work) — FundsforNGOs (2) — فرصة تمويل — أفريقيا
-- [Request for Applications: Alfanar Funding and Support for Local Organisations](https://www2.fundsforngos.org/fellowships/request-for-applications-alfanar-funding-and-support-for-local-organisations) — FundsforNGOs (2) — منحة تمويل — مصر — آخر موعد: 2027-01-22
-- [Call for Applications: Asia House Fellowship](https://www2.fundsforngos.org/fellowships/call-for-applications-asia-house-fellowship) — FundsforNGOs (2) — زمالة — الشرق الأوسط — آخر موعد: 2027-01-31
+- [Call for Proposals: EU CERC Grants for Business Support Organisations Advancing Circular Economy](https://www2.fundsforngos.org/fellowships/call-for-proposals-eu-cerc-grants-for-business-support-organisations-advancing-circular-economy) — FundsforNGOs (2) — منحة تمويل — أفريقيا
 
 ## كل الجديد
 
-- [Open Call for African Women Artists to Showcase Their Work](https://www2.fundsforngos.org/fellowships/open-call-for-african-women-artists-to-showcase-their-work) — FundsforNGOs (2) — فرصة تمويل — أفريقيا (عالية)
-- [Request for Applications: Alfanar Funding and Support for Local Organisations](https://www2.fundsforngos.org/fellowships/request-for-applications-alfanar-funding-and-support-for-local-organisations) — FundsforNGOs (2) — منحة تمويل — مصر (عالية) — آخر موعد: 2027-01-22
-- [Call for Applications: Asia House Fellowship](https://www2.fundsforngos.org/fellowships/call-for-applications-asia-house-fellowship) — FundsforNGOs (2) — زمالة — الشرق الأوسط (عالية) — آخر موعد: 2027-01-31
-- [Apply Now: Global AI Accelerator for Media Grant Programme](https://www2.fundsforngos.org/fellowships/apply-now-global-ai-accelerator-for-media-grant-programme) — FundsforNGOs (2) — مسرعة أعمال — عالمي (متوسطة)
-- [Call for Applications: International Research Fellowship Programme (Ukraine)](https://www2.fundsforngos.org/fellowships/call-for-applications-international-research-fellowship-programme-ukraine) — FundsforNGOs (2) — زمالة — عالمي (منخفضة) — آخر موعد: 2027-01-15
-- [Call for Applications: Collaboration and Innovation Fund (Ireland)](https://www2.fundsforngos.org/fellowships/collaboration-and-incall-for-applications-collaboration-and-innovation-fund-irelandnovation-fund-2027-supporting-adult-literacy-and) — FundsforNGOs (2) — منحة تمويل — دولة: أيرلندا (منخفضة) — آخر موعد: 2027-01-28
-- [Call for Applications: Critical and Digital Technologies (Denmark)](https://www2.fundsforngos.org/fellowships/call-for-applications-critical-and-digital-technologies-denmark) — FundsforNGOs (2) — فرصة تمويل — دولة: الدنمارك (منخفضة) — آخر موعد: 2027-03-02
-- [Call for Proposals: Biosolutions Grand Solutions (Denmark)](https://www2.fundsforngos.org/fellowships/call-for-proposals-biosolutions-grand-solutions-denmark) — FundsforNGOs (2) — فرصة تمويل — دولة: الدنمارك (منخفضة) — آخر موعد: 2027-03-02
+- [Call for Proposals: EU CERC Grants for Business Support Organisations Advancing Circular Economy](https://www2.fundsforngos.org/fellowships/call-for-proposals-eu-cerc-grants-for-business-support-organisations-advancing-circular-economy) — FundsforNGOs (2) — منحة تمويل — أفريقيا (عالية)
+- [Call for Proposals: IOM Consultancy to Assess Online Recruitment into Cyber-Scam Trafficking (Ethiopia)](https://www2.fundsforngos.org/fellowships/call-for-proposals-iom-consultancy-to-assess-online-recruitment-into-cyber-scam-trafficking-ethiopia) — FundsforNGOs (2) — فرصة تمويل — عالمي (متوسطة)
+- [Call for Proposals: Building STEM Pathways from School to Digital and Innovation Ecosystems for Girls in Kigoma (Tanzania)](https://www2.fundsforngos.org/fellowships/call-for-proposals-building-stem-pathways-from-school-to-digital-and-innovation-ecosystems-for-girls-in-kigoma-tanzania) — FundsforNGOs (2) — فرصة تمويل — دولة: تنزانيا (منخفضة)
+- [Applications Open for Community Development Fund Support (Zambia)](https://www2.fundsforngos.org/individuals/applications-open-for-community-development-fund-support-zambia) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
 
 ## أقرب مواعيد تقديم
 
