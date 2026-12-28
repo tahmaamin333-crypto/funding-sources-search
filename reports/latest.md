@@ -1,21 +1,36 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-28 12:47 UTC
-- إجمالي الفرص المتاحة: **527**
-- جديد في التشغيل ده: **3**
+- الوقت: 2026-12-28 15:42 UTC
+- إجمالي الفرص المتاحة: **545**
+- جديد في التشغيل ده: **18**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
 ## جديد مناسب لك
 
-- [FASPE Fellowship 2027 in Germany and Poland (Fully Funded)](https://www.afterschoolafrica.com/124959/faspe-fellowship) — AfterSchoolAfrica — زمالة — أفريقيا — آخر موعد: 2027-01-03
-- [University College London (UCL) Research Excellence Scholarship 2027/28 in the UK (Up to 40 Fully Funded PhD Awards, £23,805+ Stipend & £1,200 Research Grant)](https://www.afterschoolafrica.com/124952/ucl-research-excellence-scholarship) — AfterSchoolAfrica — منحة دراسية — أفريقيا
+- [How South African NGOs Can Access Funding to Support Refugee, Displaced and Conflict-Affected Children](https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-south-african-ngos-can-access-funding-to-support-refugee-displaced-and-conflict-affected-children) — FundsforNGOs (2) — منحة تمويل — أفريقيا
+- [International Grants for African NGOs Supporting Children Affected by Conflict: Donor Priorities, Funding Opportunities and Fundraising Strategies](https://www2.fundsforngos.org/articles-searching-grants-and-donors/international-grants-for-african-ngos-supporting-children-affected-by-conflict-donor-priorities-funding-opportunities-and-fundraising-strategies) — FundsforNGOs (2) — منحة تمويل — أفريقيا
 
 ## كل الجديد
 
-- [FASPE Fellowship 2027 in Germany and Poland (Fully Funded)](https://www.afterschoolafrica.com/124959/faspe-fellowship) — AfterSchoolAfrica — زمالة — أفريقيا (عالية) — آخر موعد: 2027-01-03
-- [University College London (UCL) Research Excellence Scholarship 2027/28 in the UK (Up to 40 Fully Funded PhD Awards, £23,805+ Stipend & £1,200 Research Grant)](https://www.afterschoolafrica.com/124952/ucl-research-excellence-scholarship) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية)
-- [Applications Open for Community Development Fund Support (Zambia)](https://www.fundsforngos.org/how-to-apply/applications-open-for-community-development-fund-support-zambia) — FundsforNGOs — منحة تمويل — عالمي (منخفضة)
+- [How South African NGOs Can Access Funding to Support Refugee, Displaced and Conflict-Affected Children](https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-south-african-ngos-can-access-funding-to-support-refugee-displaced-and-conflict-affected-children) — FundsforNGOs (2) — منحة تمويل — أفريقيا (عالية)
+- [International Grants for African NGOs Supporting Children Affected by Conflict: Donor Priorities, Funding Opportunities and Fundraising Strategies](https://www2.fundsforngos.org/articles-searching-grants-and-donors/international-grants-for-african-ngos-supporting-children-affected-by-conflict-donor-priorities-funding-opportunities-and-fundraising-strategies) — FundsforNGOs (2) — منحة تمويل — أفريقيا (عالية)
+- [Funding for Kenyan NGOs Supporting Refugee and Conflict-Affected Children: Donors and Grant Application Strategies](https://www2.fundsforngos.org/articles-searching-grants-and-donors/funding-for-kenyan-ngos-supporting-refugee-and-conflict-affected-children-donors-and-grant-application-strategies) — FundsforNGOs (2) — منحة تمويل — عالمي (متوسطة)
+- [30 International Donors and Foundations Supporting Children in Conflict-Affected Areas](https://www2.fundsforngos.org/articles-searching-grants-and-donors/30-international-donors-and-foundations-supporting-children-in-conflict-affected-areas) — FundsforNGOs (2) — فرصة تمويل — عالمي (متوسطة)
+- [Funding for Children Affected by Conflict in South Asia: International Grants, Regional Challenges and NGO Fundraising Strategies](https://www2.fundsforngos.org/articles-searching-grants-and-donors/funding-for-children-affected-by-conflict-in-south-asia-international-grants-regional-challenges-and-ngo-fundraising-strategies) — FundsforNGOs (2) — منحة تمويل — عالمي (متوسطة)
+- [The Age of Aesthetic Intelligence: “Who Am I?” Global Youth Interactive Art Grant & Exhibition 2027 (Up to US$2,000 Production Grant & US$10,000 Awards, Ages 13–19)](https://www.afterschoolafrica.com/124920/age-of-aesthetic-intelligence) — AfterSchoolAfrica — جائزة — أفريقيا (منخفضة) — آخر موعد: 2027-02-28
+- [10 Common Mistakes NGOs Make When Applying for Child Protection and Humanitarian Grants](https://www2.fundsforngos.org/articles-searching-grants-and-donors/10-common-mistakes-ngos-make-when-applying-for-child-protection-and-humanitarian-grants) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
+- [How Grassroots NGOs Can Access International Grants to Support Displaced, Refugee and Conflict-Affected Children](https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-grassroots-ngos-can-access-international-grants-to-support-displaced-refugee-and-conflict-affected-children) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
+- [Funding for US Nonprofits Supporting Children Affected by Conflict: International Grants and Philanthropic Opportunities](https://www2.fundsforngos.org/articles-searching-grants-and-donors/funding-for-us-nonprofits-supporting-children-affected-by-conflict-international-grants-and-philanthropic-opportunities) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
+- [Grants for NGOs in India Supporting Conflict-Affected Children: International Donors, CSR Funding and Child Protection Strategies](https://www2.fundsforngos.org/articles-searching-grants-and-donors/grants-for-ngos-in-india-supporting-conflict-affected-children-international-donors-csr-funding-and-child-protection-strategies) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
+- [15 Fundraising Strategies to Help NGOs Survive International Aid Cuts in 2027](https://www2.fundsforngos.org/articles-searching-grants-and-donors/15-fundraising-strategies-to-help-ngos-survive-international-aid-cuts-in-2027) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
+- [The NGO’s Funding Cheat Sheet for Children Affected by Conflict: Donors, Eligibility and Application Strategies](https://www2.fundsforngos.org/articles-searching-grants-and-donors/the-ngos-funding-cheat-sheet-for-children-affected-by-conflict-donors-eligibility-and-application-strategies) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
+- [15 Project Ideas for Supporting Conflict-Affected Children That Could Attract International Funding](https://www2.fundsforngos.org/articles-searching-grants-and-donors/15-project-ideas-for-supporting-conflict-affected-children-that-could-attract-international-funding) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
+- [Understanding the Global Funding Landscape for Children Affected by Armed Conflict](https://www2.fundsforngos.org/articles-searching-grants-and-donors/understanding-the-global-funding-landscape-for-children-affected-by-armed-conflict) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
+- [How NGOs Can Access UN Funding for Child Protection, Education in Emergencies and Humanitarian Assistance](https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-ngos-can-access-un-funding-for-child-protection-education-in-emergencies-and-humanitarian-assistance) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
+- [Beyond Emergency Relief: How NGOs Can Secure Funding for Education, Mental Health and Rehabilitation of Conflict-Affected Children](https://www2.fundsforngos.org/articles-searching-grants-and-donors/beyond-emergency-relief-how-ngos-can-secure-funding-for-education-mental-health-and-rehabilitation-of-conflict-affected-children) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
+- [Funding for Children Affected by Conflict: 20 Frequently Asked Questions Answered](https://www2.fundsforngos.org/articles-searching-grants-and-donors/funding-for-children-affected-by-conflict-20-frequently-asked-questions-answered) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
+- [Grants for NGOs in Uganda Supporting Refugee and Conflict-Affected Children: Funding Opportunities for Education, Protection and Psychosocial Support](https://www2.fundsforngos.org/articles-searching-grants-and-donors/grants-for-ngos-in-uganda-supporting-refugee-and-conflict-affected-children-funding-opportunities-for-education-protection-and-psychosocial-support) — FundsforNGOs (2) — منحة تمويل — دولة: أوغندا (منخفضة)
 
 ## أقرب مواعيد تقديم
 
