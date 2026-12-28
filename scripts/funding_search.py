@@ -743,6 +743,8 @@ def main():
     for item in fresh:
         items.append(item)
     for iid, prev in old.items():
+        if ARTICLE_PATH_RE.search(prev.get("url") or ""):
+            continue
         if iid in results:
             state, code, ptext = results[iid]
             if state == "dead":
