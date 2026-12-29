@@ -90,7 +90,7 @@ STUDENT_REQ = re.compile(
     r"|\b(students?\s+only|for\s+students|open\s+to\s+students|university\s+students?|college\s+students?)\b"
     r"|\b(graduation\s+year|class\s+of\s+\d{4}|final[- ]year\s+students?)\b"
     r"|\bmust\s+(?:be|hold|have)\s+(?:a\s+)?(?:bachelor|master|phd|degree)\b"
-    r"|(طالب|طلبة|طلاب|قيد جامعي|سنة التخرج)", re.I)
+    r"|(قيد جامعي|سنة التخرج|طالب جامعي|طلبة جامعات)", re.I)
 
 UNI_SCHOLARSHIP = re.compile(
     r"\b(universit(?:y|ies)|college|school\s+of|business\s+school)\b[^.]{0,80}"
