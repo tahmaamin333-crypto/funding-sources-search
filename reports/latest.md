@@ -1,15 +1,20 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-29 00:07 UTC
-- إجمالي الفرص المتاحة: **514**
-- جديد في التشغيل ده: **2**
-- مصادر اتقرأت: 16/17 (فشل: AfriLabs)
+- الوقت: 2026-12-29 03:02 UTC
+- إجمالي الفرص المتاحة: **517**
+- جديد في التشغيل ده: **3**
+- مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
+
+## جديد مناسب لك
+
+- [La Trobe University Baker Department PhD Scholarship 2027 in Melbourne, Australia (A$36,800/Year Stipend + Tuition Coverage)](https://www.afterschoolafrica.com/125001/la-trobe-university-baker-department-phd-scholarship) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2027-01-08
 
 ## كل الجديد
 
-- [20 Environmental Conservation Project Ideas That Could Attract International Grants](https://www2.fundsforngos.org/cat/20-environmental-conservation-project-ideas-that-could-attract-international-grants) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
-- [20 Grassroots Human Security Project Ideas That Could Attract International Funding](https://www2.fundsforngos.org/cat/20-grassroots-human-security-project-ideas-that-could-attract-international-funding) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
+- [La Trobe University Baker Department PhD Scholarship 2027 in Melbourne, Australia (A$36,800/Year Stipend + Tuition Coverage)](https://www.afterschoolafrica.com/125001/la-trobe-university-baker-department-phd-scholarship) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-01-08
+- [10 Emerging Corporate Funding Priorities in Child Education](https://www2.fundsforngos.org/cat/10-emerging-corporate-funding-priorities-in-child-education) — FundsforNGOs (2) — منحة تمويل — دول نامية (متوسطة)
+- [How to Develop a 12-Month Humanitarian Fundraising Strategy Amid Declining International Aid](https://www2.fundsforngos.org/cat/how-to-develop-a-12-month-humanitarian-fundraising-strategy-amid-declining-international-aid) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
 
 ## أقرب مواعيد تقديم
 

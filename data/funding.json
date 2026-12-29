@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-29T00:07:31Z",
- "count": 514,
- "new_count": 0,
+ "updated_at": "2026-12-29T03:02:11Z",
+ "count": 517,
+ "new_count": 1,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -3557,6 +3557,41 @@
    "is_new": false,
    "escalatable": false,
    "blocked_reason": "شرط السن: لازم مولود في 1 يناير 1998 أو بعده (يعني 29 سنة أو أقل)، وأمين 43"
+  },
+  {
+   "id": "149d37c37dc36efc",
+   "title": "La Trobe University Baker Department PhD Scholarship 2027 in Melbourne, Australia (A$36,800/Year Stipend + Tuition Coverage)",
+   "url": "https://www.afterschoolafrica.com/125001/la-trobe-university-baker-department-phd-scholarship",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-29",
+   "deadline": "2027-01-08",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "The Baker Department of Cardiovascular Research at La Trobe University offers a PhD scholarship worth $36,800 annually for three and a half years, plus further tuition relief. In order to better understand the risks associated with cardiovascular and cardiometabolic disorders, the department focuses on research on diabetes, cardiovascular disease, and public health. Application Deadline & ... Read more After School Africa",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-29",
+   "first_seen": "2026-12-29 03:02",
+   "is_new": true,
+   "escalatable": true
   },
   {
    "id": "75a4703db7a82fed",
@@ -11070,6 +11105,74 @@
    "escalatable": false
   },
   {
+   "id": "209658e1a485fce8",
+   "title": "10 Emerging Corporate Funding Priorities in Child Education",
+   "url": "https://www2.fundsforngos.org/cat/10-emerging-corporate-funding-priorities-in-child-education",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دول نامية",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-29",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تعليم"
+   ],
+   "summary": "The landscape of corporate funding for child education is continually evolving, driven by shifts in societal needs, technological advancements, and a growing understanding of what truly drives educational impact. For NGOs and educational initiatives seeking support, staying abreast of these emerging priorities is crucial for successful fundraising. This article delves into ten key areas where... [Read More] The post 10 Emerging Corporate Funding Priorities in Child Education first appeared on fundsforNGOs .",
+   "score": 4,
+   "priority": "متوسطة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-29",
+   "first_seen": "2026-12-29 03:02",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+  },
+  {
+   "id": "6dbe91b32d5ebfbe",
+   "title": "How to Develop a 12-Month Humanitarian Fundraising Strategy Amid Declining International Aid",
+   "url": "https://www2.fundsforngos.org/cat/how-to-develop-a-12-month-humanitarian-fundraising-strategy-amid-declining-international-aid",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-29",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا"
+   ],
+   "summary": "Navigating the Storm: Crafting a 12-Month Humanitarian Fundraising Strategy in an Era of Declining Aid The landscape of international humanitarian funding is undergoing a profound and concerning shift. As of late December 2026, the stark reality is that humanitarian aid has met only approximately 46% of the year’s needs, leaving millions with severe needs unassisted... [Read More] The post How to Develop a 12-Month Humanitarian Fundraising Strategy Amid Declining International Aid first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-29",
+   "first_seen": "2026-12-29 03:02",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+  },
+  {
    "id": "64f8d53e07e3de65",
    "title": "20 Environmental Conservation Project Ideas That Could Attract International Grants",
    "url": "https://www2.fundsforngos.org/cat/20-environmental-conservation-project-ideas-that-could-attract-international-grants",
@@ -11100,7 +11203,7 @@
    "link_code": 403,
    "verified_at": "2026-12-29",
    "first_seen": "2026-12-29 00:07",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -11134,7 +11237,7 @@
    "link_code": 403,
    "verified_at": "2026-12-29",
    "first_seen": "2026-12-29 00:07",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -17756,5 +17859,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 52
+ "escalatable_count": 53
 }
