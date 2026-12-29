@@ -1,21 +1,27 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-29 17:32 UTC
-- إجمالي الفرص المتاحة: **531**
-- جديد في التشغيل ده: **3**
+- الوقت: 2026-12-29 20:42 UTC
+- إجمالي الفرص المتاحة: **537**
+- جديد في التشغيل ده: **6**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
 ## جديد مناسب لك
 
-- [Hyundai Motor Group Scholarships 2027/2028 for young Africans to study at SOAS University of London (Funded Study plus Annual stipend)](https://www.opportunitiesforafricans.com/hyundai-motor-group-scholarships-2027-2028-for-young-africans-to-study-at-soas-university-of-london) — Opportunities for Africans — منحة دراسية — أفريقيا — آخر موعد: 2027-03-05
-- [The iDICE Founders Lab Cohort 3 for Young Nigerian Tech Innovators (₦10 Million in non-equity funding)](https://www.opportunitiesforafricans.com/the-idice-founders-lab-cohort-3) — Opportunities for Africans — منحة تمويل — أفريقيا
+- [EMILDAI Erasmus Mundus Scholarships 2027–2029: Master’s in Law, Data and AI](https://www.afterschoolafrica.com/125008/emildai-erasmus-mundus-scholarships-2027-2029-masters-in-law-data-and-ai) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2027-01-17
+- [3MTT Google Career Certificate Scholarships 2027 in Nigeria (100,000 Fully Funded Coursera Track)](https://www.afterschoolafrica.com/125030/3mtt-google-career-certificate-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا
+- [University of South Florida (USF) International Freshman Scholarships 2027 (Tuition Waivers)](https://www.afterschoolafrica.com/125019/university-of-south-florida-usf-international-freshman-scholarships-2027-tuition-waivers) — AfterSchoolAfrica — منحة دراسية — أفريقيا
+- [Shela Quest Foundation (SQF) Scholarships 2027 in Nigeria (School Tuition, WAEC/NECO & JAMB/UTME Registration Support)](https://www.afterschoolafrica.com/125011/shela-quest-foundation-sqf-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا
+- [Max Planck Graduate Center (MPGC) Funded PhD Positions 2027 in Mainz, Germany](https://www.afterschoolafrica.com/125017/max-planck-graduate-center-mpgc-funded-phd-positions) — AfterSchoolAfrica — منحة تمويل — أفريقيا — آخر موعد: 2027-01-31
 
 ## كل الجديد
 
-- [Hyundai Motor Group Scholarships 2027/2028 for young Africans to study at SOAS University of London (Funded Study plus Annual stipend)](https://www.opportunitiesforafricans.com/hyundai-motor-group-scholarships-2027-2028-for-young-africans-to-study-at-soas-university-of-london) — Opportunities for Africans — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-03-05
-- [The iDICE Founders Lab Cohort 3 for Young Nigerian Tech Innovators (₦10 Million in non-equity funding)](https://www.opportunitiesforafricans.com/the-idice-founders-lab-cohort-3) — Opportunities for Africans — منحة تمويل — أفريقيا (عالية)
-- [Environmental Conservation Funding for NGOs in South Asia: International Donors, Regional Priorities and Grant Acquisition Strategies](https://www2.fundsforngos.org/cat/environmental-conservation-funding-for-ngos-in-south-asia-international-donors-regional-priorities-and-grant-acquisition-strategies) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
+- [EMILDAI Erasmus Mundus Scholarships 2027–2029: Master’s in Law, Data and AI](https://www.afterschoolafrica.com/125008/emildai-erasmus-mundus-scholarships-2027-2029-masters-in-law-data-and-ai) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-01-17
+- [3MTT Google Career Certificate Scholarships 2027 in Nigeria (100,000 Fully Funded Coursera Track)](https://www.afterschoolafrica.com/125030/3mtt-google-career-certificate-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية)
+- [University of South Florida (USF) International Freshman Scholarships 2027 (Tuition Waivers)](https://www.afterschoolafrica.com/125019/university-of-south-florida-usf-international-freshman-scholarships-2027-tuition-waivers) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية)
+- [Shela Quest Foundation (SQF) Scholarships 2027 in Nigeria (School Tuition, WAEC/NECO & JAMB/UTME Registration Support)](https://www.afterschoolafrica.com/125011/shela-quest-foundation-sqf-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية)
+- [Max Planck Graduate Center (MPGC) Funded PhD Positions 2027 in Mainz, Germany](https://www.afterschoolafrica.com/125017/max-planck-graduate-center-mpgc-funded-phd-positions) — AfterSchoolAfrica — منحة تمويل — أفريقيا (عالية) — آخر موعد: 2027-01-31
+- [OCAD University Entrance Awards & Scholarships 2027 in Toronto, Canada (President’s Global Talent Award C$5,000, Competitive Awards & Funding Options)](https://www.afterschoolafrica.com/125018/ocad-university-scholarships) — AfterSchoolAfrica — منحة دراسية — منطقة: أمريكا اللاتينية (منخفضة) — آخر موعد: 2027-02-10
 
 ## أقرب مواعيد تقديم
 

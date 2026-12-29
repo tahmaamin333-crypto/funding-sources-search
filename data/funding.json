@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-29T17:32:14Z",
- "count": 531,
- "new_count": 1,
+ "updated_at": "2026-12-29T20:42:13Z",
+ "count": 537,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -1383,7 +1383,8 @@
    "verified_at": "2026-12-24",
    "first_seen": "2026-12-24 17:28",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "13570ada499c89fc",
@@ -1487,7 +1488,8 @@
    "verified_at": "2026-12-24",
    "first_seen": "2026-12-24 17:28",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "f441de55bccb0091",
@@ -5600,6 +5602,42 @@
    "blocked_reason": "محتاجة كيان: منح بحثية للجامعات ومنظومات التعليم العالي — اتنقلت لتاب «محتاجة كيان»"
   },
   {
+   "id": "249e237794175e4b",
+   "title": "EMILDAI Erasmus Mundus Scholarships 2027–2029: Master’s in Law, Data and AI",
+   "url": "https://www.afterschoolafrica.com/125008/emildai-erasmus-mundus-scholarships-2027-2029-masters-in-law-data-and-ai",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-29",
+   "deadline": "2027-01-17",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Apply for the 2027–2029 European Master in Law, Data and AI. Up to 12 full Erasmus Mundus scholarships include tuition and a €1,400 monthly stipend for 24 months. The first application round closes on 17 January 2027; no application fee. After School Africa",
+   "score": 8,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-29",
+   "first_seen": "2026-12-29 20:42",
+   "is_new": true,
+   "escalatable": false
+  },
+  {
    "id": "0c8f950490598561",
    "title": "Call for Proposals: Women in STEM Grants",
    "url": "https://www2.fundsforngos.org/fellowships/call-for-proposals-women-in-stem-grants",
@@ -6808,6 +6846,42 @@
    "is_new": false,
    "escalatable": false,
    "blocked_reason": "بيتقدم بالترشيح من جهة أو لجنة وطنية — مش تقديم فردي مباشر"
+  },
+  {
+   "id": "d947a670c25dec23",
+   "title": "Max Planck Graduate Center (MPGC) Funded PhD Positions 2027 in Mainz, Germany",
+   "url": "https://www.afterschoolafrica.com/125017/max-planck-graduate-center-mpgc-funded-phd-positions",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": "فرد",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-29",
+   "deadline": "2027-01-31",
+   "tags": [
+    "تكنولوجيا",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Call for PhD applications for the academic year 2026/27 at the Max Planck Graduate Center. This program offers fully funded doctoral positions in collaboration with Johannes Gutenberg University Mainz, targeting master’s graduates in natural sciences, engineering, or life sciences. The expected start date is in spring or early summer 2027, with applications due by January ... Read more After School Africa",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-29",
+   "first_seen": "2026-12-29 20:42",
+   "is_new": true,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب",
+   "escalatable": false
   },
   {
    "id": "77dba2cacb840bcb",
@@ -8317,6 +8391,44 @@
    "is_new": false,
    "escalatable": false,
    "blocked_reason": "محتاجة كيان: بنية تحتية بحثية لمؤسسات بحثية في ألبانيا، مش فرصة فردية"
+  },
+  {
+   "id": "2b43de89903311f9",
+   "title": "OCAD University Entrance Awards & Scholarships 2027 in Toronto, Canada (President’s Global Talent Award C$5,000, Competitive Awards & Funding Options)",
+   "url": "https://www.afterschoolafrica.com/125018/ocad-university-scholarships",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "منحة دراسية",
+   "eligible": "Eligibility may require a strong portfolio, supplemental items, and a minimum average",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "منطقة: أمريكا اللاتينية",
+   "applicant_type": null,
+   "restricted_to": [
+    "أمريكا اللاتينية"
+   ],
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-29",
+   "deadline": "2027-02-10",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "OCAD U offers undergraduate entrance scholarships ranging from $500 to $40,000. New, full-time, first-entry undergraduate students are automatically considered. Eligibility may require a strong portfolio, supplemental items, and a minimum average. Application Deadline & Key Dates (2027 Entry): The regular portfolio deadline is 10 February 2027 Application & Assessment Window: Automatic consideration upon applying for ... Read more After School Africa",
+   "score": 6,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-29",
+   "first_seen": "2026-12-29 20:42",
+   "is_new": true,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب",
+   "escalatable": false
   },
   {
    "id": "fa0b2c90c5ebb521",
@@ -9837,8 +9949,9 @@
    "link_code": 200,
    "verified_at": "2026-12-29",
    "first_seen": "2026-12-29 17:32",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "4c25b6378c00906c",
@@ -9873,7 +9986,8 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "ad90562a502eadf9",
@@ -11415,6 +11529,115 @@
    "escalatable": false
   },
   {
+   "id": "54e7834229a0495c",
+   "title": "3MTT Google Career Certificate Scholarships 2027 in Nigeria (100,000 Fully Funded Coursera Track)",
+   "url": "https://www.afterschoolafrica.com/125030/3mtt-google-career-certificate-scholarships",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": "فرد",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-29",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "The 3 Million Technical Talent (3MTT) programme, a critical part of the Renewed Hope agenda, is aimed at building Nigeria’s technical talent backbone to power our digital economy and position Nigeria as a net talent exporter. The first phase of the programme, executed in collaboration with NITDA, will involve multiple stakeholders including fellows, training providers, ... Read more After School Africa",
+   "score": 8,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-29",
+   "first_seen": "2026-12-29 20:42",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+  },
+  {
+   "id": "60b19ec9c8bc6a71",
+   "title": "University of South Florida (USF) International Freshman Scholarships 2027 (Tuition Waivers)",
+   "url": "https://www.afterschoolafrica.com/125019/university-of-south-florida-usf-international-freshman-scholarships-2027-tuition-waivers",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-29",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Each year, the University of South Florida Office of Admissions awards merit-based scholarships to international students. On this page, you will learn about scholarship availability that is based on the type of student you are, as well as specialised scholarship opportunities for students from around the world. Application Deadline & Key Dates (Summer / Fall ... Read more After School Africa",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-29",
+   "first_seen": "2026-12-29 20:42",
+   "is_new": true,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب",
+   "escalatable": false
+  },
+  {
+   "id": "7a41387946245b33",
+   "title": "Shela Quest Foundation (SQF) Scholarships 2027 in Nigeria (School Tuition, WAEC/NECO & JAMB/UTME Registration Support)",
+   "url": "https://www.afterschoolafrica.com/125011/shela-quest-foundation-sqf-scholarships",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-29",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Shela Quest Foundation provides three tailored application forms for various types of support: School Tuition Support for students at any educational level, WAEC/NECO Exam Fee Support for SS2/SS3 students, and JAMB/UTME Registration Support for those preparing for UTME, with direct registration and payment by SQF. Application Deadline & Key Dates: Form 1 (School Tuition Support): ... Read more After School Africa",
+   "score": 6,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-29",
+   "first_seen": "2026-12-29 20:42",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+  },
+  {
    "id": "ba9c1fcb57be62f8",
    "title": "Environmental Conservation Funding for NGOs in South Asia: International Donors, Regional Priorities and Grant Acquisition Strategies",
    "url": "https://www2.fundsforngos.org/cat/environmental-conservation-funding-for-ngos-in-south-asia-international-donors-regional-priorities-and-grant-acquisition-strategies",
@@ -11444,7 +11667,7 @@
    "link_code": 403,
    "verified_at": "2026-12-29",
    "first_seen": "2026-12-29 17:32",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -11478,7 +11701,7 @@
    "link_code": 200,
    "verified_at": "2026-12-29",
    "first_seen": "2026-12-29 17:32",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -18412,5 +18635,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 29
+ "escalatable_count": 27
 }
