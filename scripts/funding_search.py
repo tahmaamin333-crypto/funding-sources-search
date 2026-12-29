@@ -475,8 +475,9 @@ def collect(sources):
                 log(f"  ! {src['name']}: تعذر قراءة الـfeed ({e})")
                 continue
             for r in rows:
-                if ARTICLE_PATH_RE.search(r.get("url") or ""):
-                    ARTICLE_SKIPS.append((r["url"], src["name"]))
+                _rule = is_guide_url(r.get("url"), r.get("title"))
+                if _rule:
+                    ARTICLE_SKIPS.append((r["url"], src["name"], _rule))
                     continue
                 r["source_name"] = src["name"]
                 r["source_url"] = src["url"]
@@ -497,8 +498,9 @@ def collect(sources):
                 rows = []
                 log(f"  ! {api['name']}: تعذر قراءة الـJSON ({e})")
             for r in rows:
-                if ARTICLE_PATH_RE.search(r.get("url") or ""):
-                    ARTICLE_SKIPS.append((r["url"], api["name"]))
+                _rule = is_guide_url(r.get("url"), r.get("title"))
+                if _rule:
+                    ARTICLE_SKIPS.append((r["url"], api["name"], _rule))
                     continue
                 r["source_name"] = api["name"]
                 r["source_url"] = api["url"]
@@ -515,7 +517,20 @@ TRACK_RE = re.compile(r"[?&](utm_[^=&]+|fbclid|gclid|mc_cid|mc_eid)=[^&]*")
 
 # مسار المقالات الإرشادية (مش فرص تقديم) — فلتر بنمط المسار مش العنوان
 ARTICLE_PATH_RE = re.compile(r"/articles-searching-grants-and-donors/", re.I)
-ARTICLE_SKIPS = []
+# مسار /cat/ فيه إعلانات حقيقية كمان، فبنمسك الأدلة بالعنوان جوّاه بس
+CAT_GUIDE_TITLE_RE = re.compile(
+    r"^\s*(?:\d+[\.\)]?\s+.*\b(ideas|priorities|mistakes)\b|how to\b)", re.I)
+ARTICLE_SKIPS = []  # (url, source, rule)
+
+
+def is_guide_url(url, title):
+    """يرجع نوع الحجب: articles / cat-guide / None"""
+    u = (url or "").lower()
+    if ARTICLE_PATH_RE.search(u):
+        return "articles"
+    if "/cat/" in u and CAT_GUIDE_TITLE_RE.search(title or ""):
+        return "cat-guide"
+    return None
 
 
 def canon_url(url):
@@ -743,7 +758,7 @@ def main():
     for item in fresh:
         items.append(item)
     for iid, prev in old.items():
-        if ARTICLE_PATH_RE.search(prev.get("url") or ""):
+        if is_guide_url(prev.get("url"), prev.get("title")):
             continue
         if iid in results:
             state, code, ptext = results[iid]
@@ -817,17 +832,22 @@ def main():
         if not isinstance(bmap, dict):
             bmap = {}
         added_articles = 0
-        for sk_url, sk_src in ARTICLE_SKIPS:
+        added_guides = 0
+        for sk_url, sk_src, sk_rule in ARTICLE_SKIPS:
             key = (sk_url or "").strip()
             if not key or key in bmap:
                 continue
-            bmap[key] = {"reason": "مقال أو دليل — مش فرصة", "date": started.strftime("%Y-%m-%d")}
-            added_articles += 1
-        if added_articles:
+            if sk_rule == "cat-guide":
+                bmap[key] = {"reason": "دليل/مقال في /cat/ — مش فرصة", "date": started.strftime("%Y-%m-%d")}
+                added_guides += 1
+            else:
+                bmap[key] = {"reason": "مقال أو دليل — مش فرصة", "date": started.strftime("%Y-%m-%d")}
+                added_articles += 1
+        if added_articles or added_guides:
             bdoc["blocked"] = bmap
             bdoc.setdefault("note", "حجب التصعيد: الفرص اللي مش مناسبة لأمين نهائيًا أو مش فرصة أصلًا")
             write_json(bpath, bdoc)
-            log(f"مقالات مستبعدة: {added_articles} اتسجلت في blocked.json")
+            log(f"مقالات مستبعدة: {added_articles} مسار مقالات + {added_guides} أدلة /cat/ اتسجلوا في blocked.json")
 
     write_json(os.path.join(DATA, "new_items.json"), {
         "updated_at": started.strftime("%Y-%m-%dT%H:%M:%SZ"),
