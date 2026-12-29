@@ -94,7 +94,9 @@ STUDENT_REQ = re.compile(
 
 UNI_SCHOLARSHIP = re.compile(
     r"\b(universit(?:y|ies)|college|school\s+of|business\s+school)\b[^.]{0,80}"
-    r"\b(scholarships?|tuition|studentships?)\b", re.I)
+    r"\b(scholarships?|tuition|studentships?)\b"
+    r"|\b(scholarships?|tuition\s+fees?|studentships?)\b[^.]{0,80}"
+    r"\b(universit(?:y|ies)|college)\b", re.I)
 
 NETWORK_REQ = re.compile(
     r"\b(network\s+partner|partner\s+organi[sz]ation|members?\s+only|open\s+to\s+members"
