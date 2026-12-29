@@ -84,7 +84,7 @@ INDIVIDUAL = re.compile(
 
 STUDENT_REQ = re.compile(
     r"\b(ph\.?d|doctoral|doctorate|post-?doc(?:toral)?)\b"
-    r"|\b(undergraduate|bachelor'?s?|master'?s|msc|mba|postgraduate|graduates?)\b"
+    r"|\b(undergraduates?|bachelors?|master'?s|msc|mba|postgraduates?|graduates?)\b"
     r"|\b(teenagers?|high\s+school|secondary\s+school)\b"
     r"|\b(?:currently|current)\s+enrol+ed\b|\benrol+ed\s+(?:in|at)\b"
     r"|\b(students?\s+only|for\s+students|open\s+to\s+students|university\s+students?|college\s+students?)\b"
