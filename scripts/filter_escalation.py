@@ -261,6 +261,8 @@ def block_missing_deadline(items):
 MANUAL_BLOCKS = {
     "https://www.afterschoolafrica.com/124522/teach-for-all-inclusive-education-fellowship":
         "مقيّد بشبكة Teach For All (مشارك/خريج برنامج شريك) — أمين مش عضو",
+    "https://opportunitydesk.org/2026/12/29/commonwealth-young-leaders-fellowship-2027":
+        "سقف السن تحت 35 سنة + المتقدم بيتحمل تكاليف السفر — أمين 43 ومخالف شرط التكلفة صفر",
 }
 
 
