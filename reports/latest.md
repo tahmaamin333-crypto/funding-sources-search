@@ -1,14 +1,18 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-28 21:08 UTC
-- إجمالي الفرص المتاحة: **513**
-- جديد في التشغيل ده: **0**
-- مصادر اتقرأت: 17/17
+- الوقت: 2026-12-29 00:07 UTC
+- إجمالي الفرص المتاحة: **514**
+- جديد في التشغيل ده: **2**
+- مصادر اتقرأت: 16/17 (فشل: AfriLabs)
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
+
+## كل الجديد
+
+- [20 Environmental Conservation Project Ideas That Could Attract International Grants](https://www2.fundsforngos.org/cat/20-environmental-conservation-project-ideas-that-could-attract-international-grants) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
+- [20 Grassroots Human Security Project Ideas That Could Attract International Funding](https://www2.fundsforngos.org/cat/20-grassroots-human-security-project-ideas-that-could-attract-international-funding) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
 
 ## أقرب مواعيد تقديم
 
-- 2026-11-28 — [NCDF Group Graduate Internship Programme 2026 (Lagos, Nigeria)](https://www.afterschoolafrica.com/123916/ncdf-group-graduate-internship-programme) — AfterSchoolAfrica
 - 2026-11-30 — [IAS Person-Centred Care Global Advocacy Academy 2027 in Geneva, Switzerland (Fully Supported Fellowships)](https://www.afterschoolafrica.com/123879/person-centred-care-global-advocacy-academy) — AfterSchoolAfrica
 - 2026-11-30 — [Africa–EU Space Partnership Programme (AESPP) Training 2027 for African Startups and SMEs (€20,000 Funding)](https://www.afterschoolafrica.com/123891/africa-eu-space-partnership-programme-aespp-training) — AfterSchoolAfrica
 - 2026-11-30 — [JASAN Foundation #Legacy500 Elite Scholarship 2026/2027 for Students in Nigerian Law Schools](https://www.afterschoolafrica.com/123915/jasan-foundation-scholarship) — AfterSchoolAfrica
@@ -23,3 +27,4 @@
 - 2026-12-07 — [New Scholarships in Australia, Korea, Denmark and the Commonwealth](https://www.scholars4dev.com/new-scholarships-in-australia-korea-denmark-and-the-commonwealth) — Scholars4Dev
 - 2026-12-08 — [University of Birmingham Commonwealth Shared Scholarships for Developing Countries 2027](https://www.afterschoolafrica.com/78946/university-of-birmingham-commonwealth-shared-scholarships) — AfterSchoolAfrica
 - 2026-12-08 — [Commonwealth Shared Scholarship 2027/2028: Fully Funded UK Master’s Degree](https://www.afterschoolafrica.com/91164/commonwealth-shared-scholarships-in-the-uk-fully-funded) — AfterSchoolAfrica
+- 2026-12-10 — [Green Climate Fund (GCF) Internship Programme 2027 in South Korea ($1,600/Month Stipend, Airfare & Health Insurance)](https://www.afterschoolafrica.com/118475/green-climate-fund-internships) — AfterSchoolAfrica
