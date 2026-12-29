@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T20:42:13Z",
+ "updated_at": "2026-12-29T23:43:37Z",
  "count": 537,
  "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
@@ -5634,7 +5634,7 @@
    "link_code": 200,
    "verified_at": "2026-12-29",
    "first_seen": "2026-12-29 20:42",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -6879,7 +6879,7 @@
    "link_code": 200,
    "verified_at": "2026-12-29",
    "first_seen": "2026-12-29 20:42",
-   "is_new": true,
+   "is_new": false,
    "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب",
    "escalatable": false
   },
@@ -8426,7 +8426,7 @@
    "link_code": 200,
    "verified_at": "2026-12-29",
    "first_seen": "2026-12-29 20:42",
-   "is_new": true,
+   "is_new": false,
    "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب",
    "escalatable": false
   },
@@ -11561,7 +11561,7 @@
    "link_code": 200,
    "verified_at": "2026-12-29",
    "first_seen": "2026-12-29 20:42",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -11597,7 +11597,7 @@
    "link_code": 200,
    "verified_at": "2026-12-29",
    "first_seen": "2026-12-29 20:42",
-   "is_new": true,
+   "is_new": false,
    "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب",
    "escalatable": false
   },
@@ -11633,7 +11633,7 @@
    "link_code": 200,
    "verified_at": "2026-12-29",
    "first_seen": "2026-12-29 20:42",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },

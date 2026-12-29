@@ -1,27 +1,10 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-29 20:42 UTC
+- الوقت: 2026-12-29 23:43 UTC
 - إجمالي الفرص المتاحة: **537**
-- جديد في التشغيل ده: **6**
+- جديد في التشغيل ده: **0**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
-
-## جديد مناسب لك
-
-- [EMILDAI Erasmus Mundus Scholarships 2027–2029: Master’s in Law, Data and AI](https://www.afterschoolafrica.com/125008/emildai-erasmus-mundus-scholarships-2027-2029-masters-in-law-data-and-ai) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2027-01-17
-- [3MTT Google Career Certificate Scholarships 2027 in Nigeria (100,000 Fully Funded Coursera Track)](https://www.afterschoolafrica.com/125030/3mtt-google-career-certificate-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا
-- [University of South Florida (USF) International Freshman Scholarships 2027 (Tuition Waivers)](https://www.afterschoolafrica.com/125019/university-of-south-florida-usf-international-freshman-scholarships-2027-tuition-waivers) — AfterSchoolAfrica — منحة دراسية — أفريقيا
-- [Shela Quest Foundation (SQF) Scholarships 2027 in Nigeria (School Tuition, WAEC/NECO & JAMB/UTME Registration Support)](https://www.afterschoolafrica.com/125011/shela-quest-foundation-sqf-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا
-- [Max Planck Graduate Center (MPGC) Funded PhD Positions 2027 in Mainz, Germany](https://www.afterschoolafrica.com/125017/max-planck-graduate-center-mpgc-funded-phd-positions) — AfterSchoolAfrica — منحة تمويل — أفريقيا — آخر موعد: 2027-01-31
-
-## كل الجديد
-
-- [EMILDAI Erasmus Mundus Scholarships 2027–2029: Master’s in Law, Data and AI](https://www.afterschoolafrica.com/125008/emildai-erasmus-mundus-scholarships-2027-2029-masters-in-law-data-and-ai) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-01-17
-- [3MTT Google Career Certificate Scholarships 2027 in Nigeria (100,000 Fully Funded Coursera Track)](https://www.afterschoolafrica.com/125030/3mtt-google-career-certificate-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية)
-- [University of South Florida (USF) International Freshman Scholarships 2027 (Tuition Waivers)](https://www.afterschoolafrica.com/125019/university-of-south-florida-usf-international-freshman-scholarships-2027-tuition-waivers) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية)
-- [Shela Quest Foundation (SQF) Scholarships 2027 in Nigeria (School Tuition, WAEC/NECO & JAMB/UTME Registration Support)](https://www.afterschoolafrica.com/125011/shela-quest-foundation-sqf-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية)
-- [Max Planck Graduate Center (MPGC) Funded PhD Positions 2027 in Mainz, Germany](https://www.afterschoolafrica.com/125017/max-planck-graduate-center-mpgc-funded-phd-positions) — AfterSchoolAfrica — منحة تمويل — أفريقيا (عالية) — آخر موعد: 2027-01-31
-- [OCAD University Entrance Awards & Scholarships 2027 in Toronto, Canada (President’s Global Talent Award C$5,000, Competitive Awards & Funding Options)](https://www.afterschoolafrica.com/125018/ocad-university-scholarships) — AfterSchoolAfrica — منحة دراسية — منطقة: أمريكا اللاتينية (منخفضة) — آخر موعد: 2027-02-10
 
 ## أقرب مواعيد تقديم
 
