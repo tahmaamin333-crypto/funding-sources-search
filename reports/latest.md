@@ -1,24 +1,21 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-29 14:22 UTC
-- إجمالي الفرص المتاحة: **528**
-- جديد في التشغيل ده: **6**
+- الوقت: 2026-12-29 17:32 UTC
+- إجمالي الفرص المتاحة: **531**
+- جديد في التشغيل ده: **3**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
 ## جديد مناسب لك
 
-- [Kummer Vanguard Scholars Program 2027–28 at Missouri University of Science and Technology ($2,000 per year for 250 undergraduates)](https://www.afterschoolafrica.com/124823/kummer-vanguard-scholars-program-2027-28-at-missouri-university-of-science-and-technology-2000-per-year-for-250-undergraduates) — AfterSchoolAfrica — برنامج تدريب — أفريقيا — آخر موعد: 2027-01-15
-- [A*STAR Graduate Scholarship (AGS) in Singapore (STEM & Computing PhD — Full Funding)](https://www.afterschoolafrica.com/124813/astar-graduate-scholarship-ags-in-singapore-stem-computing-phd-full-funding) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2027-02-01
+- [Hyundai Motor Group Scholarships 2027/2028 for young Africans to study at SOAS University of London (Funded Study plus Annual stipend)](https://www.opportunitiesforafricans.com/hyundai-motor-group-scholarships-2027-2028-for-young-africans-to-study-at-soas-university-of-london) — Opportunities for Africans — منحة دراسية — أفريقيا — آخر موعد: 2027-03-05
+- [The iDICE Founders Lab Cohort 3 for Young Nigerian Tech Innovators (₦10 Million in non-equity funding)](https://www.opportunitiesforafricans.com/the-idice-founders-lab-cohort-3) — Opportunities for Africans — منحة تمويل — أفريقيا
 
 ## كل الجديد
 
-- [Kummer Vanguard Scholars Program 2027–28 at Missouri University of Science and Technology ($2,000 per year for 250 undergraduates)](https://www.afterschoolafrica.com/124823/kummer-vanguard-scholars-program-2027-28-at-missouri-university-of-science-and-technology-2000-per-year-for-250-undergraduates) — AfterSchoolAfrica — برنامج تدريب — أفريقيا (عالية) — آخر موعد: 2027-01-15
-- [A*STAR Graduate Scholarship (AGS) in Singapore (STEM & Computing PhD — Full Funding)](https://www.afterschoolafrica.com/124813/astar-graduate-scholarship-ags-in-singapore-stem-computing-phd-full-funding) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-02-01
-- [University College London (UCL) EPSRC Doctoral Landscape Award (UELA) 2027–2028 in the UK (4-Year PhD, £26,022 Stipend)](https://www.afterschoolafrica.com/124935/epsrc-doctoral-landscape-award-uela) — AfterSchoolAfrica — جائزة — أفريقيا (منخفضة) — آخر موعد: 2027-01-08
-- [Strathmore University @iLabAfrica Research Scholar Programme 2027 in Nairobi, Kenya (Full MSc Tuition, Monthly Stipend & Allowance)](https://www.afterschoolafrica.com/124816/strathmore-university-ilabafrica-research-scholar-programme) — AfterSchoolAfrica — برنامج تدريب — أفريقيا (منخفضة) — آخر موعد: 2027-01-15
-- [Humanitarian Funding for NGOs in South Asia: International Grants, Regional Challenges and Emergency Fundraising Strategies for 2027](https://www2.fundsforngos.org/cat/humanitarian-funding-for-ngos-in-south-asia-international-grants-regional-challenges-and-emergency-fundraising-strategies-for-2027) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
-- [How NGOs in Uganda Can Access Human Security Grants for Rural Healthcare, Education and Sustainable Livelihoods](https://www2.fundsforngos.org/cat/how-ngos-in-uganda-can-access-human-security-grants-for-rural-healthcare-education-and-sustainable-livelihoods) — FundsforNGOs (2) — منحة تمويل — دولة: أوغندا (منخفضة)
+- [Hyundai Motor Group Scholarships 2027/2028 for young Africans to study at SOAS University of London (Funded Study plus Annual stipend)](https://www.opportunitiesforafricans.com/hyundai-motor-group-scholarships-2027-2028-for-young-africans-to-study-at-soas-university-of-london) — Opportunities for Africans — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-03-05
+- [The iDICE Founders Lab Cohort 3 for Young Nigerian Tech Innovators (₦10 Million in non-equity funding)](https://www.opportunitiesforafricans.com/the-idice-founders-lab-cohort-3) — Opportunities for Africans — منحة تمويل — أفريقيا (عالية)
+- [Environmental Conservation Funding for NGOs in South Asia: International Donors, Regional Priorities and Grant Acquisition Strategies](https://www2.fundsforngos.org/cat/environmental-conservation-funding-for-ngos-in-south-asia-international-donors-regional-priorities-and-grant-acquisition-strategies) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
 
 ## أقرب مواعيد تقديم
 

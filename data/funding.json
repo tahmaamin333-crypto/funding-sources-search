@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T14:22:02Z",
- "count": 528,
+ "updated_at": "2026-12-29T17:32:14Z",
+ "count": 531,
  "new_count": 1,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
@@ -144,7 +144,8 @@
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "e579e3693872e35e",
@@ -702,7 +703,8 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "6712f0b83b4a30c6",
@@ -1763,7 +1765,8 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "09e4cd5517bed205",
@@ -3643,7 +3646,7 @@
    "link_code": 200,
    "verified_at": "2026-12-29",
    "first_seen": "2026-12-29 14:22",
-   "is_new": true,
+   "is_new": false,
    "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب",
    "escalatable": false
   },
@@ -4690,8 +4693,9 @@
    "link_code": 200,
    "verified_at": "2026-12-29",
    "first_seen": "2026-12-29 14:22",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "8cbc1345e935972c",
@@ -4725,7 +4729,7 @@
    "link_code": 200,
    "verified_at": "2026-12-29",
    "first_seen": "2026-12-29 14:22",
-   "is_new": true,
+   "is_new": false,
    "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب",
    "escalatable": false
   },
@@ -7468,7 +7472,7 @@
    "link_code": 200,
    "verified_at": "2026-12-29",
    "first_seen": "2026-12-29 14:22",
-   "is_new": true,
+   "is_new": false,
    "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب",
    "escalatable": false
   },
@@ -9803,6 +9807,40 @@
    "escalatable": false
   },
   {
+   "id": "f70d297b4a336cb9",
+   "title": "Hyundai Motor Group Scholarships 2027/2028 for young Africans to study at SOAS University of London (Funded Study plus Annual stipend)",
+   "url": "https://www.opportunitiesforafricans.com/hyundai-motor-group-scholarships-2027-2028-for-young-africans-to-study-at-soas-university-of-london",
+   "source": "Opportunities for Africans",
+   "org": "Opportunities for Africans",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-29",
+   "deadline": "2027-03-05",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Application Deadline: 5 March 2027 Applications are now open for the 2027/2028 Hyundai Motor Group Scholarships. Hyundai Motor Group is offering multiple scholarships intended to nurture talent from Africa at… The post Hyundai Motor Group Scholarships 2027/2028 for young Africans to study at SOAS University of London (Funded Study plus Annual stipend) appeared first on Opportunities For Africans .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-29",
+   "first_seen": "2026-12-29 17:32",
+   "is_new": true,
+   "escalatable": true
+  },
+  {
    "id": "4c25b6378c00906c",
    "title": "Dr. Franco J. Vaccarino President’s Scholarship 2027 at University of Guelph, Canada ($42,500 for International Undergrads)",
    "url": "https://www.afterschoolafrica.com/92610/dr-franco-vaccarino-president-scholarship",
@@ -11377,6 +11415,74 @@
    "escalatable": false
   },
   {
+   "id": "ba9c1fcb57be62f8",
+   "title": "Environmental Conservation Funding for NGOs in South Asia: International Donors, Regional Priorities and Grant Acquisition Strategies",
+   "url": "https://www2.fundsforngos.org/cat/environmental-conservation-funding-for-ngos-in-south-asia-international-donors-regional-priorities-and-grant-acquisition-strategies",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-29",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا"
+   ],
+   "summary": "Navigating the Funding Landscape for Environmental Conservation in South Asia South Asia, a region of immense ecological diversity and critical environmental challenges, presents a complex yet rewarding landscape for environmental NGOs seeking funding. The escalating impacts of climate change, biodiversity loss, and unsustainable resource use necessitate robust, locally driven conservation efforts. International donors, foundations, government... [Read More] The post Environmental Conservation Funding for NGOs in South Asia: International Donors, Regional Priorities and Grant Acquisition Strategies first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-29",
+   "first_seen": "2026-12-29 17:32",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+  },
+  {
+   "id": "6e10c4c383c89ed6",
+   "title": "The iDICE Founders Lab Cohort 3 for Young Nigerian Tech Innovators (₦10 Million in non-equity funding)",
+   "url": "https://www.opportunitiesforafricans.com/the-idice-founders-lab-cohort-3",
+   "source": "Opportunities for Africans",
+   "org": "Opportunities for Africans",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-29",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "Application Deadline: Ongoing Applications are now open for the iDICE Founders Lab Cohort 3. iDICE Startup Bridge – Founders Lab is a 12-week capacity-building programme under the iDICE Startup Bridge… The post The iDICE Founders Lab Cohort 3 for Young Nigerian Tech Innovators (₦10 Million in non-equity funding) appeared first on Opportunities For Africans .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-29",
+   "first_seen": "2026-12-29 17:32",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+  },
+  {
    "id": "d0feab90502f6126",
    "title": "How NGOs in Uganda Can Access Human Security Grants for Rural Healthcare, Education and Sustainable Livelihoods",
    "url": "https://www2.fundsforngos.org/cat/how-ngos-in-uganda-can-access-human-security-grants-for-rural-healthcare-education-and-sustainable-livelihoods",
@@ -11406,7 +11512,7 @@
    "link_code": 403,
    "verified_at": "2026-12-29",
    "first_seen": "2026-12-29 14:22",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -11440,7 +11546,7 @@
    "link_code": 403,
    "verified_at": "2026-12-29",
    "first_seen": "2026-12-29 14:22",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
