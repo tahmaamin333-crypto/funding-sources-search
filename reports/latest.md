@@ -1,22 +1,22 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-29 08:37 UTC
-- إجمالي الفرص المتاحة: **518**
-- جديد في التشغيل ده: **5**
+- الوقت: 2026-12-29 11:39 UTC
+- إجمالي الفرص المتاحة: **522**
+- جديد في التشغيل ده: **4**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
 ## جديد مناسب لك
 
-- [Call for Applications: UNESCO International Programme for the Development of Communication Grants (Southern Africa)](https://www2.fundsforngos.org/fellowships/call-for-applications-unesco-international-programme-for-the-development-of-communication-grants-southern-africa) — FundsforNGOs (2) — منحة تمويل — أفريقيا
+- [Commonwealth Young Leaders Fellowship 2027](https://opportunitydesk.org/2026/12/29/commonwealth-young-leaders-fellowship-2027) — Opportunity Desk — زمالة — دول نامية — آخر موعد: 2027-01-05
+- [How South African NGOs Can Navigate Funding Reductions: Corporate Giving, Social Enterprise and Alternative Grants in 2027](https://www2.fundsforngos.org/cat/how-south-african-ngos-can-navigate-funding-reductions-corporate-giving-social-enterprise-and-alternative-grants-in-2027) — FundsforNGOs (2) — منحة تمويل — أفريقيا
 
 ## كل الجديد
 
-- [Call for Applications: UNESCO International Programme for the Development of Communication Grants (Southern Africa)](https://www2.fundsforngos.org/fellowships/call-for-applications-unesco-international-programme-for-the-development-of-communication-grants-southern-africa) — FundsforNGOs (2) — منحة تمويل — أفريقيا (عالية)
-- [How Nigerian NGOs Can Survive Declining International Aid: Alternative Funding and Financial Sustainability Strategies for 2027](https://www2.fundsforngos.org/cat/how-nigerian-ngos-can-survive-declining-international-aid-alternative-funding-and-financial-sustainability-strategies-for-2027) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
-- [How NGOs in India Can Overcome Funding Reductions in 2027: CSR, Domestic Fundraising and International Grant Strategies](https://www2.fundsforngos.org/cat/how-ngos-in-india-can-overcome-funding-reductions-in-2027-csr-domestic-fundraising-and-international-grant-strategies) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
-- [Open Call: Grassroots Grant for Community Projects (United Kingdom)](https://www2.fundsforngos.org/cat/berkshire-community-foundation-grassroots-grant-for-local-projects) — FundsforNGOs (2) — منحة تمويل — دولة: بريطانيا (منخفضة)
-- [Call for Proposals: Small Projects Grants (Cameroon)](https://www2.fundsforngos.org/fellowships/call-for-proposals-small-projects-grants-cameroon) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
+- [Commonwealth Young Leaders Fellowship 2027](https://opportunitydesk.org/2026/12/29/commonwealth-young-leaders-fellowship-2027) — Opportunity Desk — زمالة — دول نامية (عالية) — آخر موعد: 2027-01-05
+- [How South African NGOs Can Navigate Funding Reductions: Corporate Giving, Social Enterprise and Alternative Grants in 2027](https://www2.fundsforngos.org/cat/how-south-african-ngos-can-navigate-funding-reductions-corporate-giving-social-enterprise-and-alternative-grants-in-2027) — FundsforNGOs (2) — منحة تمويل — أفريقيا (عالية)
+- [Eisenhower Fellowships Innovative Entrepreneurs Program 2027](https://opportunitydesk.org/2026/12/29/eisenhower-fellowships-innovative-entrepreneurs-program-2027) — Opportunity Desk — زمالة — عالمي (منخفضة) — آخر موعد: 2027-02-12
+- [Small Grants for Women’s Empowerment in India: International Donors, CSR Funding and Grassroots Opportunities](https://www2.fundsforngos.org/cat/small-grants-for-womens-empowerment-in-india-international-donors-csr-funding-and-grassroots-opportunities) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
 
 ## أقرب مواعيد تقديم
 

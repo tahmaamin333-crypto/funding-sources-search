@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-29T08:37:51Z",
- "count": 518,
- "new_count": 0,
+ "updated_at": "2026-12-29T11:39:10Z",
+ "count": 522,
+ "new_count": 2,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -3088,6 +3088,39 @@
    "is_new": false,
    "escalatable": false,
    "applicant_type": "فرد"
+  },
+  {
+   "id": "4cd8fddd8d23a68b",
+   "title": "Commonwealth Young Leaders Fellowship 2027",
+   "url": "https://opportunitydesk.org/2026/12/29/commonwealth-young-leaders-fellowship-2027",
+   "source": "Opportunity Desk",
+   "org": "Opportunity Desk",
+   "support_type": "زمالة",
+   "eligible": "Eligibility [",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دول نامية",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-29",
+   "deadline": "2027-01-05",
+   "tags": [
+    "تمويل",
+    "جغرافيا"
+   ],
+   "summary": "Deadline: January 5, 2027 Applications are open for the Commonwealth Young Leaders Fellowship 2027. The Fellowship is the flagship leadership programme of the Commonwealth Leaders Academy. It equips emerging leaders with the skills, international exposure and collaborative networks to address complex challenges and contribute to sustainable development. 2027 Project Themes include: Costs Support Available Eligibility [...]",
+   "score": 5,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-29",
+   "first_seen": "2026-12-29 11:39",
+   "is_new": true,
+   "escalatable": true
   },
   {
    "id": "4cb372be6c47064d",
@@ -8205,6 +8238,39 @@
    "blocked_reason": "محتاجة كيان: زيارة 12 شهر في جامعة بريطانية بترشيح من الجهة المضيفة — في تاب «محتاجة كيان»"
   },
   {
+   "id": "21209882b522c2f1",
+   "title": "Eisenhower Fellowships Innovative Entrepreneurs Program 2027",
+   "url": "https://opportunitydesk.org/2026/12/29/eisenhower-fellowships-innovative-entrepreneurs-program-2027",
+   "source": "Opportunity Desk",
+   "org": "Opportunity Desk",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-29",
+   "deadline": "2027-02-12",
+   "tags": [
+    "تمويل",
+    "جغرافيا"
+   ],
+   "summary": "Deadline: February 12, 2027 Applications are invited for the Eisenhower Fellowships Innovative Entrepreneurs Program 2027. The Eisenhower Fellowships will select ascendant, innovative international entrepreneurs, ages 32–45, who have demonstrated success in leading for-profit enterprises that generate positive social impact. These Fellows will spend nearly six weeks in the United States in October and November 2027. [...]",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-29",
+   "first_seen": "2026-12-29 11:39",
+   "is_new": true,
+   "escalatable": true
+  },
+  {
    "id": "9cc7f2d8ec5fb1d1",
    "title": "4th Rebecca H. Rhodes African Inclusive Literacy Research Prize 2027 ($5,000 prize)",
    "url": "https://opportunitydesk.org/2026/12/07/4th-rebecca-h-rhodes-african-inclusive-literacy-research-prize-2027",
@@ -11165,6 +11231,75 @@
    "escalatable": false
   },
   {
+   "id": "8f78a937a3b87f4d",
+   "title": "How South African NGOs Can Navigate Funding Reductions: Corporate Giving, Social Enterprise and Alternative Grants in 2027",
+   "url": "https://www2.fundsforngos.org/cat/how-south-african-ngos-can-navigate-funding-reductions-corporate-giving-social-enterprise-and-alternative-grants-in-2027",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-29",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Navigating the Shifting Sands: South African NGOs and Funding Resilience in 2027 The non-profit sector in South Africa, like much of the global landscape, faces a dynamic funding environment. Projections for 2027 indicate a continuation of trends that necessitate strategic adaptation for sustainability. While international aid reductions and evolving donor priorities present challenges, a closer... [Read More] The post How South African NGOs Can Navigate Funding Reductions: Corporate Giving, Social Enterprise and Alternative Grants in 2027 first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-29",
+   "first_seen": "2026-12-29 11:39",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+  },
+  {
+   "id": "13f00c96127e78bb",
+   "title": "Small Grants for Women’s Empowerment in India: International Donors, CSR Funding and Grassroots Opportunities",
+   "url": "https://www2.fundsforngos.org/cat/small-grants-for-womens-empowerment-in-india-international-donors-csr-funding-and-grassroots-opportunities",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-29",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا"
+   ],
+   "summary": "Small Grants for Women’s Empowerment in India: International Donors, CSR Funding and Grassroots Opportunities The landscape of funding for women’s empowerment in India is dynamic, with a growing recognition from both international bodies and domestic corporations that investing in women and girls yields significant societal and economic returns. For small, grassroots, and women-led non-governmental organizations... [Read More] The post Small Grants for Women’s Empowerment in India: International Donors, CSR Funding and Grassroots Opportunities first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-29",
+   "first_seen": "2026-12-29 11:39",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+  },
+  {
    "id": "430c5ce3bd962ca3",
    "title": "How Nigerian NGOs Can Survive Declining International Aid: Alternative Funding and Financial Sustainability Strategies for 2027",
    "url": "https://www2.fundsforngos.org/cat/how-nigerian-ngos-can-survive-declining-international-aid-alternative-funding-and-financial-sustainability-strategies-for-2027",
@@ -11195,7 +11330,7 @@
    "link_code": 403,
    "verified_at": "2026-12-29",
    "first_seen": "2026-12-29 08:37",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -11230,7 +11365,7 @@
    "link_code": 403,
    "verified_at": "2026-12-29",
    "first_seen": "2026-12-29 08:37",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -11265,7 +11400,7 @@
    "link_code": 403,
    "verified_at": "2026-12-29",
    "first_seen": "2026-12-29 08:37",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -11299,7 +11434,7 @@
    "link_code": 403,
    "verified_at": "2026-12-29",
    "first_seen": "2026-12-29 08:37",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -11333,7 +11468,7 @@
    "link_code": 403,
    "verified_at": "2026-12-29",
    "first_seen": "2026-12-29 08:37",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -17957,5 +18092,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 27
+ "escalatable_count": 29
 }
