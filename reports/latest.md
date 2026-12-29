@@ -1,10 +1,22 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-29 05:43 UTC
-- إجمالي الفرص المتاحة: **513**
-- جديد في التشغيل ده: **0**
+- الوقت: 2026-12-29 08:37 UTC
+- إجمالي الفرص المتاحة: **518**
+- جديد في التشغيل ده: **5**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
+
+## جديد مناسب لك
+
+- [Call for Applications: UNESCO International Programme for the Development of Communication Grants (Southern Africa)](https://www2.fundsforngos.org/fellowships/call-for-applications-unesco-international-programme-for-the-development-of-communication-grants-southern-africa) — FundsforNGOs (2) — منحة تمويل — أفريقيا
+
+## كل الجديد
+
+- [Call for Applications: UNESCO International Programme for the Development of Communication Grants (Southern Africa)](https://www2.fundsforngos.org/fellowships/call-for-applications-unesco-international-programme-for-the-development-of-communication-grants-southern-africa) — FundsforNGOs (2) — منحة تمويل — أفريقيا (عالية)
+- [How Nigerian NGOs Can Survive Declining International Aid: Alternative Funding and Financial Sustainability Strategies for 2027](https://www2.fundsforngos.org/cat/how-nigerian-ngos-can-survive-declining-international-aid-alternative-funding-and-financial-sustainability-strategies-for-2027) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
+- [How NGOs in India Can Overcome Funding Reductions in 2027: CSR, Domestic Fundraising and International Grant Strategies](https://www2.fundsforngos.org/cat/how-ngos-in-india-can-overcome-funding-reductions-in-2027-csr-domestic-fundraising-and-international-grant-strategies) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
+- [Open Call: Grassroots Grant for Community Projects (United Kingdom)](https://www2.fundsforngos.org/cat/berkshire-community-foundation-grassroots-grant-for-local-projects) — FundsforNGOs (2) — منحة تمويل — دولة: بريطانيا (منخفضة)
+- [Call for Proposals: Small Projects Grants (Cameroon)](https://www2.fundsforngos.org/fellowships/call-for-proposals-small-projects-grants-cameroon) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
 
 ## أقرب مواعيد تقديم
 

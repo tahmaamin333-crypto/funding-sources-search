@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T05:43:34Z",
- "count": 513,
+ "updated_at": "2026-12-29T08:37:51Z",
+ "count": 518,
  "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
@@ -108,7 +108,8 @@
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "88c0e8cc6250ebd3",
@@ -213,7 +214,8 @@
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "70ef1e5a54bf5bd4",
@@ -282,7 +284,8 @@
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 12:25",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "c925643c1a454afd",
@@ -316,7 +319,8 @@
    "verified_at": "2026-12-08",
    "first_seen": "2026-12-08 12:25",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "aa7e15dfb1e3a80c",
@@ -452,7 +456,8 @@
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "bc7b24e276f2315e",
@@ -1002,7 +1007,8 @@
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "c07257fd4c8764cd",
@@ -1584,7 +1590,8 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "55cf07f6a3463ebf",
@@ -1966,7 +1973,8 @@
    "verified_at": "2026-12-24",
    "first_seen": "2026-12-24 17:28",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "940453e6bfd82c0e",
@@ -2001,7 +2009,8 @@
    "verified_at": "2026-12-24",
    "first_seen": "2026-12-24 17:28",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "006d002d0cefc1c3",
@@ -2073,7 +2082,8 @@
    "verified_at": "2026-12-24",
    "first_seen": "2026-12-24 17:28",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "f3988024eecdfd9e",
@@ -2108,7 +2118,8 @@
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "4a249d142dcd7f8d",
@@ -2143,7 +2154,8 @@
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "bb57f6d374714020",
@@ -2281,7 +2293,8 @@
    "verified_at": "2026-12-16",
    "first_seen": "2026-12-16 07:20",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "b6c0b65d51af7aca",
@@ -2661,7 +2674,8 @@
    "verified_at": "2026-12-24",
    "first_seen": "2026-12-24 17:28",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "628f409b232b796f",
@@ -3108,7 +3122,8 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "3530d0d007c7c509",
@@ -3178,7 +3193,8 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "744879403e56048d",
@@ -3249,7 +3265,8 @@
    "first_seen": "2026-12-18 14:23",
    "is_new": false,
    "escalatable": false,
-   "duplicate_of": "f22f5f53747d6c2f"
+   "duplicate_of": "f22f5f53747d6c2f",
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "f22f5f53747d6c2f",
@@ -3284,7 +3301,8 @@
    "first_seen": "2026-12-18 09:05",
    "is_new": false,
    "escalatable": false,
-   "duplicate_of": "fc83051108345b59"
+   "duplicate_of": "fc83051108345b59",
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "703cbd33e82742a8",
@@ -3487,7 +3505,8 @@
    "verified_at": "2026-12-24",
    "first_seen": "2026-12-24 17:28",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "876299b4f35789ca",
@@ -3731,7 +3750,8 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "30191cbb4eb0327e",
@@ -3766,7 +3786,8 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "3affc1d161074533",
@@ -4009,7 +4030,8 @@
    "verified_at": "2026-12-24",
    "first_seen": "2026-12-24 17:28",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "e5b3e79160716342",
@@ -4077,7 +4099,8 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 07:54",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "5f2b170e665c858b",
@@ -4525,8 +4548,9 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": true,
-   "applicant_type": null
+   "escalatable": false,
+   "applicant_type": null,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "fda8c836d112e6bc",
@@ -4807,7 +4831,8 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false,
+   "blocked_reason": "رسوم تقديم 19 دولار عند الإرسال — مخالف شرط التكلفة صفر"
   },
   {
    "id": "c53e31fe5712d770",
@@ -4842,7 +4867,8 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false,
+   "blocked_reason": "مقيّد بشبكة Teach For All (مشارك/خريج برنامج شريك) — أمين مش عضو"
   },
   {
    "id": "acee13947709daac",
@@ -5014,7 +5040,8 @@
    "verified_at": "2026-12-17",
    "first_seen": "2026-12-17 06:42",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "177065610168a1c9",
@@ -5283,8 +5310,9 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": true,
-   "applicant_type": null
+   "escalatable": false,
+   "applicant_type": null,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "794726eada9a76bd",
@@ -5385,8 +5413,9 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": true,
-   "applicant_type": "فرد"
+   "escalatable": false,
+   "applicant_type": "فرد",
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "d974950b82f69d30",
@@ -5490,7 +5519,8 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "dc719198afd109d7",
@@ -5664,8 +5694,9 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": true,
-   "applicant_type": null
+   "escalatable": false,
+   "applicant_type": null,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "6b1aa07b6fc73975",
@@ -6252,7 +6283,8 @@
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "754793653d3c5f09",
@@ -6490,7 +6522,8 @@
    "verified_at": "2026-12-24",
    "first_seen": "2026-12-24 17:28",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "3b686ca2d42ca650",
@@ -6525,7 +6558,8 @@
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "eab80fc9167ecd1d",
@@ -6802,7 +6836,8 @@
    "verified_at": "2026-12-24",
    "first_seen": "2026-12-24 17:28",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "5b0143d5fa695711",
@@ -6839,7 +6874,8 @@
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 21:43",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "fb46bb383ce4263c",
@@ -6874,7 +6910,8 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "5e8be56ad74cac6f",
@@ -6980,7 +7017,8 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "0045abd7e2f5d6c6",
@@ -7016,7 +7054,8 @@
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 20:28",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "691e2854ded85208",
@@ -7251,7 +7290,8 @@
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
    "escalatable": false,
-   "applicant_type": null
+   "applicant_type": null,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "ae1676cc890596a9",
@@ -7430,7 +7470,8 @@
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "594aad612ab25f4e",
@@ -7535,7 +7576,8 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "fb25ea6a3716fe85",
@@ -7572,7 +7614,8 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "c16709b4286dbbba",
@@ -7778,7 +7821,8 @@
    "verified_at": "2026-12-24",
    "first_seen": "2026-12-24 17:28",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "ec0553ba147008c2",
@@ -7985,7 +8029,8 @@
    "verified_at": "2026-12-24",
    "first_seen": "2026-12-24 17:28",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "4b8d32552d2d4bac",
@@ -8228,7 +8273,8 @@
    "verified_at": "2026-12-24",
    "first_seen": "2026-12-24 17:28",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "7df907ddc9bc61dc",
@@ -8263,7 +8309,8 @@
    "verified_at": "2026-12-24",
    "first_seen": "2026-12-24 17:28",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "2ad74d2cc3aff585",
@@ -8882,7 +8929,8 @@
    "first_seen": "2026-12-08 12:25",
    "is_new": false,
    "escalatable": false,
-   "applicant_type": null
+   "applicant_type": null,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "6f03cfa8ba52ebe0",
@@ -9056,7 +9104,8 @@
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "37ddd18f59a9f6fa",
@@ -9334,8 +9383,9 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": true,
-   "applicant_type": null
+   "escalatable": false,
+   "applicant_type": null,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "d18f1c6f8dbca352",
@@ -9881,7 +9931,8 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "abdadf8a5bfcc641",
@@ -10190,7 +10241,8 @@
    "verified_at": "2026-12-24",
    "first_seen": "2026-12-24 17:28",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "5bb858bb1d9dd39d",
@@ -10224,8 +10276,9 @@
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-08 12:25",
    "is_new": false,
-   "escalatable": true,
-   "applicant_type": null
+   "escalatable": false,
+   "applicant_type": null,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "0f4c4e156c1cd669",
@@ -10431,7 +10484,8 @@
    "verified_at": "2026-12-24",
    "first_seen": "2026-12-24 17:28",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "8e99be257f685444",
@@ -10467,7 +10521,8 @@
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "0de532756ad4a612",
@@ -10682,7 +10737,8 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "380bc254d5787a9a",
@@ -10717,7 +10773,8 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "045e0759c107e82f",
@@ -10786,7 +10843,8 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "61868005a2d87bf5",
@@ -10825,7 +10883,8 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "3b4c8f5ac0c4bc03",
@@ -11104,6 +11163,179 @@
    "first_seen": "2026-12-21 20:28",
    "is_new": false,
    "escalatable": false
+  },
+  {
+   "id": "430c5ce3bd962ca3",
+   "title": "How Nigerian NGOs Can Survive Declining International Aid: Alternative Funding and Financial Sustainability Strategies for 2027",
+   "url": "https://www2.fundsforngos.org/cat/how-nigerian-ngos-can-survive-declining-international-aid-alternative-funding-and-financial-sustainability-strategies-for-2027",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-29",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Navigating the Shifting Landscape: Strategies for Nigerian NGOs in a Post-International Aid Era The landscape of international aid is undergoing a significant transformation, presenting both challenges and opportunities for non-governmental organizations (NGOs) in Nigeria. As global development priorities shift and donor strategies evolve, the reliance on traditional international funding streams is diminishing. For Nigerian NGOs,... [Read More] The post How Nigerian NGOs Can Survive Declining International Aid: Alternative Funding and Financial Sustainability Strategies for 2027 first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-29",
+   "first_seen": "2026-12-29 08:37",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+  },
+  {
+   "id": "38867335d61cbd76",
+   "title": "How NGOs in India Can Overcome Funding Reductions in 2027: CSR, Domestic Fundraising and International Grant Strategies",
+   "url": "https://www2.fundsforngos.org/cat/how-ngos-in-india-can-overcome-funding-reductions-in-2027-csr-domestic-fundraising-and-international-grant-strategies",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-29",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Navigating Funding Shifts: India’s NGO Landscape in 2027 The non-profit sector in India, like its global counterparts, is continuously adapting to evolving financial realities. As we approach 2027, several international and domestic trends are reshaping the funding ecosystem for NGOs. Reductions in traditional international aid, shifting donor priorities towards impact-driven and locally-led initiatives, and the... [Read More] The post How NGOs in India Can Overcome Funding Reductions in 2027: CSR, Domestic Fundraising and International Grant Strategies first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-29",
+   "first_seen": "2026-12-29 08:37",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+  },
+  {
+   "id": "58bcf5357adaaa44",
+   "title": "Call for Applications: UNESCO International Programme for the Development of Communication Grants (Southern Africa)",
+   "url": "https://www2.fundsforngos.org/fellowships/call-for-applications-unesco-international-programme-for-the-development-of-communication-grants-southern-africa",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-29",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "منطقة_مناسبة"
+   ],
+   "summary": "The United Nations Educational, Scientific and Cultural Organization (UNESCO) invites applications for its 2027 International Programme for the Development of Communication (IPDC) grants to support locally driven media development initiatives across Southern Africa. Grants ranging from USD 10,000 to USD 35,000 are available for projects promoting independent journalism, media pluralism, journalist safety, professional development and... [Read More] The post Call for Applications: UNESCO International Programme for the Development of Communication Grants (Southern Africa) first appeared on fundsforNGOs .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-29",
+   "first_seen": "2026-12-29 08:37",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+  },
+  {
+   "id": "6594e3e83122347a",
+   "title": "Open Call: Grassroots Grant for Community Projects (United Kingdom)",
+   "url": "https://www2.fundsforngos.org/cat/berkshire-community-foundation-grassroots-grant-for-local-projects",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دولة: بريطانيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-29",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تعليم"
+   ],
+   "summary": "The Grassroots Grant, offered by the Berkshire Community Foundation, provides up to £5,000 to support grassroots organizations addressing community needs in Berkshire. Applications are open until 28 January 2027. This grant aims to support a wide variety of local projects that bring people together, provide education, and improve community wellbeing. The post Open Call: Grassroots Grant for Community Projects (United Kingdom) first appeared on fundsforNGOs .",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-29",
+   "first_seen": "2026-12-29 08:37",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
+  },
+  {
+   "id": "89d9f9e85885895e",
+   "title": "Call for Proposals: Small Projects Grants (Cameroon)",
+   "url": "https://www2.fundsforngos.org/fellowships/call-for-proposals-small-projects-grants-cameroon",
+   "source": "FundsforNGOs (2)",
+   "org": "FundsforNGOs (2)",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-29",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "تعليم"
+   ],
+   "summary": "The Swiss Embassy's Small Projects program provides grants for local organizations in Cameroon aiming to drive sustainable development. This initiative supports projects that address governance, health, education, economic development, and social cohesion, with a focus on women's and youth empowerment. Interested organizations should submit proposals by 15 January 2027. The post Call for Proposals: Small Projects Grants (Cameroon) first appeared on fundsforNGOs .",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
+   "link_code": 403,
+   "verified_at": "2026-12-29",
+   "first_seen": "2026-12-29 08:37",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
   {
    "id": "1a5694bd9b32112d",
@@ -16961,7 +17193,8 @@
    "restricted_to": null,
    "age_limit": null,
    "min_age": null,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "cf671f96e2a439e5",
@@ -16994,7 +17227,8 @@
    "restricted_to": null,
    "age_limit": null,
    "min_age": null,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "1678f5fdbebc7eea",
@@ -17723,5 +17957,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 52
+ "escalatable_count": 27
 }
