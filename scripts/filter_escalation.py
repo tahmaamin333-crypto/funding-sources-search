@@ -82,6 +82,26 @@ INDIVIDUAL = re.compile(
     r"young professionals?|applicants?|writers?|journalists?|artists?|أفراد)", re.I)
 
 
+STUDENT_REQ = re.compile(
+    r"\b(ph\.?d|doctoral|doctorate|post-?doc(?:toral)?)\b"
+    r"|\b(undergraduate|bachelor'?s?|master'?s|msc|mba|postgraduate|graduates?)\b"
+    r"|\b(teenagers?|high\s+school|secondary\s+school)\b"
+    r"|\b(?:currently|current)\s+enrol+ed\b|\benrol+ed\s+(?:in|at)\b"
+    r"|\b(students?\s+only|for\s+students|open\s+to\s+students|university\s+students?|college\s+students?)\b"
+    r"|\b(graduation\s+year|class\s+of\s+\d{4}|final[- ]year\s+students?)\b"
+    r"|\bmust\s+(?:be|hold|have)\s+(?:a\s+)?(?:bachelor|master|phd|degree)\b"
+    r"|(طالب|طلبة|طلاب|قيد جامعي|سنة التخرج)", re.I)
+
+UNI_SCHOLARSHIP = re.compile(
+    r"\b(universit(?:y|ies)|college|school\s+of|business\s+school)\b[^.]{0,80}"
+    r"\b(scholarships?|tuition|studentships?)\b", re.I)
+
+NETWORK_REQ = re.compile(
+    r"\b(network\s+partner|partner\s+organi[sz]ation|members?\s+only|open\s+to\s+members"
+    r"|must\s+be\s+a\s+member|alumni\s+of|affiliated\s+(?:with|to)\s+(?:a\s+)?(?:partner|network))\b"
+    r"|(شبكة الشركاء|أعضاء فقط)", re.I)
+
+
 def actionable(item):
     """باب تقديم حقيقي ولا مقال/صفحة تجميع؟ (قاعدة أمين: لينك تقديم بموعد = تفضل، مقال = تتشال)"""
     title = str(item.get("title") or "")
@@ -238,6 +258,54 @@ def block_missing_deadline(items):
     return added
 
 
+MANUAL_BLOCKS = {
+    "https://www.afterschoolafrica.com/124522/teach-for-all-inclusive-education-fellowship":
+        "مقيّد بشبكة Teach For All (مشارك/خريج برنامج شريك) — أمين مش عضو",
+}
+
+
+def block_student_network(items):
+    """قاعدة أمين: أي برنامج بيطلب قيد جامعي حالي أو دكتوراه أو سنة تخرج معينة،
+    أو مقيّد بشبكة أو عضوية (زي Teach For All)، يتحسب مش مؤهل من الأول وميتعدّاش.
+    بيتسجل في blocked.json بالسبب عشان ميتعادش مراجعته كل دورة."""
+    try:
+        with open(BLOCKED_FILE, encoding="utf-8") as f:
+            doc = json.load(f) or {}
+    except (OSError, ValueError):
+        doc = {}
+    blocked = doc.get("blocked")
+    if not isinstance(blocked, dict):
+        blocked = {}
+    added = 0
+    for it in items:
+        url = str(it.get("url") or "").strip()
+        if not url or url in blocked:
+            continue
+        text = " ".join([str(it.get("title") or ""), str(it.get("eligible") or ""),
+                         str(it.get("requirements") or "")])
+        reason = MANUAL_BLOCKS.get(url)
+        if reason:
+            blocked[url] = {"reason": reason, "date": TODAY}
+            it["blocked_reason"] = reason
+            added += 1
+            continue
+        title = str(it.get("title") or "")
+        if STUDENT_REQ.search(text) or UNI_SCHOLARSHIP.search(title):
+            reason = "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
+        elif NETWORK_REQ.search(text):
+            reason = "مقيّد بشبكة أو عضوية — أمين مش عضو"
+        if not reason:
+            continue
+        blocked[url] = {"reason": reason, "date": TODAY}
+        it["blocked_reason"] = reason
+        added += 1
+    if added:
+        doc["blocked"] = blocked
+        with open(BLOCKED_FILE, "w", encoding="utf-8") as f:
+            json.dump(doc, f, ensure_ascii=False, indent=1)
+    return added
+
+
 def escalatable(item):
     """اللي يستاهل يوصل لأمين: مش مقصور على دولة تانية، في مجاله، عنده موعد جاي، ولينكه باب تقديم مش مقال."""
     if str(item.get("url") or "").strip() in blocked_map():
@@ -269,6 +337,9 @@ def main():
         items = doc.get("items", [])
         for it in items:
             it["priority"] = priority(it)
+        added_sn = block_student_network(items)
+        if added_sn:
+            print("blocked.json: اتضاف", added_sn, "فرصة بقيد جامعي أو عضوية")
         for it in items:
             it["escalatable"] = escalatable(it)
             reason = blocked_map().get(str(it.get("url") or "").strip())
@@ -293,4 +364,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
