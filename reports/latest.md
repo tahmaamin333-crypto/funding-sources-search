@@ -1,22 +1,24 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-29 11:39 UTC
-- إجمالي الفرص المتاحة: **522**
-- جديد في التشغيل ده: **4**
+- الوقت: 2026-12-29 14:22 UTC
+- إجمالي الفرص المتاحة: **528**
+- جديد في التشغيل ده: **6**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
 ## جديد مناسب لك
 
-- [Commonwealth Young Leaders Fellowship 2027](https://opportunitydesk.org/2026/12/29/commonwealth-young-leaders-fellowship-2027) — Opportunity Desk — زمالة — دول نامية — آخر موعد: 2027-01-05
-- [How South African NGOs Can Navigate Funding Reductions: Corporate Giving, Social Enterprise and Alternative Grants in 2027](https://www2.fundsforngos.org/cat/how-south-african-ngos-can-navigate-funding-reductions-corporate-giving-social-enterprise-and-alternative-grants-in-2027) — FundsforNGOs (2) — منحة تمويل — أفريقيا
+- [Kummer Vanguard Scholars Program 2027–28 at Missouri University of Science and Technology ($2,000 per year for 250 undergraduates)](https://www.afterschoolafrica.com/124823/kummer-vanguard-scholars-program-2027-28-at-missouri-university-of-science-and-technology-2000-per-year-for-250-undergraduates) — AfterSchoolAfrica — برنامج تدريب — أفريقيا — آخر موعد: 2027-01-15
+- [A*STAR Graduate Scholarship (AGS) in Singapore (STEM & Computing PhD — Full Funding)](https://www.afterschoolafrica.com/124813/astar-graduate-scholarship-ags-in-singapore-stem-computing-phd-full-funding) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2027-02-01
 
 ## كل الجديد
 
-- [Commonwealth Young Leaders Fellowship 2027](https://opportunitydesk.org/2026/12/29/commonwealth-young-leaders-fellowship-2027) — Opportunity Desk — زمالة — دول نامية (عالية) — آخر موعد: 2027-01-05
-- [How South African NGOs Can Navigate Funding Reductions: Corporate Giving, Social Enterprise and Alternative Grants in 2027](https://www2.fundsforngos.org/cat/how-south-african-ngos-can-navigate-funding-reductions-corporate-giving-social-enterprise-and-alternative-grants-in-2027) — FundsforNGOs (2) — منحة تمويل — أفريقيا (عالية)
-- [Eisenhower Fellowships Innovative Entrepreneurs Program 2027](https://opportunitydesk.org/2026/12/29/eisenhower-fellowships-innovative-entrepreneurs-program-2027) — Opportunity Desk — زمالة — عالمي (منخفضة) — آخر موعد: 2027-02-12
-- [Small Grants for Women’s Empowerment in India: International Donors, CSR Funding and Grassroots Opportunities](https://www2.fundsforngos.org/cat/small-grants-for-womens-empowerment-in-india-international-donors-csr-funding-and-grassroots-opportunities) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
+- [Kummer Vanguard Scholars Program 2027–28 at Missouri University of Science and Technology ($2,000 per year for 250 undergraduates)](https://www.afterschoolafrica.com/124823/kummer-vanguard-scholars-program-2027-28-at-missouri-university-of-science-and-technology-2000-per-year-for-250-undergraduates) — AfterSchoolAfrica — برنامج تدريب — أفريقيا (عالية) — آخر موعد: 2027-01-15
+- [A*STAR Graduate Scholarship (AGS) in Singapore (STEM & Computing PhD — Full Funding)](https://www.afterschoolafrica.com/124813/astar-graduate-scholarship-ags-in-singapore-stem-computing-phd-full-funding) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-02-01
+- [University College London (UCL) EPSRC Doctoral Landscape Award (UELA) 2027–2028 in the UK (4-Year PhD, £26,022 Stipend)](https://www.afterschoolafrica.com/124935/epsrc-doctoral-landscape-award-uela) — AfterSchoolAfrica — جائزة — أفريقيا (منخفضة) — آخر موعد: 2027-01-08
+- [Strathmore University @iLabAfrica Research Scholar Programme 2027 in Nairobi, Kenya (Full MSc Tuition, Monthly Stipend & Allowance)](https://www.afterschoolafrica.com/124816/strathmore-university-ilabafrica-research-scholar-programme) — AfterSchoolAfrica — برنامج تدريب — أفريقيا (منخفضة) — آخر موعد: 2027-01-15
+- [Humanitarian Funding for NGOs in South Asia: International Grants, Regional Challenges and Emergency Fundraising Strategies for 2027](https://www2.fundsforngos.org/cat/humanitarian-funding-for-ngos-in-south-asia-international-grants-regional-challenges-and-emergency-fundraising-strategies-for-2027) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
+- [How NGOs in Uganda Can Access Human Security Grants for Rural Healthcare, Education and Sustainable Livelihoods](https://www2.fundsforngos.org/cat/how-ngos-in-uganda-can-access-human-security-grants-for-rural-healthcare-education-and-sustainable-livelihoods) — FundsforNGOs (2) — منحة تمويل — دولة: أوغندا (منخفضة)
 
 ## أقرب مواعيد تقديم
 
