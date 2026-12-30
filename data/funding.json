@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-30T17:26:41Z",
- "count": 555,
- "new_count": 1,
+ "updated_at": "2026-12-30T20:35:51Z",
+ "count": 557,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -3514,6 +3514,42 @@
    "applicant_type": null
   },
   {
+   "id": "095d1a991ff131cb",
+   "title": "Erasmus Mundus Human Response Master’s Scholarships 2027–2029 (€1,400 Monthly Stipend)",
+   "url": "https://www.afterschoolafrica.com/125079/erasmus-mundus-human-response-masters-scholarships-e1400-monthly-stipend",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": "فرد",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-30",
+   "deadline": "2027-01-07",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Apply for one of 15 Erasmus Mundus Human Response scholarships for a two-year master’s in humanitarian response, health and displacement. Scholarship recipients receive €1,400 monthly, tuition coverage and insurance. Deadline: January 7, 2027. After School Africa",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-30",
+   "first_seen": "2026-12-30 20:35",
+   "is_new": true,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب",
+   "escalatable": false
+  },
+  {
    "id": "2bf003ec18dde683",
    "title": "Quantum Informatics CDT (QI CDT) PhD Studentships 2027/28 (Cohort 3 — University of Edinburgh & Partner Network, Fully Funded)",
    "url": "https://www.afterschoolafrica.com/124827/quantum-informatics-cdt-qi-cdt-phd-studentships",
@@ -4733,6 +4769,42 @@
    "blocked_reason": "منظمات غير حكومية وخيرية أوكرانية بخبرة سنتين+ في مناطق أوكرانية محددة — مش أفراد ومصر مش مؤهلة"
   },
   {
+   "id": "1c514344d2fe79c6",
+   "title": "Carnegie Mellon University Qatar (CMU-Q) Undergraduate Scholarships & QF Grant 2027–2028",
+   "url": "https://www.afterschoolafrica.com/125031/carnegie-mellon-university-scholarships",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-30",
+   "deadline": "2027-01-15",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Qatar Foundation provides a world-class financial aid program for students admitted to Carnegie Mellon University Qatar. The program, which is possible thanks to the generosity of Qatar Foundation, provides need-based financial aid to students of all nationalities, with no repayment. Grants cover up to the full cost of attendance based on each family’s unique financial ... Read more After School Africa",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-30",
+   "first_seen": "2026-12-30 20:35",
+   "is_new": true,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب",
+   "escalatable": false
+  },
+  {
    "id": "3bf00f7cac6ebb0b",
    "title": "University of Minnesota Carlson MS in Business Analytics & Artificial Intelligence (MSBAi) Scholarship 2027 in Minneapolis, USA (Guaranteed Merit Award)",
    "url": "https://www.afterschoolafrica.com/124820/university-of-minnesota-carlson-ms-in-business-analytics-artificial-intelligence-msbai-scholarship-2027-in-minneapolis-usa-guaranteed-merit-award",
@@ -4765,8 +4837,9 @@
    "link_code": 200,
    "verified_at": "2026-12-30",
    "first_seen": "2026-12-30 17:26",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "b7dfd830be2a3413",
@@ -7053,7 +7126,7 @@
    "link_code": 200,
    "verified_at": "2026-12-30",
    "first_seen": "2026-12-30 17:26",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -11974,7 +12047,7 @@
    "link_code": 200,
    "verified_at": "2026-12-30",
    "first_seen": "2026-12-30 17:26",
-   "is_new": true,
+   "is_new": false,
    "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب",
    "escalatable": false
   },
@@ -19258,5 +19331,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 33
+ "escalatable_count": 32
 }

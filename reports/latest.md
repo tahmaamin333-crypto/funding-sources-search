@@ -1,22 +1,20 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-30 17:26 UTC
-- إجمالي الفرص المتاحة: **555**
-- جديد في التشغيل ده: **3**
+- الوقت: 2026-12-30 20:35 UTC
+- إجمالي الفرص المتاحة: **557**
+- جديد في التشغيل ده: **2**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
 ## جديد مناسب لك
 
-- [University of Minnesota Carlson MS in Business Analytics & Artificial Intelligence (MSBAi) Scholarship 2027 in Minneapolis, USA (Guaranteed Merit Award)](https://www.afterschoolafrica.com/124820/university-of-minnesota-carlson-ms-in-business-analytics-artificial-intelligence-msbai-scholarship-2027-in-minneapolis-usa-guaranteed-merit-award) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2027-01-15
-- [University of Oxford (Nuffield College) PhD/DPhil Scholarship in Global Governance and Human Security 2027/28 (Fully Funded Overseas Fees + UKRI Stipend)](https://www.afterschoolafrica.com/76410/university-of-oxford-nuffield-college-phd-dphil-scholarship) — AfterSchoolAfrica — منحة دراسية — أفريقيا
-- [The Pan-African Re/Insurance Journalism Awards 2027 for Business Journalists](https://www.opportunitiesforafricans.com/the-pan-african-re-insurance-journalism-awards-2027-for-business-journalists) — Opportunities for Africans — جائزة — أفريقيا — آخر موعد: 2027-01-31
+- [Erasmus Mundus Human Response Master’s Scholarships 2027–2029 (€1,400 Monthly Stipend)](https://www.afterschoolafrica.com/125079/erasmus-mundus-human-response-masters-scholarships-e1400-monthly-stipend) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2027-01-07
+- [Carnegie Mellon University Qatar (CMU-Q) Undergraduate Scholarships & QF Grant 2027–2028](https://www.afterschoolafrica.com/125031/carnegie-mellon-university-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2027-01-15
 
 ## كل الجديد
 
-- [University of Minnesota Carlson MS in Business Analytics & Artificial Intelligence (MSBAi) Scholarship 2027 in Minneapolis, USA (Guaranteed Merit Award)](https://www.afterschoolafrica.com/124820/university-of-minnesota-carlson-ms-in-business-analytics-artificial-intelligence-msbai-scholarship-2027-in-minneapolis-usa-guaranteed-merit-award) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-01-15
-- [University of Oxford (Nuffield College) PhD/DPhil Scholarship in Global Governance and Human Security 2027/28 (Fully Funded Overseas Fees + UKRI Stipend)](https://www.afterschoolafrica.com/76410/university-of-oxford-nuffield-college-phd-dphil-scholarship) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية)
-- [The Pan-African Re/Insurance Journalism Awards 2027 for Business Journalists](https://www.opportunitiesforafricans.com/the-pan-african-re-insurance-journalism-awards-2027-for-business-journalists) — Opportunities for Africans — جائزة — أفريقيا (عالية) — آخر موعد: 2027-01-31
+- [Erasmus Mundus Human Response Master’s Scholarships 2027–2029 (€1,400 Monthly Stipend)](https://www.afterschoolafrica.com/125079/erasmus-mundus-human-response-masters-scholarships-e1400-monthly-stipend) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-01-07
+- [Carnegie Mellon University Qatar (CMU-Q) Undergraduate Scholarships & QF Grant 2027–2028](https://www.afterschoolafrica.com/125031/carnegie-mellon-university-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-01-15
 
 ## أقرب مواعيد تقديم
 
