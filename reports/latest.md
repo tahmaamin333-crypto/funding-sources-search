@@ -1,24 +1,10 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-30 05:39 UTC
+- الوقت: 2026-12-30 08:28 UTC
 - إجمالي الفرص المتاحة: **544**
-- جديد في التشغيل ده: **7**
-- مصادر اتقرأت: 17/17
+- جديد في التشغيل ده: **0**
+- مصادر اتقرأت: 14/17 (فشل: FundsforNGOs, FundsforNGOs (2), AfriLabs)
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
-
-## جديد مناسب لك
-
-- [Call for Projects: KBF Africa Prize 2027-2028](https://www2.fundsforngos.org/community-development-2/call-for-projects-kbf-africa-prize-2027-2028) — FundsforNGOs (2) — جائزة — أفريقيا — آخر موعد: 2027-02-25
-
-## كل الجديد
-
-- [Call for Projects: KBF Africa Prize 2027-2028](https://www2.fundsforngos.org/community-development-2/call-for-projects-kbf-africa-prize-2027-2028) — FundsforNGOs (2) — جائزة — أفريقيا (عالية) — آخر موعد: 2027-02-25
-- [Open Call: Global North Fellowships 2027](https://www2.fundsforngos.org/fellowships/open-call-global-north-fellowships-2027) — FundsforNGOs (2) — زمالة — عالمي (متوسطة) — آخر موعد: 2027-01-15
-- [Andrew Wyld Research Support Grant: Funding for Art History Research](https://www2.fundsforngos.org/fellowships/andrew-wyld-research-support-grant-funding-for-art-history-research) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
-- [CFAs: Enhancing Climate Resilience, Youth Economic Empowerment and Gender Equality (Pakistan)](https://www2.fundsforngos.org/fellowships/cfas-enhancing-climate-resilience-youth-economic-empowerment-and-gender-equality-pakistan) — FundsforNGOs (2) — فرصة تمويل — دولة: باكستان (منخفضة)
-- [Apply for FLIGHT Funding to Strengthen Foundational Learning (Côte d’Ivoire)](https://www2.fundsforngos.org/fellowships/apply-for-flight-funding-to-strengthen-foundational-learning-cote-divoire) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة) — آخر موعد: 2027-01-13
-- [EUI School of Transnational Governance Policy Leader Fellowship 2027 (Fully-funded)](https://opportunitydesk.org/2026/12/30/eui-school-of-transnational-governance-policy-leader-fellowship-2027) — Opportunity Desk — زمالة — عالمي (منخفضة) — آخر موعد: 2027-02-22
-- [Call for Applications: New Narratives: Master’s Degree Scholarship](https://www2.fundsforngos.org/fellowships/new-narratives-master-s-degree-scholarship-by-the-paul-mellon-centre) — FundsforNGOs (2) — منحة دراسية — عالمي (منخفضة)
 
 ## أقرب مواعيد تقديم
 

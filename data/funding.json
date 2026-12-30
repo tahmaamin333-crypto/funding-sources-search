@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-30T05:39:24Z",
+ "updated_at": "2026-12-30T08:28:14Z",
  "count": 544,
- "new_count": 3,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -4448,8 +4448,9 @@
    "link_code": 403,
    "verified_at": "2026-12-30",
    "first_seen": "2026-12-30 05:39",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "عقد استشارات لفريق في كوت ديفوار — محتاج كيان وفريق ومكان، مش فرد"
   },
   {
    "id": "f2f57dbac6230aca",
@@ -4727,8 +4728,9 @@
    "link_code": 403,
    "verified_at": "2026-12-30",
    "first_seen": "2026-12-30 05:39",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "لطلبة بكالوريوس/دراسات عليا من دول الشمال العالمي — أمين مش طالب ومش من هناك"
   },
   {
    "id": "8e03990a7ca72466",
@@ -9255,7 +9257,7 @@
    "link_code": 200,
    "verified_at": "2026-12-30",
    "first_seen": "2026-12-30 05:39",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -9325,8 +9327,9 @@
    "link_code": 403,
    "verified_at": "2026-12-30",
    "first_seen": "2026-12-30 05:39",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "للمنظمات الأفريقية بس (اتنقلت لتاب «محتاجة كيان») — أمين معندوش كيان"
   },
   {
    "id": "d676b3e1b5b92e3a",
@@ -11693,7 +11696,7 @@
    "link_code": 403,
    "verified_at": "2026-12-30",
    "first_seen": "2026-12-30 05:39",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -11727,7 +11730,7 @@
    "link_code": 403,
    "verified_at": "2026-12-30",
    "first_seen": "2026-12-30 05:39",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -11761,7 +11764,7 @@
    "link_code": 403,
    "verified_at": "2026-12-30",
    "first_seen": "2026-12-30 05:39",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -18872,5 +18875,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 30
+ "escalatable_count": 27
 }
