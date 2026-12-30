@@ -6,7 +6,7 @@ import os
 import re
 
 COUNTRIES = [
-    "united kingdom", "uk", "england", "scotland", "india", "canada", "united states",
+    "united kingdom", "uk", "england", "scotland", "ukraine", "india", "canada", "united states",
     "usa", "australia", "germany", "france", "netherlands", "sweden", "norway",
     "denmark", "finland", "japan", "china", "brazil", "mexico", "pakistan",
     "bangladesh", "indonesia", "philippines", "vietnam", "turkey", "iran", "kenya",
@@ -40,18 +40,20 @@ def blocked(item):
 
 FIELD = re.compile(
     r"(software|developer|developers|programming|coding|code|hackathon|tech|technology|"
-    r"digital|data|ai\\b|artificial intelligence|machine learning|cloud|api\\b|open source|"
+    r"digital|data|ai\b|artificial intelligence|machine learning|cloud|api\b|open source|"
     r"startup|start-up|entrepreneur|small business|incubator|accelerator|"
     r"education|edtech|student|students|school|teacher|teaching|learning|scholarship|"
-    r"fellowship|curriculum|stem\\b|"
+    r"fellowship|curriculum|stem\b|"
     r"energy|solar|renewable|climate|cleantech|electricity|power|grid|"
     r"تكنولوجيا|برمجة|تعليم|طاقة|شمسي|شمسية|ريادة|شركات ناشئة|مسرعة|حاضنة|"
     r"مدارس|جامعات|اشتراكات|أرصدة|ذكاء اصطناعي)", re.I)
 MONEY = re.compile(
     r"(grant|funding|credits|award|prize|stipend|cash|usd|\\$|أرصدة|تمويل|منحة|جائزة)", re.I)
 OFF_FIELD = re.compile(
-    r"(artistic|arts?\\b|art\\b|culture|theatre|theater|music|poetry|literary|film|"
-    r"journalis|media studies|leukemia|leukaemia|cancer|medical|clinical|nurs|"
+    r"(artistic|arts?\b|art\b|artists?|culture|cultural|theatre|theater|music|"
+    r"poetry|poets?|literary|writers?|film|filmmakers?|"
+    r"journalis|journalists?|media\b|media studies|leukemia|leukaemia|cancer|medical|clinical|nurs|"
+    r"judicial|justice|"
     r"\bphoto\w*|\blaw\b|\blaws\b|\blegal\b|\bjuris\w*|"
     r"sport|athlet|biodiversity|conservation|wildlife|heritage|archaeolog|theolog|"
     r"agricultur|farming|livestock|sanitation|water supply)", re.I)
@@ -74,6 +76,7 @@ ORG_ONLY = re.compile(
     r"|((?:organi[sz]ations?|institutions?|universities|ngos?)\s+(?:only|are\s+eligible|can\s+apply|are\s+invited))"
     r"|(consortium\s+of|partnership\s+of\s+(?:organi[sz]ations?|institutions?))"
     r"|(must\s+be\s+(?:a\s+)?(?:registered|accredited)\s+(?:organi[sz]ation|institution|ngo|university))"
+    r"|\bfor\s+research\s+institutions?\b|\bresearch\s+institutions?\s+only\b"
     r"|(مقدمة\s+من\s+(?:مؤسسة|منظمة|جامعة))|(للمؤسسات\s+فقط)|(للمنظمات\s+فقط)", re.I)
 
 INDIVIDUAL = re.compile(
@@ -84,7 +87,7 @@ INDIVIDUAL = re.compile(
 
 STUDENT_REQ = re.compile(
     r"\b(ph\.?d|doctoral|doctorate|post-?doc(?:toral)?)\b"
-    r"|\b(undergraduates?|bachelors?|master'?s|msc|mba|postgraduates?|graduates?)\b"
+    r"|\b(undergraduates?|bachelor['\u2019]?s?|master['\u2019]?s|msc|mba|postgraduates?|graduates?)\b"
     r"|\b(teenagers?|high\s+school|secondary\s+school)\b"
     r"|\b(?:currently|current)\s+enrol+ed\b|\benrol+ed\s+(?:in|at)\b"
     r"|\b(students?\s+only|for\s+students|open\s+to\s+students|university\s+students?|college\s+students?)\b"
@@ -119,12 +122,19 @@ def actionable(item):
 CATS = ("ai", "tech", "education", "energy", "edtech")
 
 
+ENTRE = re.compile(
+    r"(entrepreneur|startup|start-up|enterprise|small business|"
+    r"ريادة|شركة ناشئة|شركات ناشئة|مشروع صغير|مشاريع صغيرة)", re.I)
+
+
 def relevant(item):
     """هل الفرصة في مجال يهم أمين؟ تكنولوجيا/تعليم/طاقة/ريادة أعمال ومشاريع صغيرة رقمية.
-    استثناء: مجال عام بس فيها فلوس أو أرصدة حقيقية ومصر مؤهلة — تفضل تتصعد."""
+    استثناء: مجال عام بس فيها فلوس أو أرصدة حقيقية ومصر مؤهلة — تفضل تتصعد.
+    فلتر «خارج المجال» بيبص على العنوان والتصنيف بس — الملخص بيذكر قطاعات تانية كأمثلة
+    (زي «قطاعات منها الزراعة») فكان بيضيّع فرص كبيرة. لو العنوان فيه ريادة/startup بيعدي."""
     title = str(item.get("title") or "")
-    summary = str(item.get("summary") or "")
-    if OFF_FIELD.search(title + " " + summary):
+    category = str(item.get("category") or "") + " " + str(item.get("support_type") or "")
+    if OFF_FIELD.search(title + " " + category) and not ENTRE.search(title):
         return False
     if str(item.get("category") or "") in CATS:
         return True
