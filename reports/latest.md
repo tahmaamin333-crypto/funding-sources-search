@@ -1,20 +1,10 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-30 20:35 UTC
+- الوقت: 2026-12-30 23:44 UTC
 - إجمالي الفرص المتاحة: **557**
-- جديد في التشغيل ده: **2**
+- جديد في التشغيل ده: **0**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
-
-## جديد مناسب لك
-
-- [Erasmus Mundus Human Response Master’s Scholarships 2027–2029 (€1,400 Monthly Stipend)](https://www.afterschoolafrica.com/125079/erasmus-mundus-human-response-masters-scholarships-e1400-monthly-stipend) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2027-01-07
-- [Carnegie Mellon University Qatar (CMU-Q) Undergraduate Scholarships & QF Grant 2027–2028](https://www.afterschoolafrica.com/125031/carnegie-mellon-university-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2027-01-15
-
-## كل الجديد
-
-- [Erasmus Mundus Human Response Master’s Scholarships 2027–2029 (€1,400 Monthly Stipend)](https://www.afterschoolafrica.com/125079/erasmus-mundus-human-response-masters-scholarships-e1400-monthly-stipend) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-01-07
-- [Carnegie Mellon University Qatar (CMU-Q) Undergraduate Scholarships & QF Grant 2027–2028](https://www.afterschoolafrica.com/125031/carnegie-mellon-university-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-01-15
 
 ## أقرب مواعيد تقديم
 
