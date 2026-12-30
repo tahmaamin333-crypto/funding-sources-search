@@ -1,10 +1,27 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-30 08:28 UTC
-- إجمالي الفرص المتاحة: **544**
-- جديد في التشغيل ده: **0**
-- مصادر اتقرأت: 14/17 (فشل: FundsforNGOs, FundsforNGOs (2), AfriLabs)
+- الوقت: 2026-12-30 11:34 UTC
+- إجمالي الفرص المتاحة: **552**
+- جديد في التشغيل ده: **8**
+- مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
+
+## جديد مناسب لك
+
+- [CFAs: merSETA Discretionary Grant Special Funding Window for 2026/27 Specific Initiatives (South Africa)](https://www2.fundsforngos.org/fellowships/cfas-merseta-discretionary-grant-special-funding-window-for-2026-27-specific-initiatives-south-africa) — FundsforNGOs (2) — منحة تمويل — أفريقيا
+- [Tony Elumelu Foundation — Entrepreneurship Program for Africans 2027](https://www.terravivagrants.org/entrepreneurship-program-for-africans) — Terra Viva Grants — برنامج تدريب — أفريقيا — آخر موعد: 2027-03-01
+- [African Investigative Journalism Network — Investigative Story Grants and Mentorship Program](https://www.terravivagrants.org/investigative-story-grants) — Terra Viva Grants — منحة تمويل — أفريقيا — آخر موعد: 2027-01-25
+
+## كل الجديد
+
+- [CFAs: merSETA Discretionary Grant Special Funding Window for 2026/27 Specific Initiatives (South Africa)](https://www2.fundsforngos.org/fellowships/cfas-merseta-discretionary-grant-special-funding-window-for-2026-27-specific-initiatives-south-africa) — FundsforNGOs (2) — منحة تمويل — أفريقيا (عالية)
+- [Tony Elumelu Foundation — Entrepreneurship Program for Africans 2027](https://www.terravivagrants.org/entrepreneurship-program-for-africans) — Terra Viva Grants — برنامج تدريب — أفريقيا (عالية) — آخر موعد: 2027-03-01
+- [African Investigative Journalism Network — Investigative Story Grants and Mentorship Program](https://www.terravivagrants.org/investigative-story-grants) — Terra Viva Grants — منحة تمويل — أفريقيا (عالية) — آخر موعد: 2027-01-25
+- [Southeast Asian Regional Center for Graduate Study and Research in Agriculture — Travel Grants Program](https://www.terravivagrants.org/searca-travel-grants-program) — Terra Viva Grants — منحة تمويل — عالمي (متوسطة) — آخر موعد: 2027-11-30
+- [WIN WIN Award — Re:economy 2027](https://www.terravivagrants.org/win-win-award-2027) — Terra Viva Grants — جائزة — عالمي (منخفضة) — آخر موعد: 2027-01-10
+- [Coral Research & Development Accelerator Platform — Transformative Coral Research](https://www.terravivagrants.org/local-solutions-for-coral-conservation) — Terra Viva Grants — مسرعة أعمال — عالمي (منخفضة) — آخر موعد: 2027-02-01
+- [Campus France — Research Cooperation between France and Morocco](https://www.terravivagrants.org/phc-toubkal) — Terra Viva Grants — فرصة تمويل — دولة: فرنسا (منخفضة) — آخر موعد: 2027-02-16
+- [Mitsubishi Corporation Foundation for the Americas — Grants for Environmental Conservation](https://www.terravivagrants.org/grants-for-environmental-conservation-latin-america) — Terra Viva Grants — منحة تمويل — دولة: كندا (منخفضة)
 
 ## أقرب مواعيد تقديم
 
