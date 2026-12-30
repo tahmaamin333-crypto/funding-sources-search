@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-30T11:34:22Z",
+ "updated_at": "2026-12-30T14:18:24Z",
  "count": 552,
- "new_count": 2,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -493,7 +493,8 @@
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "c5be43bbb2d6fba1",
@@ -3197,7 +3198,8 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "903ce52306d25b84",
@@ -3790,7 +3792,8 @@
    "verified_at": "2026-12-23",
    "first_seen": "2026-12-23 04:52",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "5d0f754623f58c30",
@@ -4033,7 +4036,7 @@
    "link_code": 200,
    "verified_at": "2026-12-30",
    "first_seen": "2026-12-30 11:34",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -4720,7 +4723,7 @@
    ],
    "summary": "The International Renaissance Foundation, in collaboration with the Eastern Europe Foundation and supported by Norway (Norad) and Sweden (Sida), is calling for applications for the \"Social Cohesion: Communities that Support, Remember, and Restore\" contest. This initiative aims to strengthen social cohesion in Ukrainian communities by supporting projects that foster mutual learning, experience exchange, and community resilience. The application deadline is 14 January 2027, at 15:00 Kyiv time. The post Apply now for Social Cohesion Communities that Support, Remember and Recover Grant (Ukraine) first appeared on fundsforNGOs .",
    "score": 6,
-   "priority": "متوسطة",
+   "priority": "منخفضة",
    "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
    "link_code": 403,
    "verified_at": "2026-12-30",
@@ -5738,7 +5741,8 @@
    "verified_at": "2026-12-29",
    "first_seen": "2026-12-29 20:42",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "0c8f950490598561",
@@ -6158,7 +6162,7 @@
    "verified_at": "2026-12-21",
    "first_seen": "2026-12-21 20:28",
    "is_new": false,
-   "escalatable": false
+   "escalatable": true
   },
   {
    "id": "4f9bd39b81a58129",
@@ -6429,7 +6433,7 @@
    "link_code": 200,
    "verified_at": "2026-12-30",
    "first_seen": "2026-12-30 11:34",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -6535,7 +6539,7 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
    "is_new": false,
-   "escalatable": false
+   "escalatable": true
   },
   {
    "id": "95f38037f36b2c62",
@@ -7679,7 +7683,7 @@
    "link_code": 200,
    "verified_at": "2026-12-30",
    "first_seen": "2026-12-30 11:34",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -9119,7 +9123,7 @@
    "link_code": 200,
    "verified_at": "2026-12-30",
    "first_seen": "2026-12-30 11:34",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -9561,7 +9565,8 @@
    "first_seen": "2026-12-08 12:25",
    "is_new": false,
    "escalatable": false,
-   "applicant_type": null
+   "applicant_type": null,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "fa35d961d9bb21cb",
@@ -9811,8 +9816,8 @@
    "link_code": 200,
    "verified_at": "2026-12-30",
    "first_seen": "2026-12-30 11:34",
-   "is_new": true,
-   "escalatable": false
+   "is_new": false,
+   "escalatable": true
   },
   {
    "id": "e633cd1eaba5dc8f",
@@ -11864,7 +11869,7 @@
    "link_code": 200,
    "verified_at": "2026-12-30",
    "first_seen": "2026-12-30 11:34",
-   "is_new": true,
+   "is_new": false,
    "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب",
    "escalatable": false
   },
@@ -11901,7 +11906,7 @@
    "link_code": 403,
    "verified_at": "2026-12-30",
    "first_seen": "2026-12-30 11:34",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -11935,7 +11940,7 @@
    "link_code": 200,
    "verified_at": "2026-12-30",
    "first_seen": "2026-12-30 11:34",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -15606,7 +15611,7 @@
    ],
    "summary": "The International Renaissance Foundation, in collaboration with the Eastern Europe Foundation and supported by Norway (Norad) and Sweden (Sida), is calling for applications for the “Social Cohesion: Communities that Support, Remember, and Restore” contest. This initiative aims to strengthen social cohesion in Ukrainian communities by supporting projects that foster mutual learning, experience exchange, and community... [Read More] The post Apply now for Social Cohesion Communities that Support, Remember and Recover Grant (Ukraine) first appeared on fundsforNGOs - Grants and Resources for Sustainability .",
    "score": 6,
-   "priority": "متوسطة",
+   "priority": "منخفضة",
    "link_state": "شغال (الموقع بيمنع الفحص الآلي)",
    "link_code": 403,
    "verified_at": "2026-12-15",
@@ -19148,5 +19153,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 29
+ "escalatable_count": 32
 }
