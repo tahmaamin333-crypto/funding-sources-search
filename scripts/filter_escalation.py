@@ -265,6 +265,12 @@ MANUAL_BLOCKS = {
         "مقيّد بشبكة Teach For All (مشارك/خريج برنامج شريك) — أمين مش عضو",
     "https://opportunitydesk.org/2026/12/29/commonwealth-young-leaders-fellowship-2027":
         "سقف السن تحت 35 سنة + المتقدم بيتحمل تكاليف السفر — أمين 43 ومخالف شرط التكلفة صفر",
+    "https://www2.fundsforngos.org/fellowships/apply-for-flight-funding-to-strengthen-foundational-learning-cote-divoire":
+        "عقد استشارات لفريق في كوت ديفوار — محتاج كيان وفريق ومكان، مش فرد",
+    "https://www2.fundsforngos.org/fellowships/open-call-global-north-fellowships-2027":
+        "لطلبة بكالوريوس/دراسات عليا من دول الشمال العالمي — أمين مش طالب ومش من هناك",
+    "https://www2.fundsforngos.org/community-development-2/call-for-projects-kbf-africa-prize-2027-2028":
+        "للمنظمات الأفريقية بس (اتنقلت لتاب «محتاجة كيان») — أمين معندوش كيان",
 }
 
 
