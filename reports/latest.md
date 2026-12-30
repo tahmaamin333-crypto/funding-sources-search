@@ -1,10 +1,22 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-30 14:18 UTC
-- إجمالي الفرص المتاحة: **552**
-- جديد في التشغيل ده: **0**
+- الوقت: 2026-12-30 17:26 UTC
+- إجمالي الفرص المتاحة: **555**
+- جديد في التشغيل ده: **3**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
+
+## جديد مناسب لك
+
+- [University of Minnesota Carlson MS in Business Analytics & Artificial Intelligence (MSBAi) Scholarship 2027 in Minneapolis, USA (Guaranteed Merit Award)](https://www.afterschoolafrica.com/124820/university-of-minnesota-carlson-ms-in-business-analytics-artificial-intelligence-msbai-scholarship-2027-in-minneapolis-usa-guaranteed-merit-award) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2027-01-15
+- [University of Oxford (Nuffield College) PhD/DPhil Scholarship in Global Governance and Human Security 2027/28 (Fully Funded Overseas Fees + UKRI Stipend)](https://www.afterschoolafrica.com/76410/university-of-oxford-nuffield-college-phd-dphil-scholarship) — AfterSchoolAfrica — منحة دراسية — أفريقيا
+- [The Pan-African Re/Insurance Journalism Awards 2027 for Business Journalists](https://www.opportunitiesforafricans.com/the-pan-african-re-insurance-journalism-awards-2027-for-business-journalists) — Opportunities for Africans — جائزة — أفريقيا — آخر موعد: 2027-01-31
+
+## كل الجديد
+
+- [University of Minnesota Carlson MS in Business Analytics & Artificial Intelligence (MSBAi) Scholarship 2027 in Minneapolis, USA (Guaranteed Merit Award)](https://www.afterschoolafrica.com/124820/university-of-minnesota-carlson-ms-in-business-analytics-artificial-intelligence-msbai-scholarship-2027-in-minneapolis-usa-guaranteed-merit-award) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-01-15
+- [University of Oxford (Nuffield College) PhD/DPhil Scholarship in Global Governance and Human Security 2027/28 (Fully Funded Overseas Fees + UKRI Stipend)](https://www.afterschoolafrica.com/76410/university-of-oxford-nuffield-college-phd-dphil-scholarship) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية)
+- [The Pan-African Re/Insurance Journalism Awards 2027 for Business Journalists](https://www.opportunitiesforafricans.com/the-pan-african-re-insurance-journalism-awards-2027-for-business-journalists) — Opportunities for Africans — جائزة — أفريقيا (عالية) — آخر موعد: 2027-01-31
 
 ## أقرب مواعيد تقديم
 

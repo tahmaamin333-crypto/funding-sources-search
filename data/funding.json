@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-30T14:18:24Z",
- "count": 552,
- "new_count": 0,
+ "updated_at": "2026-12-30T17:26:41Z",
+ "count": 555,
+ "new_count": 1,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -4733,6 +4733,42 @@
    "blocked_reason": "منظمات غير حكومية وخيرية أوكرانية بخبرة سنتين+ في مناطق أوكرانية محددة — مش أفراد ومصر مش مؤهلة"
   },
   {
+   "id": "3bf00f7cac6ebb0b",
+   "title": "University of Minnesota Carlson MS in Business Analytics & Artificial Intelligence (MSBAi) Scholarship 2027 in Minneapolis, USA (Guaranteed Merit Award)",
+   "url": "https://www.afterschoolafrica.com/124820/university-of-minnesota-carlson-ms-in-business-analytics-artificial-intelligence-msbai-scholarship-2027-in-minneapolis-usa-guaranteed-merit-award",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": "فرد",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-30",
+   "deadline": "2027-01-15",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Minnesota Carlson offers substantial merit-based scholarships for qualified students joining the full-time Master of Science in Business Analytics and Artificial Intelligence (MSBAi) program. Our commitment to fostering analytical talent is reflected in our generous financial support options. Application Deadline & Key Dates (Fall 2027 Intake): Guaranteed Scholarship Application Deadline: 15 January 2027 (admitted applicants who ... Read more After School Africa",
+   "score": 8,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-30",
+   "first_seen": "2026-12-30 17:26",
+   "is_new": true,
+   "escalatable": true
+  },
+  {
    "id": "b7dfd830be2a3413",
    "title": "Open Call: Global North Fellowships 2027",
    "url": "https://www2.fundsforngos.org/fellowships/open-call-global-north-fellowships-2027",
@@ -6986,6 +7022,39 @@
    "is_new": false,
    "escalatable": false,
    "blocked_reason": "بيتقدم بالترشيح من جهة أو لجنة وطنية — مش تقديم فردي مباشر"
+  },
+  {
+   "id": "ca736fc89107f410",
+   "title": "The Pan-African Re/Insurance Journalism Awards 2027 for Business Journalists",
+   "url": "https://www.opportunitiesforafricans.com/the-pan-african-re-insurance-journalism-awards-2027-for-business-journalists",
+   "source": "Opportunities for Africans",
+   "org": "Opportunities for Africans",
+   "support_type": "جائزة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": "فرد",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-30",
+   "deadline": "2027-01-31",
+   "tags": [
+    "تمويل",
+    "جغرافيا"
+   ],
+   "summary": "Application Deadline: 31st January 2027 Applications are now open for the 2027 Pan-African Re/Insurance Journalism Awards. Sponsored by Continental Reinsurance, the pan-African (Re)Insurance Journalism Awards recognise the outstanding work of… The post The Pan-African Re/Insurance Journalism Awards 2027 for Business Journalists appeared first on Opportunities For Africans .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-30",
+   "first_seen": "2026-12-30 17:26",
+   "is_new": true,
+   "escalatable": false
   },
   {
    "id": "d947a670c25dec23",
@@ -11870,6 +11939,42 @@
    "verified_at": "2026-12-30",
    "first_seen": "2026-12-30 11:34",
    "is_new": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب",
+   "escalatable": false
+  },
+  {
+   "id": "735958380555a51c",
+   "title": "University of Oxford (Nuffield College) PhD/DPhil Scholarship in Global Governance and Human Security 2027/28 (Fully Funded Overseas Fees + UKRI Stipend)",
+   "url": "https://www.afterschoolafrica.com/76410/university-of-oxford-nuffield-college-phd-dphil-scholarship",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-30",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "With the support of the Alfred Landecker Foundation, Nuffield College is offering a PhD/DPhil Scholarship in Global Governance and Human Security focused on the 1990s, commencing in the 2027/28 academic year. This initiative is part of the Konrad Adenauer Synergy Research Project, a collaboration with the Cologne Center for Advanced Studies in International History and ... Read more After School Africa",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-30",
+   "first_seen": "2026-12-30 17:26",
+   "is_new": true,
    "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب",
    "escalatable": false
   },
@@ -19153,5 +19258,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 32
+ "escalatable_count": 33
 }

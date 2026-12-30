@@ -1,5 +1,42 @@
 {
- "updated_at": "2026-12-30T14:18:24Z",
- "count": 0,
- "items": []
+ "updated_at": "2026-12-30T17:26:41Z",
+ "count": 1,
+ "items": [
+  {
+   "id": "3bf00f7cac6ebb0b",
+   "title": "University of Minnesota Carlson MS in Business Analytics & Artificial Intelligence (MSBAi) Scholarship 2027 in Minneapolis, USA (Guaranteed Merit Award)",
+   "url": "https://www.afterschoolafrica.com/124820/university-of-minnesota-carlson-ms-in-business-analytics-artificial-intelligence-msbai-scholarship-2027-in-minneapolis-usa-guaranteed-merit-award",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": "فرد",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-30",
+   "deadline": "2027-01-15",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Minnesota Carlson offers substantial merit-based scholarships for qualified students joining the full-time Master of Science in Business Analytics and Artificial Intelligence (MSBAi) program. Our commitment to fostering analytical talent is reflected in our generous financial support options. Application Deadline & Key Dates (Fall 2027 Intake): Guaranteed Scholarship Application Deadline: 15 January 2027 (admitted applicants who ... Read more After School Africa",
+   "score": 8,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-30",
+   "first_seen": "2026-12-30 17:26",
+   "is_new": true,
+   "escalatable": true
+  }
+ ]
 }
