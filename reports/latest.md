@@ -1,22 +1,20 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-31 16:53 UTC
-- إجمالي الفرص المتاحة: **573**
-- جديد في التشغيل ده: **3**
+- الوقت: 2026-12-31 20:08 UTC
+- إجمالي الفرص المتاحة: **575**
+- جديد في التشغيل ده: **2**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
 ## جديد مناسب لك
 
-- [AfricaTech Prize 2027 for African Startups to Pitch at VivaTech in Paris, France (€1,500 travel support plus accommodation during VivaTech 2027)](https://www.opportunitiesforafricans.com/africatech-prize-2027-for-african-startups-to-pitch-at-vivatech) — Opportunities for Africans — جائزة — أفريقيا — آخر موعد: 2027-02-10
-- [The Masakhane Research Foundation paid research fellowship 2027 for early-career African researchers ($10,000 stipend)](https://www.opportunitiesforafricans.com/the-masakhane-research-foundation-paid-research-fellowship-2027) — Opportunities for Africans — زمالة — أفريقيا — آخر موعد: 2027-01-18
-- [UNIDO-ILO African Skills Hubs Competition 2027 Pan-African Initiative for Innovative Skills Development Hubs (US$10,000 in Funding)](https://www.opportunitiesforafricans.com/unido-ilo-african-skills-hubs-competition-2027) — Opportunities for Africans — منحة تمويل — أفريقيا — آخر موعد: 2027-02-28
+- [ILSPSD Erasmus Mundus Scholarships 2027–2029 in International Law (€1,400 Monthly Stipend)](https://www.afterschoolafrica.com/125085/ilspsd-erasmus-mundus-scholarships-in-international-law-e1400-monthly-stipend) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2027-01-04
+- [University of Suffolk & Unicaf Online Degree Scholarships 2026/2027 (£1 Million Scholarship Fund & Partial Tuition Reductions for Global Learners)](https://www.afterschoolafrica.com/125051/university-of-suffolk-unicaf-online-degree-scholarships-2026-2027-1-million-scholarship-fund-partial-tuition-reductions-for-global-learners) — AfterSchoolAfrica — منحة دراسية — أفريقيا
 
 ## كل الجديد
 
-- [AfricaTech Prize 2027 for African Startups to Pitch at VivaTech in Paris, France (€1,500 travel support plus accommodation during VivaTech 2027)](https://www.opportunitiesforafricans.com/africatech-prize-2027-for-african-startups-to-pitch-at-vivatech) — Opportunities for Africans — جائزة — أفريقيا (عالية) — آخر موعد: 2027-02-10
-- [The Masakhane Research Foundation paid research fellowship 2027 for early-career African researchers ($10,000 stipend)](https://www.opportunitiesforafricans.com/the-masakhane-research-foundation-paid-research-fellowship-2027) — Opportunities for Africans — زمالة — أفريقيا (عالية) — آخر موعد: 2027-01-18
-- [UNIDO-ILO African Skills Hubs Competition 2027 Pan-African Initiative for Innovative Skills Development Hubs (US$10,000 in Funding)](https://www.opportunitiesforafricans.com/unido-ilo-african-skills-hubs-competition-2027) — Opportunities for Africans — منحة تمويل — أفريقيا (عالية) — آخر موعد: 2027-02-28
+- [ILSPSD Erasmus Mundus Scholarships 2027–2029 in International Law (€1,400 Monthly Stipend)](https://www.afterschoolafrica.com/125085/ilspsd-erasmus-mundus-scholarships-in-international-law-e1400-monthly-stipend) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-01-04
+- [University of Suffolk & Unicaf Online Degree Scholarships 2026/2027 (£1 Million Scholarship Fund & Partial Tuition Reductions for Global Learners)](https://www.afterschoolafrica.com/125051/university-of-suffolk-unicaf-online-degree-scholarships-2026-2027-1-million-scholarship-fund-partial-tuition-reductions-for-global-learners) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية)
 
 ## أقرب مواعيد تقديم
 

@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-31T16:53:59Z",
- "count": 573,
- "new_count": 3,
+ "updated_at": "2026-12-31T20:08:35Z",
+ "count": 575,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -2537,6 +2537,41 @@
    "first_seen": "2026-12-10 15:51",
    "is_new": false,
    "escalatable": true
+  },
+  {
+   "id": "23a6213c07990b0c",
+   "title": "ILSPSD Erasmus Mundus Scholarships 2027–2029 in International Law (€1,400 Monthly Stipend)",
+   "url": "https://www.afterschoolafrica.com/125085/ilspsd-erasmus-mundus-scholarships-in-international-law-e1400-monthly-stipend",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-31",
+   "deadline": "2027-01-04",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Apply for the Erasmus Mundus Joint Master in International Law of Security, Peace and Sustainable Development. Scholarships cover tuition and provide €1,400 per month for 24 months. Apply free by January 4, 2027, at 23:59 CET (WAT). After School Africa",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-31",
+   "first_seen": "2026-12-31 20:08",
+   "is_new": true,
+   "escalatable": false
   },
   {
    "id": "ff035493d4d7716e",
@@ -5941,7 +5976,7 @@
    "link_code": 200,
    "verified_at": "2026-12-31",
    "first_seen": "2026-12-31 16:53",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -8829,7 +8864,7 @@
    "link_code": 200,
    "verified_at": "2026-12-31",
    "first_seen": "2026-12-31 16:53",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -9999,7 +10034,7 @@
    "link_code": 200,
    "verified_at": "2026-12-31",
    "first_seen": "2026-12-31 16:53",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -12337,6 +12372,42 @@
    "verified_at": "2026-12-30",
    "first_seen": "2026-12-30 11:34",
    "is_new": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب",
+   "escalatable": false
+  },
+  {
+   "id": "12cc04cb5b2e109c",
+   "title": "University of Suffolk & Unicaf Online Degree Scholarships 2026/2027 (£1 Million Scholarship Fund & Partial Tuition Reductions for Global Learners)",
+   "url": "https://www.afterschoolafrica.com/125051/university-of-suffolk-unicaf-online-degree-scholarships-2026-2027-1-million-scholarship-fund-partial-tuition-reductions-for-global-learners",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-31",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Applying for a scholarship at the University of Suffolk offers various online degree programmes through the Unicaf Online Degree Scholarships in areas such as Education, Business, and Health. Duration and study modes vary by programme. Partial scholarships are available for qualified applicants. Application Deadline & Key Dates: Application Window: Rolling / Open year-round (monthly admissions ... Read more After School Africa",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-31",
+   "first_seen": "2026-12-31 20:08",
+   "is_new": true,
    "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب",
    "escalatable": false
   },
