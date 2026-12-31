@@ -1,19 +1,13 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-30 23:44 UTC
-- إجمالي الفرص المتاحة: **557**
+- الوقت: 2026-12-31 01:55 UTC
+- إجمالي الفرص المتاحة: **551**
 - جديد في التشغيل ده: **0**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
 ## أقرب مواعيد تقديم
 
-- 2026-11-30 — [IAS Person-Centred Care Global Advocacy Academy 2027 in Geneva, Switzerland (Fully Supported Fellowships)](https://www.afterschoolafrica.com/123879/person-centred-care-global-advocacy-academy) — AfterSchoolAfrica
-- 2026-11-30 — [Africa–EU Space Partnership Programme (AESPP) Training 2027 for African Startups and SMEs (€20,000 Funding)](https://www.afterschoolafrica.com/123891/africa-eu-space-partnership-programme-aespp-training) — AfterSchoolAfrica
-- 2026-11-30 — [JASAN Foundation #Legacy500 Elite Scholarship 2026/2027 for Students in Nigerian Law Schools](https://www.afterschoolafrica.com/123915/jasan-foundation-scholarship) — AfterSchoolAfrica
-- 2026-11-30 — [Onwumechili Family Foundation (OFF) Scholarship 2026 for Undergraduates in Nigerian Universities](https://www.afterschoolafrica.com/123917/onwumechili-family-foundation-off-scholarship) — AfterSchoolAfrica
-- 2026-11-30 — [UIN Maulana Malik Ibrahim Malang International Student Scholarship (ISS) 2027 in Indonesia](https://www.afterschoolafrica.com/123922/uin-maulana-malik-ibrahim-malang-international-student-scholarship) — AfterSchoolAfrica
-- 2026-11-30 — [Otto Beisheim School of Management WHU Master Scholarships & Financing Options 2027 in Germany](https://www.afterschoolafrica.com/123921/whu-scholarships) — AfterSchoolAfrica
 - 2026-12-01 — [Ernst Mach Grant 2026/2027 for International Students and Researchers to Study or Conduct Research in Austria](https://www.afterschoolafrica.com/122355/ernst-mach-grant) — AfterSchoolAfrica
 - 2026-12-01 — [Africa Scholarship Programme at Wageningen University](https://www.scholars4dev.com/africa-scholarship-programme-at-wageningen-university) — Scholars4Dev
 - 2026-12-01 — [Anne van den Ban Fund Scholarships at Wageningen University](https://www.scholars4dev.com/anne-van-den-ban-fund-scholarships-at-wageningen-university) — Scholars4Dev
@@ -23,3 +17,9 @@
 - 2026-12-08 — [University of Birmingham Commonwealth Shared Scholarships for Developing Countries 2027](https://www.afterschoolafrica.com/78946/university-of-birmingham-commonwealth-shared-scholarships) — AfterSchoolAfrica
 - 2026-12-08 — [Commonwealth Shared Scholarship 2027/2028: Fully Funded UK Master’s Degree](https://www.afterschoolafrica.com/91164/commonwealth-shared-scholarships-in-the-uk-fully-funded) — AfterSchoolAfrica
 - 2026-12-10 — [Green Climate Fund (GCF) Internship Programme 2027 in South Korea ($1,600/Month Stipend, Airfare & Health Insurance)](https://www.afterschoolafrica.com/118475/green-climate-fund-internships) — AfterSchoolAfrica
+- 2026-12-11 — [NIVEA CONNECT 2026 Gen Z Research Grant Application](https://www.afterschoolafrica.com/123873/nivea-connect) — AfterSchoolAfrica
+- 2026-12-11 — [NIVEA CONNECT Gen Z Research Grant Program 2026 (up to €30,000)](https://opportunitydesk.org/2026/11/20/nivea-connect-gen-z-research-grant-program-2026) — Opportunity Desk - Grants
+- 2026-12-13 — [The Google Play x Unity Game Developer Training Program 2027 for African game developers.](https://www.opportunitiesforafricans.com/the-google-play-x-unity-game-developer-training-program-2027-for-african-game-developers) — Opportunities for Africans
+- 2026-12-14 — [NIAS Safe Haven Fellowship Netherlands 2027 for Scholars, Writers, Artists, and Journalists](https://www.afterschoolafrica.com/92088/nias-safe-haven-fellowship-2025-invites-applications-from-scholars-writers-artists-and-journalists-funded-to-netherlands) — AfterSchoolAfrica
+- 2026-12-14 — [Israel Ezeadiruo Foundation (ISEF) Scholarship 2027 for Nigerian Undergraduates (Full Tuition Until Graduation)](https://www.afterschoolafrica.com/124524/israel-ezeadiruo-foundation-isef-scholarship-2027-for-nigerian-undergraduates-full-tuition-until-graduation) — AfterSchoolAfrica
+- 2026-12-14 — [New Scholarships in the Netherlands, Korea, Singapore and Sweden](https://www.scholars4dev.com/new-scholarships-in-the-netherlands-korea-singapore-and-sweden) — Scholars4Dev
