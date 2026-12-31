@@ -1,20 +1,10 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-31 20:08 UTC
+- الوقت: 2026-12-31 22:25 UTC
 - إجمالي الفرص المتاحة: **575**
-- جديد في التشغيل ده: **2**
+- جديد في التشغيل ده: **0**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
-
-## جديد مناسب لك
-
-- [ILSPSD Erasmus Mundus Scholarships 2027–2029 in International Law (€1,400 Monthly Stipend)](https://www.afterschoolafrica.com/125085/ilspsd-erasmus-mundus-scholarships-in-international-law-e1400-monthly-stipend) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2027-01-04
-- [University of Suffolk & Unicaf Online Degree Scholarships 2026/2027 (£1 Million Scholarship Fund & Partial Tuition Reductions for Global Learners)](https://www.afterschoolafrica.com/125051/university-of-suffolk-unicaf-online-degree-scholarships-2026-2027-1-million-scholarship-fund-partial-tuition-reductions-for-global-learners) — AfterSchoolAfrica — منحة دراسية — أفريقيا
-
-## كل الجديد
-
-- [ILSPSD Erasmus Mundus Scholarships 2027–2029 in International Law (€1,400 Monthly Stipend)](https://www.afterschoolafrica.com/125085/ilspsd-erasmus-mundus-scholarships-in-international-law-e1400-monthly-stipend) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-01-04
-- [University of Suffolk & Unicaf Online Degree Scholarships 2026/2027 (£1 Million Scholarship Fund & Partial Tuition Reductions for Global Learners)](https://www.afterschoolafrica.com/125051/university-of-suffolk-unicaf-online-degree-scholarships-2026-2027-1-million-scholarship-fund-partial-tuition-reductions-for-global-learners) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية)
 
 ## أقرب مواعيد تقديم
 
