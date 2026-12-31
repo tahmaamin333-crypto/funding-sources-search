@@ -1,21 +1,22 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-31 14:17 UTC
-- إجمالي الفرص المتاحة: **570**
+- الوقت: 2026-12-31 16:53 UTC
+- إجمالي الفرص المتاحة: **573**
 - جديد في التشغيل ده: **3**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
 ## جديد مناسب لك
 
-- [All Nations Fellowship International (ANFI) Foundation Scholarship 2027 for Christian Undergraduate Students](https://www.afterschoolafrica.com/124945/all-nations-fellowship-international-church) — AfterSchoolAfrica — زمالة — أفريقيا — آخر موعد: 2027-01-15
-- [Petroleum Technology Development Fund (PTDF) 2027/2028 Overseas Postgraduate (Masters & PhD) Scholarship Scheme for study in the United Kingdom, Germany, France and Malaysia (Fully Funded)](https://www.opportunitiesforafricans.com/petroleum-technology-development-fund-ptdf-2027-2028-overseas-postgraduate-masters-phd-scholarship-scheme) — Opportunities for Africans — منحة دراسية — أفريقيا — آخر موعد: 2027-02-10 — شرط سن: أقصى 50 سنة
+- [AfricaTech Prize 2027 for African Startups to Pitch at VivaTech in Paris, France (€1,500 travel support plus accommodation during VivaTech 2027)](https://www.opportunitiesforafricans.com/africatech-prize-2027-for-african-startups-to-pitch-at-vivatech) — Opportunities for Africans — جائزة — أفريقيا — آخر موعد: 2027-02-10
+- [The Masakhane Research Foundation paid research fellowship 2027 for early-career African researchers ($10,000 stipend)](https://www.opportunitiesforafricans.com/the-masakhane-research-foundation-paid-research-fellowship-2027) — Opportunities for Africans — زمالة — أفريقيا — آخر موعد: 2027-01-18
+- [UNIDO-ILO African Skills Hubs Competition 2027 Pan-African Initiative for Innovative Skills Development Hubs (US$10,000 in Funding)](https://www.opportunitiesforafricans.com/unido-ilo-african-skills-hubs-competition-2027) — Opportunities for Africans — منحة تمويل — أفريقيا — آخر موعد: 2027-02-28
 
 ## كل الجديد
 
-- [All Nations Fellowship International (ANFI) Foundation Scholarship 2027 for Christian Undergraduate Students](https://www.afterschoolafrica.com/124945/all-nations-fellowship-international-church) — AfterSchoolAfrica — زمالة — أفريقيا (عالية) — آخر موعد: 2027-01-15
-- [Petroleum Technology Development Fund (PTDF) 2027/2028 Overseas Postgraduate (Masters & PhD) Scholarship Scheme for study in the United Kingdom, Germany, France and Malaysia (Fully Funded)](https://www.opportunitiesforafricans.com/petroleum-technology-development-fund-ptdf-2027-2028-overseas-postgraduate-masters-phd-scholarship-scheme) — Opportunities for Africans — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-02-10
-- [SEARCA Travel Grant Program 2027](https://opportunitydesk.org/2026/12/31/searca-travel-grant-program-2027) — Opportunity Desk - Grants — منحة تمويل — عالمي (منخفضة) — آخر موعد: 2027-02-28
+- [AfricaTech Prize 2027 for African Startups to Pitch at VivaTech in Paris, France (€1,500 travel support plus accommodation during VivaTech 2027)](https://www.opportunitiesforafricans.com/africatech-prize-2027-for-african-startups-to-pitch-at-vivatech) — Opportunities for Africans — جائزة — أفريقيا (عالية) — آخر موعد: 2027-02-10
+- [The Masakhane Research Foundation paid research fellowship 2027 for early-career African researchers ($10,000 stipend)](https://www.opportunitiesforafricans.com/the-masakhane-research-foundation-paid-research-fellowship-2027) — Opportunities for Africans — زمالة — أفريقيا (عالية) — آخر موعد: 2027-01-18
+- [UNIDO-ILO African Skills Hubs Competition 2027 Pan-African Initiative for Innovative Skills Development Hubs (US$10,000 in Funding)](https://www.opportunitiesforafricans.com/unido-ilo-african-skills-hubs-competition-2027) — Opportunities for Africans — منحة تمويل — أفريقيا (عالية) — آخر موعد: 2027-02-28
 
 ## أقرب مواعيد تقديم
 
