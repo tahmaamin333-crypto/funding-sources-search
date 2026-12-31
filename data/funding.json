@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-31T11:09:30Z",
- "count": 567,
- "new_count": 4,
+ "updated_at": "2026-12-31T14:17:31Z",
+ "count": 570,
+ "new_count": 1,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -4588,6 +4588,42 @@
    "blocked_reason": "منظمات غير حكومية وخيرية أوكرانية بخبرة سنتين+ في مناطق أوكرانية محددة — مش أفراد ومصر مش مؤهلة"
   },
   {
+   "id": "0c5edb4e209041a7",
+   "title": "All Nations Fellowship International (ANFI) Foundation Scholarship 2027 for Christian Undergraduate Students",
+   "url": "https://www.afterschoolafrica.com/124945/all-nations-fellowship-international-church",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "زمالة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-31",
+   "deadline": "2027-01-15",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "The ANFI Foundation offers scholarships twice a year to full-time undergraduate students at accredited tertiary institutions. Scholarships are primarily awarded to Christian students actively involved in their local church. Application Deadline & Key Dates (2027 Round): Application Deadline: Friday, 15 January 2027 at 5:00 p.m. MST (Saturday, 16 January 2027 at 1:00 a.m. WAT in ... Read more After School Africa",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-31",
+   "first_seen": "2026-12-31 14:17",
+   "is_new": true,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب",
+   "escalatable": false
+  },
+  {
    "id": "b305796dc672ec70",
    "title": "Applications Open: Travel Gants Turning Exchange into Experience",
    "url": "https://www2.fundsforngos.org/fellowships/applications-open-travel-gants-turning-exchange-into-experience",
@@ -5905,7 +5941,7 @@
    "link_code": 200,
    "verified_at": "2026-12-31",
    "first_seen": "2026-12-31 11:09",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -7080,7 +7116,7 @@
    "link_code": 403,
    "verified_at": "2026-12-31",
    "first_seen": "2026-12-31 11:09",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -7115,7 +7151,7 @@
    "link_code": 403,
    "verified_at": "2026-12-31",
    "first_seen": "2026-12-31 11:09",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -8730,6 +8766,40 @@
    "blocked_reason": "محتاجة كيان: بنية تحتية بحثية لمؤسسات بحثية في ألبانيا، مش فرصة فردية"
   },
   {
+   "id": "f5da5e50af44d5c4",
+   "title": "Petroleum Technology Development Fund (PTDF) 2027/2028 Overseas Postgraduate (Masters & PhD) Scholarship Scheme for study in the United Kingdom, Germany, France and Malaysia (Fully Funded)",
+   "url": "https://www.opportunitiesforafricans.com/petroleum-technology-development-fund-ptdf-2027-2028-overseas-postgraduate-masters-phd-scholarship-scheme",
+   "source": "Opportunities for Africans",
+   "org": "Opportunities for Africans",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": 50,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2026-12-31",
+   "deadline": "2027-02-10",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا"
+   ],
+   "summary": "Application Deadline: 10th February 2027 Applications are now open for the 2027/2028 Petroleum Technology Development Fund (PTDF) Overseas Postgraduate (Masters & PhD) Scholarship Scheme. The Petroleum Technology Development Fund (PTDF),… The post Petroleum Technology Development Fund (PTDF) 2027/2028 Overseas Postgraduate (Masters & PhD) Scholarship Scheme for study in the United Kingdom, Germany, France and Malaysia (Fully Funded) appeared first on Opportunities For Africans .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-31",
+   "first_seen": "2026-12-31 14:17",
+   "is_new": true,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب",
+   "escalatable": false
+  },
+  {
    "id": "2b43de89903311f9",
    "title": "OCAD University Entrance Awards & Scholarships 2027 in Toronto, Canada (President’s Global Talent Award C$5,000, Competitive Awards & Funding Options)",
    "url": "https://www.afterschoolafrica.com/125018/ocad-university-scholarships",
@@ -8866,7 +8936,7 @@
    "link_code": 403,
    "verified_at": "2026-12-31",
    "first_seen": "2026-12-31 11:09",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false
   },
   {
@@ -9420,7 +9490,7 @@
    "link_code": 200,
    "verified_at": "2026-12-31",
    "first_seen": "2026-12-31 11:09",
-   "is_new": true,
+   "is_new": false,
    "escalatable": true
   },
   {
@@ -9830,6 +9900,39 @@
    "verified_at": "2026-12-31",
    "first_seen": "2026-12-31 07:59",
    "is_new": false,
+   "escalatable": true
+  },
+  {
+   "id": "9f5f9b8bcfe77264",
+   "title": "SEARCA Travel Grant Program 2027",
+   "url": "https://opportunitydesk.org/2026/12/31/searca-travel-grant-program-2027",
+   "source": "Opportunity Desk - Grants",
+   "org": "Opportunity Desk - Grants",
+   "support_type": "منحة تمويل",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "عالمي",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "global",
+   "published": "2026-12-31",
+   "deadline": "2027-02-28",
+   "tags": [
+    "تمويل",
+    "تعليم"
+   ],
+   "summary": "Deadline: February 28, 2027 Applications are open for the SEARCA Travel Grant Program 2027. As Southeast Asia’s champion of excellence in agricultural and rural development, SEARCA offers Travel Grants to professionals, social scientists, and graduate students in the region. These grants support paper presentations (priority) or participation in conferences—face-to-face or online—to share findings, build networks, [...]",
+   "score": 4,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2026-12-31",
+   "first_seen": "2026-12-31 14:17",
+   "is_new": true,
    "escalatable": true
   },
   {
@@ -12167,7 +12270,7 @@
    "link_code": 403,
    "verified_at": "2026-12-31",
    "first_seen": "2026-12-31 11:09",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -12201,7 +12304,7 @@
    "link_code": 403,
    "verified_at": "2026-12-31",
    "first_seen": "2026-12-31 11:09",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -12236,7 +12339,7 @@
    "link_code": 403,
    "verified_at": "2026-12-31",
    "first_seen": "2026-12-31 11:09",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "بدون موعد: مفيش موعد تقديم مكتوب صريح في المقال"
   },
@@ -19660,5 +19763,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 39
+ "escalatable_count": 40
 }

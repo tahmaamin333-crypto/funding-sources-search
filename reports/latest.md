@@ -1,26 +1,21 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-31 11:09 UTC
-- إجمالي الفرص المتاحة: **567**
-- جديد في التشغيل ده: **8**
+- الوقت: 2026-12-31 14:17 UTC
+- إجمالي الفرص المتاحة: **570**
+- جديد في التشغيل ده: **3**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
 ## جديد مناسب لك
 
-- [Nominate Outstanding Individuals for IAHR Global Water Award](https://www2.fundsforngos.org/fellowships/nominate-outstanding-individuals-for-iahr-global-water-award) — FundsforNGOs (2) — جائزة — دول نامية — آخر موعد: 2027-01-31
-- [Masakhane Research Foundation Principal Investigator (PI) Fellowship 2027 (up to $10,000)](https://opportunitydesk.org/2026/12/31/masakhane-research-foundation-pi-fellowship-2027) — Opportunity Desk — زمالة — أفريقيا — آخر موعد: 2027-01-18
+- [All Nations Fellowship International (ANFI) Foundation Scholarship 2027 for Christian Undergraduate Students](https://www.afterschoolafrica.com/124945/all-nations-fellowship-international-church) — AfterSchoolAfrica — زمالة — أفريقيا — آخر موعد: 2027-01-15
+- [Petroleum Technology Development Fund (PTDF) 2027/2028 Overseas Postgraduate (Masters & PhD) Scholarship Scheme for study in the United Kingdom, Germany, France and Malaysia (Fully Funded)](https://www.opportunitiesforafricans.com/petroleum-technology-development-fund-ptdf-2027-2028-overseas-postgraduate-masters-phd-scholarship-scheme) — Opportunities for Africans — منحة دراسية — أفريقيا — آخر موعد: 2027-02-10 — شرط سن: أقصى 50 سنة
 
 ## كل الجديد
 
-- [Nominate Outstanding Individuals for IAHR Global Water Award](https://www2.fundsforngos.org/fellowships/nominate-outstanding-individuals-for-iahr-global-water-award) — FundsforNGOs (2) — جائزة — دول نامية (عالية) — آخر موعد: 2027-01-31
-- [Masakhane Research Foundation Principal Investigator (PI) Fellowship 2027 (up to $10,000)](https://opportunitydesk.org/2026/12/31/masakhane-research-foundation-pi-fellowship-2027) — Opportunity Desk — زمالة — أفريقيا (عالية) — آخر موعد: 2027-01-18
-- [Call for Nominations: Young Professionals for IAHR Global Water Award](https://www2.fundsforngos.org/fellowships/call-for-nominations-young-professionals-for-iahr-global-water-award) — FundsforNGOs (2) — جائزة — عالمي (متوسطة) — آخر موعد: 2027-01-31
-- [Apply Now for STEM Action Grants (United States)](https://www2.fundsforngos.org/fellowships/apply-now-for-stem-action-grants-united-states) — FundsforNGOs (2) — منحة تمويل — دولة: أمريكا (منخفضة) — آخر موعد: 2027-02-12
-- [FutureHouse Millennium Fellowship Program 2027 ($250,000 stipend)](https://opportunitydesk.org/2026/12/31/futurehouse-millennium-fellowship-program-2027) — Opportunity Desk — زمالة — عالمي (منخفضة) — آخر موعد: 2027-02-19
-- [Applications Open: Grant Assistance for Grassroots Human Security Projects (Namibia)](https://www2.fundsforngos.org/fellowships/applications-open-grant-assistance-for-grassroots-human-security-projects-namibia) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
-- [Submissions Open for Innovative Entrepreneurs Program](https://www2.fundsforngos.org/fellowships/submissions-open-for-innovative-entrepreneurs-program) — FundsforNGOs (2) — برنامج تدريب — عالمي (منخفضة)
-- [Request for Proposals: SBIF ILM Construction Grant of School Building (India)](https://www2.fundsforngos.org/fellowships/request-for-proposals-sbif-ilm-construction-grant-of-school-building-india) — FundsforNGOs (2) — منحة تمويل — دولة: الهند (منخفضة)
+- [All Nations Fellowship International (ANFI) Foundation Scholarship 2027 for Christian Undergraduate Students](https://www.afterschoolafrica.com/124945/all-nations-fellowship-international-church) — AfterSchoolAfrica — زمالة — أفريقيا (عالية) — آخر موعد: 2027-01-15
+- [Petroleum Technology Development Fund (PTDF) 2027/2028 Overseas Postgraduate (Masters & PhD) Scholarship Scheme for study in the United Kingdom, Germany, France and Malaysia (Fully Funded)](https://www.opportunitiesforafricans.com/petroleum-technology-development-fund-ptdf-2027-2028-overseas-postgraduate-masters-phd-scholarship-scheme) — Opportunities for Africans — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-02-10
+- [SEARCA Travel Grant Program 2027](https://opportunitydesk.org/2026/12/31/searca-travel-grant-program-2027) — Opportunity Desk - Grants — منحة تمويل — عالمي (منخفضة) — آخر موعد: 2027-02-28
 
 ## أقرب مواعيد تقديم
 
