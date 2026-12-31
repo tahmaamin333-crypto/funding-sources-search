@@ -1,10 +1,25 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-31 05:05 UTC
-- إجمالي الفرص المتاحة: **551**
-- جديد في التشغيل ده: **0**
+- الوقت: 2026-12-31 07:59 UTC
+- إجمالي الفرص المتاحة: **559**
+- جديد في التشغيل ده: **8**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
+
+## جديد مناسب لك
+
+- [Applications Open: Travel Gants Turning Exchange into Experience](https://www2.fundsforngos.org/fellowships/applications-open-travel-gants-turning-exchange-into-experience) — FundsforNGOs (2) — فرصة تمويل — الشرق الأوسط — آخر موعد: 2027-01-15
+
+## كل الجديد
+
+- [Applications Open: Travel Gants Turning Exchange into Experience](https://www2.fundsforngos.org/fellowships/applications-open-travel-gants-turning-exchange-into-experience) — FundsforNGOs (2) — فرصة تمويل — الشرق الأوسط (عالية) — آخر موعد: 2027-01-15
+- [Open Call: Winston Taylor Irish Photo Prize 2027](https://www2.fundsforngos.org/fellowships/open-call-winston-taylor-irish-photo-prize-2027) — FundsforNGOs (2) — جائزة — دولة: أيرلندا (منخفضة) — آخر موعد: 2027-01-10
+- [Call for Proposals: Courants du monde Cultural Stay Program](https://www2.fundsforngos.org/fellowships/call-for-proposals-courants-du-monde-cultural-stay-program) — FundsforNGOs (2) — برنامج تدريب — عالمي (منخفضة) — آخر موعد: 2027-01-15
+- [Call for Nominations: 2027 Young Entrepreneur Award](https://www2.fundsforngos.org/fellowships/call-for-nominations-2027-young-entrepreneur-award) — FundsforNGOs (2) — جائزة — عالمي (منخفضة) — آخر موعد: 2027-02-26
+- [CFAs: Fulbright Teaching Excellence and Achievement Program (Azerbaijan)](https://www2.fundsforngos.org/fellowships/cfas-fulbright-teaching-excellence-and-achievement-program-azerbaijan) — FundsforNGOs (2) — برنامج تدريب — عالمي (منخفضة)
+- [EOI: IIIDEM Winter School on Democracy and Governance Program](https://www2.fundsforngos.org/fellowships/eoi-iiidem-winter-school-on-democracy-and-governance-program) — FundsforNGOs (2) — برنامج تدريب — عالمي (منخفضة)
+- [Apply Now for Private Sector Gender Equality Auditor Training (Bosnia and Herzegovina)](https://www2.fundsforngos.org/fellowships/apply-now-for-private-sector-gender-equality-auditor-training-bosnia-and-herzegovina) — FundsforNGOs (2) — برنامج تدريب — عالمي (منخفضة) — آخر موعد: 2027-01-15
+- [Submit Applications for John Lewis NIMHD Research Endowment Program (US)](https://www2.fundsforngos.org/fellowships/submit-applications-for-john-lewis-nimhd-research-endowment-program-us) — FundsforNGOs (2) — برنامج تدريب — عالمي (منخفضة)
 
 ## أقرب مواعيد تقديم
 
