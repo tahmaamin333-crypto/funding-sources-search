@@ -1,25 +1,26 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-31 07:59 UTC
-- إجمالي الفرص المتاحة: **559**
+- الوقت: 2026-12-31 11:09 UTC
+- إجمالي الفرص المتاحة: **567**
 - جديد في التشغيل ده: **8**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
 ## جديد مناسب لك
 
-- [Applications Open: Travel Gants Turning Exchange into Experience](https://www2.fundsforngos.org/fellowships/applications-open-travel-gants-turning-exchange-into-experience) — FundsforNGOs (2) — فرصة تمويل — الشرق الأوسط — آخر موعد: 2027-01-15
+- [Nominate Outstanding Individuals for IAHR Global Water Award](https://www2.fundsforngos.org/fellowships/nominate-outstanding-individuals-for-iahr-global-water-award) — FundsforNGOs (2) — جائزة — دول نامية — آخر موعد: 2027-01-31
+- [Masakhane Research Foundation Principal Investigator (PI) Fellowship 2027 (up to $10,000)](https://opportunitydesk.org/2026/12/31/masakhane-research-foundation-pi-fellowship-2027) — Opportunity Desk — زمالة — أفريقيا — آخر موعد: 2027-01-18
 
 ## كل الجديد
 
-- [Applications Open: Travel Gants Turning Exchange into Experience](https://www2.fundsforngos.org/fellowships/applications-open-travel-gants-turning-exchange-into-experience) — FundsforNGOs (2) — فرصة تمويل — الشرق الأوسط (عالية) — آخر موعد: 2027-01-15
-- [Open Call: Winston Taylor Irish Photo Prize 2027](https://www2.fundsforngos.org/fellowships/open-call-winston-taylor-irish-photo-prize-2027) — FundsforNGOs (2) — جائزة — دولة: أيرلندا (منخفضة) — آخر موعد: 2027-01-10
-- [Call for Proposals: Courants du monde Cultural Stay Program](https://www2.fundsforngos.org/fellowships/call-for-proposals-courants-du-monde-cultural-stay-program) — FundsforNGOs (2) — برنامج تدريب — عالمي (منخفضة) — آخر موعد: 2027-01-15
-- [Call for Nominations: 2027 Young Entrepreneur Award](https://www2.fundsforngos.org/fellowships/call-for-nominations-2027-young-entrepreneur-award) — FundsforNGOs (2) — جائزة — عالمي (منخفضة) — آخر موعد: 2027-02-26
-- [CFAs: Fulbright Teaching Excellence and Achievement Program (Azerbaijan)](https://www2.fundsforngos.org/fellowships/cfas-fulbright-teaching-excellence-and-achievement-program-azerbaijan) — FundsforNGOs (2) — برنامج تدريب — عالمي (منخفضة)
-- [EOI: IIIDEM Winter School on Democracy and Governance Program](https://www2.fundsforngos.org/fellowships/eoi-iiidem-winter-school-on-democracy-and-governance-program) — FundsforNGOs (2) — برنامج تدريب — عالمي (منخفضة)
-- [Apply Now for Private Sector Gender Equality Auditor Training (Bosnia and Herzegovina)](https://www2.fundsforngos.org/fellowships/apply-now-for-private-sector-gender-equality-auditor-training-bosnia-and-herzegovina) — FundsforNGOs (2) — برنامج تدريب — عالمي (منخفضة) — آخر موعد: 2027-01-15
-- [Submit Applications for John Lewis NIMHD Research Endowment Program (US)](https://www2.fundsforngos.org/fellowships/submit-applications-for-john-lewis-nimhd-research-endowment-program-us) — FundsforNGOs (2) — برنامج تدريب — عالمي (منخفضة)
+- [Nominate Outstanding Individuals for IAHR Global Water Award](https://www2.fundsforngos.org/fellowships/nominate-outstanding-individuals-for-iahr-global-water-award) — FundsforNGOs (2) — جائزة — دول نامية (عالية) — آخر موعد: 2027-01-31
+- [Masakhane Research Foundation Principal Investigator (PI) Fellowship 2027 (up to $10,000)](https://opportunitydesk.org/2026/12/31/masakhane-research-foundation-pi-fellowship-2027) — Opportunity Desk — زمالة — أفريقيا (عالية) — آخر موعد: 2027-01-18
+- [Call for Nominations: Young Professionals for IAHR Global Water Award](https://www2.fundsforngos.org/fellowships/call-for-nominations-young-professionals-for-iahr-global-water-award) — FundsforNGOs (2) — جائزة — عالمي (متوسطة) — آخر موعد: 2027-01-31
+- [Apply Now for STEM Action Grants (United States)](https://www2.fundsforngos.org/fellowships/apply-now-for-stem-action-grants-united-states) — FundsforNGOs (2) — منحة تمويل — دولة: أمريكا (منخفضة) — آخر موعد: 2027-02-12
+- [FutureHouse Millennium Fellowship Program 2027 ($250,000 stipend)](https://opportunitydesk.org/2026/12/31/futurehouse-millennium-fellowship-program-2027) — Opportunity Desk — زمالة — عالمي (منخفضة) — آخر موعد: 2027-02-19
+- [Applications Open: Grant Assistance for Grassroots Human Security Projects (Namibia)](https://www2.fundsforngos.org/fellowships/applications-open-grant-assistance-for-grassroots-human-security-projects-namibia) — FundsforNGOs (2) — منحة تمويل — عالمي (منخفضة)
+- [Submissions Open for Innovative Entrepreneurs Program](https://www2.fundsforngos.org/fellowships/submissions-open-for-innovative-entrepreneurs-program) — FundsforNGOs (2) — برنامج تدريب — عالمي (منخفضة)
+- [Request for Proposals: SBIF ILM Construction Grant of School Building (India)](https://www2.fundsforngos.org/fellowships/request-for-proposals-sbif-ilm-construction-grant-of-school-building-india) — FundsforNGOs (2) — منحة تمويل — دولة: الهند (منخفضة)
 
 ## أقرب مواعيد تقديم
 
