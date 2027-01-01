@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-01T01:29:27Z",
- "count": 572,
+ "updated_at": "2027-01-01T04:38:01Z",
+ "count": 573,
  "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
@@ -12269,6 +12269,42 @@
    "is_new": false,
    "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب",
    "escalatable": false
+  },
+  {
+   "id": "116e3b4a7df367aa",
+   "title": "Africa Scholarship Programme at Wageningen University",
+   "url": "https://www.scholars4dev.com/africa-scholarship-programme-at-wageningen-university",
+   "source": "Scholars4Dev",
+   "org": "Scholars4Dev",
+   "support_type": "منحة دراسية",
+   "eligible": "open to African students with a first-class Bachelor's degree",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "developing",
+   "published": "2026-12-08",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "2027-28 Africa Scholarship Programme awards are open to African students with a first-class Bachelor's degree. The full scholarships are towards a Master's degree at Wageningen University & Research in the Netherlands. Complete Master's applications were due by 1 December 2026 for courses starting September 2027. Read more » The post Africa Scholarship Programme at Wageningen University first appeared on Scholars4DeV .",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2027-01-01",
+   "first_seen": "2027-01-01 04:38",
+   "is_new": true,
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "12cc04cb5b2e109c",
