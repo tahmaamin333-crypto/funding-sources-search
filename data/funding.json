@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-01T13:55:15Z",
- "count": 573,
+ "updated_at": "2027-01-01T17:02:13Z",
+ "count": 574,
  "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
@@ -3757,6 +3757,42 @@
    "is_new": false,
    "escalatable": false,
    "applicant_type": null
+  },
+  {
+   "id": "84cfd8ca1d1fb310",
+   "title": "Türkiye Scholarships (Türkiye Bursları) 2027 in Türkiye for International Students (Fully Funded Bachelor’s, Master’s & PhD)",
+   "url": "https://www.afterschoolafrica.com/100427/basari-burs-program",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2027-01-01",
+   "deadline": "2027-01-10",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Türkiye has once again opened its doors to outstanding international students already studying at Turkish universities through the Başarı Burs Programı (Merit Scholarship Program). This exciting announcement from the Türkiye Scholarships (YTB) marks a valuable opportunity for high-performing students to earn financial recognition for their academic excellence during their ongoing studies in Türkiye. Application Deadline ... Read more After School Africa",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2027-01-01",
+   "first_seen": "2027-01-01 17:02",
+   "is_new": true,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب",
+   "escalatable": false
   },
   {
    "id": "be42c1b241de8380",

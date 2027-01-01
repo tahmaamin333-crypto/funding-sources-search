@@ -1,10 +1,18 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2027-01-01 13:55 UTC
-- إجمالي الفرص المتاحة: **573**
-- جديد في التشغيل ده: **0**
+- الوقت: 2027-01-01 17:02 UTC
+- إجمالي الفرص المتاحة: **574**
+- جديد في التشغيل ده: **1**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
+
+## جديد مناسب لك
+
+- [Türkiye Scholarships (Türkiye Bursları) 2027 in Türkiye for International Students (Fully Funded Bachelor’s, Master’s & PhD)](https://www.afterschoolafrica.com/100427/basari-burs-program) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2027-01-10
+
+## كل الجديد
+
+- [Türkiye Scholarships (Türkiye Bursları) 2027 in Türkiye for International Students (Fully Funded Bachelor’s, Master’s & PhD)](https://www.afterschoolafrica.com/100427/basari-burs-program) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-01-10
 
 ## أقرب مواعيد تقديم
 
