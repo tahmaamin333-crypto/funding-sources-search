@@ -1,16 +1,13 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2026-12-31 22:25 UTC
-- إجمالي الفرص المتاحة: **575**
+- الوقت: 2027-01-01 01:29 UTC
+- إجمالي الفرص المتاحة: **572**
 - جديد في التشغيل ده: **0**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
 ## أقرب مواعيد تقديم
 
-- 2026-12-01 — [Ernst Mach Grant 2026/2027 for International Students and Researchers to Study or Conduct Research in Austria](https://www.afterschoolafrica.com/122355/ernst-mach-grant) — AfterSchoolAfrica
-- 2026-12-01 — [Africa Scholarship Programme at Wageningen University](https://www.scholars4dev.com/africa-scholarship-programme-at-wageningen-university) — Scholars4Dev
-- 2026-12-01 — [Anne van den Ban Fund Scholarships at Wageningen University](https://www.scholars4dev.com/anne-van-den-ban-fund-scholarships-at-wageningen-university) — Scholars4Dev
 - 2026-12-03 — [UNDP Online Volunteering — 100 Digital Advocates for Justice, Survivor Protection & Ending GBV in Cameroon (2026)](https://www.afterschoolafrica.com/123886/undp-online-volunteer) — AfterSchoolAfrica
 - 2026-12-06 — [Alexander von Humboldt Foundation — International Climate Protection Fellowships 2028](https://www.terravivagrants.org/international-climate-protection-fellowships) — Terra Viva Grants
 - 2026-12-07 — [New Scholarships in Australia, Korea, Denmark and the Commonwealth](https://www.scholars4dev.com/new-scholarships-in-australia-korea-denmark-and-the-commonwealth) — Scholars4Dev
@@ -23,3 +20,6 @@
 - 2026-12-14 — [NIAS Safe Haven Fellowship Netherlands 2027 for Scholars, Writers, Artists, and Journalists](https://www.afterschoolafrica.com/92088/nias-safe-haven-fellowship-2025-invites-applications-from-scholars-writers-artists-and-journalists-funded-to-netherlands) — AfterSchoolAfrica
 - 2026-12-14 — [Israel Ezeadiruo Foundation (ISEF) Scholarship 2027 for Nigerian Undergraduates (Full Tuition Until Graduation)](https://www.afterschoolafrica.com/124524/israel-ezeadiruo-foundation-isef-scholarship-2027-for-nigerian-undergraduates-full-tuition-until-graduation) — AfterSchoolAfrica
 - 2026-12-14 — [New Scholarships in the Netherlands, Korea, Singapore and Sweden](https://www.scholars4dev.com/new-scholarships-in-the-netherlands-korea-singapore-and-sweden) — Scholars4Dev
+- 2026-12-14 — [Apply Now: Advancing Open Source Digital Public Infrastructure](https://www2.fundsforngos.org/fellowships/apply-now-advancing-open-source-digital-public-infrastructure) — FundsforNGOs (2)
+- 2026-12-15 — [RSF Berlin Fellowship (RSF) Invites Journalists from All Countries to Germany](https://www.afterschoolafrica.com/90837/call-for-applications-2025-berlin-fellowship-program-empowering-journalists-in-the-digital-field) — AfterSchoolAfrica
+- 2026-12-15 — [Canada Fund for Local Initiatives — Community Projects in the Solomon Islands](https://www.terravivagrants.org/community-projects-in-the-solomon-islands) — Terra Viva Grants
