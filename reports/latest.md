@@ -1,18 +1,10 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2027-01-01 04:38 UTC
+- الوقت: 2027-01-01 07:45 UTC
 - إجمالي الفرص المتاحة: **573**
-- جديد في التشغيل ده: **1**
+- جديد في التشغيل ده: **0**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
-
-## جديد مناسب لك
-
-- [Africa Scholarship Programme at Wageningen University](https://www.scholars4dev.com/africa-scholarship-programme-at-wageningen-university) — Scholars4Dev — منحة دراسية — أفريقيا
-
-## كل الجديد
-
-- [Africa Scholarship Programme at Wageningen University](https://www.scholars4dev.com/africa-scholarship-programme-at-wageningen-university) — Scholars4Dev — منحة دراسية — أفريقيا (عالية)
 
 ## أقرب مواعيد تقديم
 

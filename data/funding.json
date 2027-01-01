@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T04:38:01Z",
+ "updated_at": "2027-01-01T07:45:25Z",
  "count": 573,
  "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
@@ -12302,7 +12302,7 @@
    "link_code": 200,
    "verified_at": "2027-01-01",
    "first_seen": "2027-01-01 04:38",
-   "is_new": true,
+   "is_new": false,
    "escalatable": false,
    "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
