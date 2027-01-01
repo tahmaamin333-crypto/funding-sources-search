@@ -1,10 +1,18 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2027-01-01 20:13 UTC
-- إجمالي الفرص المتاحة: **574**
-- جديد في التشغيل ده: **0**
+- الوقت: 2027-01-01 23:23 UTC
+- إجمالي الفرص المتاحة: **575**
+- جديد في التشغيل ده: **1**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
+
+## جديد مناسب لك
+
+- [The Tony Elumelu Foundation Entrepreneurship Programme (TEEP) 2027 for young African Entrepreneurs. ($5,000 in Seed Capital)](https://www.opportunitiesforafricans.com/the-tony-elumelu-foundation-entrepreneurship-programme-teep-2027) — Opportunities for Africans — برنامج تدريب — أفريقيا — آخر موعد: 2027-03-01
+
+## كل الجديد
+
+- [The Tony Elumelu Foundation Entrepreneurship Programme (TEEP) 2027 for young African Entrepreneurs. ($5,000 in Seed Capital)](https://www.opportunitiesforafricans.com/the-tony-elumelu-foundation-entrepreneurship-programme-teep-2027) — Opportunities for Africans — برنامج تدريب — أفريقيا (عالية) — آخر موعد: 2027-03-01
 
 ## أقرب مواعيد تقديم
 
