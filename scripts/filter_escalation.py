@@ -91,7 +91,8 @@ STUDENT_REQ = re.compile(
     r"|\b(MSc|MBA|MS\s+in|MA\s+in|MPhil)\b|\bmaster\s+of\b"
     r"|\b(teenagers?|high\s+school|secondary\s+school)\b"
     r"|\b(?:currently|current)\s+enrol+ed\b|\benrol+ed\s+(?:in|at)\b"
-    r"|\b(students?\s+only|for\s+students|open\s+to\s+students|university\s+students?|college\s+students?)\b"
+    r"|\b(students?\s+only|for\s+(?:[a-z-]+\s+){0,3}students?|open\s+to\s+students|university\s+students?|college\s+students?)\b"
+    r"|\bpost-?secondary\b|\bstudent\s+(?:builder|group|leaders?)\b"
     r"|\b(graduation\s+year|class\s+of\s+\d{4}|final[- ]year\s+students?)\b"
     r"|\bmust\s+(?:be|hold|have)\s+(?:a\s+)?(?:bachelor|master|phd|degree)\b"
     r"|(قيد جامعي|سنة التخرج|طالب جامعي|طلبة جامعات)", re.I)
