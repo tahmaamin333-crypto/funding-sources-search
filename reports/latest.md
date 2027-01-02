@@ -1,10 +1,22 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2027-01-02 11:45 UTC
-- إجمالي الفرص المتاحة: **575**
-- جديد في التشغيل ده: **0**
+- الوقت: 2027-01-02 13:35 UTC
+- إجمالي الفرص المتاحة: **578**
+- جديد في التشغيل ده: **3**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
+
+## جديد مناسب لك
+
+- [iF Design Student Award 2027 for Students and Recent Graduates (€50,000 Shared Prize Fund)](https://www.afterschoolafrica.com/125091/if-design-student-award-for-students-and-recent-graduates-e50000-shared-prize-fund) — AfterSchoolAfrica — جائزة — أفريقيا — آخر موعد: 2027-02-03
+- [Multiple UCL MBA Health Scholarships 2027 Now Open at the UCL Global Business School for Health in the UK](https://www.afterschoolafrica.com/100920/ucl-mba-health-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا
+- [The AWS Student Builder Group Leaders Program 2027 for post-secondary students worldwide ( Lead Campus Tech Communities, Build Cloud and AI Skills, and Connect with AWS Professionals)](https://www.opportunitiesforafricans.com/the-aws-student-builder-group-leaders-program-2027-for-post-secondary-students-worldwiide) — Opportunities for Africans — برنامج تدريب — أفريقيا — آخر موعد: 2027-01-24
+
+## كل الجديد
+
+- [iF Design Student Award 2027 for Students and Recent Graduates (€50,000 Shared Prize Fund)](https://www.afterschoolafrica.com/125091/if-design-student-award-for-students-and-recent-graduates-e50000-shared-prize-fund) — AfterSchoolAfrica — جائزة — أفريقيا (عالية) — آخر موعد: 2027-02-03
+- [Multiple UCL MBA Health Scholarships 2027 Now Open at the UCL Global Business School for Health in the UK](https://www.afterschoolafrica.com/100920/ucl-mba-health-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية)
+- [The AWS Student Builder Group Leaders Program 2027 for post-secondary students worldwide ( Lead Campus Tech Communities, Build Cloud and AI Skills, and Connect with AWS Professionals)](https://www.opportunitiesforafricans.com/the-aws-student-builder-group-leaders-program-2027-for-post-secondary-students-worldwiide) — Opportunities for Africans — برنامج تدريب — أفريقيا (عالية) — آخر موعد: 2027-01-24
 
 ## أقرب مواعيد تقديم
 

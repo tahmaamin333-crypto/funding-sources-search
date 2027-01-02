@@ -1,7 +1,7 @@
 {
- "updated_at": "2027-01-02T11:45:42Z",
- "count": 575,
- "new_count": 0,
+ "updated_at": "2027-01-02T13:35:49Z",
+ "count": 578,
+ "new_count": 1,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -6467,6 +6467,40 @@
    "escalatable": false
   },
   {
+   "id": "9aba378f44ad3943",
+   "title": "The AWS Student Builder Group Leaders Program 2027 for post-secondary students worldwide ( Lead Campus Tech Communities, Build Cloud and AI Skills, and Connect with AWS Professionals)",
+   "url": "https://www.opportunitiesforafricans.com/the-aws-student-builder-group-leaders-program-2027-for-post-secondary-students-worldwiide",
+   "source": "Opportunities for Africans",
+   "org": "Opportunities for Africans",
+   "support_type": "برنامج تدريب",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2027-01-02",
+   "deadline": "2027-01-24",
+   "tags": [
+    "تكنولوجيا",
+    "جغرافيا",
+    "تعليم"
+   ],
+   "summary": "Application Deadline: January 24, 2027, at 11:59 PM PT Applications are now open for the 2027 AWS Student Builder Group Leaders Program. As a Student Builder Group Leader, you’ll spend… The post The AWS Student Builder Group Leaders Program 2027 for post-secondary students worldwide ( Lead Campus Tech Communities, Build Cloud and AI Skills, and Connect with AWS Professionals) appeared first on Opportunities For Africans .",
+   "score": 5,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2027-01-02",
+   "first_seen": "2027-01-02 13:35",
+   "is_new": true,
+   "escalatable": true
+  },
+  {
    "id": "c171d9378cd5e8a3",
    "title": "BlueDot Impact Deep Field Fellowship 2027 (Funded trip to San Francisco + $10,000 stipend)",
    "url": "https://opportunitydesk.org/2026/12/25/bluedot-impact-deep-field-fellowship-2027",
@@ -8554,6 +8588,42 @@
    "escalatable": false,
    "blocked_reason": "منح لفرق صحافة استقصائية عابرة للحدود في أوروبا — مجال إعلامي ومش فردي",
    "applicant_type": null
+  },
+  {
+   "id": "5d1219f11b3d1dbc",
+   "title": "iF Design Student Award 2027 for Students and Recent Graduates (€50,000 Shared Prize Fund)",
+   "url": "https://www.afterschoolafrica.com/125091/if-design-student-award-for-students-and-recent-graduates-e50000-shared-prize-fund",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "جائزة",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": "فرد",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2027-01-02",
+   "deadline": "2027-02-03",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "University students and recent graduates worldwide can submit original design concepts addressing the UN Sustainable Development Goals. Entry is free; winning projects compete for a share of €50,000. Deadline: 3 February 2027. After School Africa",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2027-01-02",
+   "first_seen": "2027-01-02 13:35",
+   "is_new": true,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب",
+   "escalatable": false
   },
   {
    "id": "54591704870c7b3c",
@@ -12337,6 +12407,42 @@
    "verified_at": "2026-12-30",
    "first_seen": "2026-12-30 11:34",
    "is_new": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب",
+   "escalatable": false
+  },
+  {
+   "id": "b6c1d1bb1f418b99",
+   "title": "Multiple UCL MBA Health Scholarships 2027 Now Open at the UCL Global Business School for Health in the UK",
+   "url": "https://www.afterschoolafrica.com/100920/ucl-mba-health-scholarships",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": "فرد",
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2027-01-02",
+   "deadline": null,
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "MBA Health scholarships at UCL Global Business School for Health provide funding for talented applicants, enabling them to gain essential business skills for leadership in the health sector. Interested candidates should apply. Application Deadline & Key Dates (September 2027 Entry): All six scholarships share identical rolling review rounds (awards may be withdrawn once allocated to ... Read more After School Africa",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2027-01-02",
+   "first_seen": "2027-01-02 13:35",
+   "is_new": true,
    "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب",
    "escalatable": false
   },
@@ -19935,5 +20041,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 42
+ "escalatable_count": 43
 }
