@@ -1,7 +1,7 @@
 {
- "updated_at": "2027-01-02T13:35:49Z",
- "count": 578,
- "new_count": 1,
+ "updated_at": "2027-01-02T15:31:26Z",
+ "count": 580,
+ "new_count": 0,
  "note": "كل لينك هنا اتفحص وقت آخر تحديث. عمود link_state بيقول نتيجة الفحص.",
  "items": [
   {
@@ -997,7 +997,8 @@
    "verified_at": "2026-12-07",
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "69731900a3886962",
@@ -3930,6 +3931,45 @@
    "blocked_reason": "مسابقة مدارس لطلبة 13-19 سنة — مش مناسب لأمين"
   },
   {
+   "id": "9eab4746cf72732e",
+   "title": "Imperial College London Design Engineering PhD Scholarships (DEPS) 2027/28 in the UK (Fully Funded Tuition + £23,805/Year Stipend)",
+   "url": "https://www.afterschoolafrica.com/124996/imperial-college-london-design-engineering-phd-scholarships",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "منحة دراسية",
+   "eligible": "Applicants must submit a PhD application with the project name",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "دولة: نيجيريا",
+   "applicant_type": "فرد",
+   "restricted_to": [
+    "نيجيريا"
+   ],
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2027-01-02",
+   "deadline": "2027-01-11",
+   "tags": [
+    "تمويل",
+    "تكنولوجيا",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Imperial College London offers three Design Engineering PhD Scholarships annually: two for Overseas students and one for Home students. Applicants must submit a PhD application with the project name. Successful candidates will be selected by February 2027, with PhD programs starting between August 1, 2027, and July 31, 2028. Application Deadline & Key Dates (2027–2028 ... Read more After School Africa",
+   "score": 8,
+   "priority": "منخفضة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2027-01-02",
+   "first_seen": "2027-01-02 15:31",
+   "is_new": true,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب",
+   "escalatable": false
+  },
+  {
    "id": "c1fd66acc6c8ae54",
    "title": "Imperial College London Skempton PhD Scholarships 2027–2028 in the UK",
    "url": "https://www.afterschoolafrica.com/124809/imperial-college-london-skempton-phd-scholarships",
@@ -4276,6 +4316,42 @@
    "escalatable": false
   },
   {
+   "id": "0388b638028820c6",
+   "title": "Imperial College London Inspires Scholarships 2027–2028 in the UK (At Least 300 Awards, £15,000/yr for International Students)",
+   "url": "https://www.afterschoolafrica.com/113876/imperial-college-london-inspires-scholarships",
+   "source": "AfterSchoolAfrica",
+   "org": "AfterSchoolAfrica",
+   "support_type": "منحة دراسية",
+   "eligible": "التفاصيل على اللينك",
+   "requirements": "",
+   "how_to_apply": "خطوات التقديم على اللينك",
+   "kind": "فرصة",
+   "region": "أفريقيا",
+   "applicant_type": null,
+   "restricted_to": null,
+   "age_limit": null,
+   "min_age": null,
+   "region_hint": "africa",
+   "published": "2027-01-02",
+   "deadline": "2027-01-13",
+   "tags": [
+    "تمويل",
+    "جغرافيا",
+    "تعليم",
+    "منطقة_مناسبة"
+   ],
+   "summary": "Imperial College London Inspires Scholarships are designed to support talented students from around the globe to access an Imperial education Application Deadline & Key Dates (2027 Entry): Undergraduate (UCAS Admission Deadline): Wednesday, 13 January 2027 (for MBBS Medicine, the UCAS deadline was 15 October 2026) Undergraduate (Scholarship Application Deadline): Friday, 5 February 2027 at 23:59 ... Read more After School Africa",
+   "score": 6,
+   "priority": "متوسطة",
+   "link_state": "شغال",
+   "link_code": 200,
+   "verified_at": "2027-01-02",
+   "first_seen": "2027-01-02 15:31",
+   "is_new": true,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب",
+   "escalatable": false
+  },
+  {
    "id": "e0d5714c509643f7",
    "title": "Apply for FLIGHT Funding to Strengthen Foundational Learning (Côte d’Ivoire)",
    "url": "https://www2.fundsforngos.org/fellowships/apply-for-flight-funding-to-strengthen-foundational-learning-cote-divoire",
@@ -4481,7 +4557,8 @@
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
    "escalatable": false,
-   "applicant_type": null
+   "applicant_type": null,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "bf03feb53ed9da11",
@@ -5630,7 +5707,8 @@
    "first_seen": "2026-12-07 22:58",
    "is_new": false,
    "escalatable": false,
-   "applicant_type": null
+   "applicant_type": null,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "1ae80e4d214c75da",
@@ -6497,8 +6575,9 @@
    "link_code": 200,
    "verified_at": "2027-01-02",
    "first_seen": "2027-01-02 13:35",
-   "is_new": true,
-   "escalatable": true
+   "is_new": false,
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "c171d9378cd5e8a3",
@@ -7575,7 +7654,8 @@
    "verified_at": "2026-12-22",
    "first_seen": "2026-12-22 16:52",
    "is_new": false,
-   "escalatable": true
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "b88317fab9d8e094",
@@ -8621,7 +8701,7 @@
    "link_code": 200,
    "verified_at": "2027-01-02",
    "first_seen": "2027-01-02 13:35",
-   "is_new": true,
+   "is_new": false,
    "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب",
    "escalatable": false
   },
@@ -9219,7 +9299,8 @@
    "verified_at": "2026-12-24",
    "first_seen": "2026-12-24 17:28",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "7b10024213dabe2b",
@@ -12304,7 +12385,8 @@
    "verified_at": "2026-12-24",
    "first_seen": "2026-12-24 17:28",
    "is_new": false,
-   "escalatable": false
+   "escalatable": false,
+   "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب"
   },
   {
    "id": "068ad5a26c0a747d",
@@ -12442,7 +12524,7 @@
    "link_code": 200,
    "verified_at": "2027-01-02",
    "first_seen": "2027-01-02 13:35",
-   "is_new": true,
+   "is_new": false,
    "blocked_reason": "قيد جامعي/دكتوراه أو سنة تخرج — أمين مش طالب",
    "escalatable": false
   },
@@ -20041,5 +20123,5 @@
    "escalatable": false
   }
  ],
- "escalatable_count": 43
+ "escalatable_count": 41
 }

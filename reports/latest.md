@@ -1,22 +1,19 @@
 # البحث عن مصادر تمويل — آخر تشغيل
 
-- الوقت: 2027-01-02 13:35 UTC
-- إجمالي الفرص المتاحة: **578**
-- جديد في التشغيل ده: **3**
+- الوقت: 2027-01-02 15:31 UTC
+- إجمالي الفرص المتاحة: **580**
+- جديد في التشغيل ده: **2**
 - مصادر اتقرأت: 17/17
 - لينكات ميتة اتشالت: 0 | لينكات مش متأكد منها اتشالت: 0
 
 ## جديد مناسب لك
 
-- [iF Design Student Award 2027 for Students and Recent Graduates (€50,000 Shared Prize Fund)](https://www.afterschoolafrica.com/125091/if-design-student-award-for-students-and-recent-graduates-e50000-shared-prize-fund) — AfterSchoolAfrica — جائزة — أفريقيا — آخر موعد: 2027-02-03
-- [Multiple UCL MBA Health Scholarships 2027 Now Open at the UCL Global Business School for Health in the UK](https://www.afterschoolafrica.com/100920/ucl-mba-health-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا
-- [The AWS Student Builder Group Leaders Program 2027 for post-secondary students worldwide ( Lead Campus Tech Communities, Build Cloud and AI Skills, and Connect with AWS Professionals)](https://www.opportunitiesforafricans.com/the-aws-student-builder-group-leaders-program-2027-for-post-secondary-students-worldwiide) — Opportunities for Africans — برنامج تدريب — أفريقيا — آخر موعد: 2027-01-24
+- [Imperial College London Inspires Scholarships 2027–2028 in the UK (At Least 300 Awards, £15,000/yr for International Students)](https://www.afterschoolafrica.com/113876/imperial-college-london-inspires-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا — آخر موعد: 2027-01-13
 
 ## كل الجديد
 
-- [iF Design Student Award 2027 for Students and Recent Graduates (€50,000 Shared Prize Fund)](https://www.afterschoolafrica.com/125091/if-design-student-award-for-students-and-recent-graduates-e50000-shared-prize-fund) — AfterSchoolAfrica — جائزة — أفريقيا (عالية) — آخر موعد: 2027-02-03
-- [Multiple UCL MBA Health Scholarships 2027 Now Open at the UCL Global Business School for Health in the UK](https://www.afterschoolafrica.com/100920/ucl-mba-health-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية)
-- [The AWS Student Builder Group Leaders Program 2027 for post-secondary students worldwide ( Lead Campus Tech Communities, Build Cloud and AI Skills, and Connect with AWS Professionals)](https://www.opportunitiesforafricans.com/the-aws-student-builder-group-leaders-program-2027-for-post-secondary-students-worldwiide) — Opportunities for Africans — برنامج تدريب — أفريقيا (عالية) — آخر موعد: 2027-01-24
+- [Imperial College London Inspires Scholarships 2027–2028 in the UK (At Least 300 Awards, £15,000/yr for International Students)](https://www.afterschoolafrica.com/113876/imperial-college-london-inspires-scholarships) — AfterSchoolAfrica — منحة دراسية — أفريقيا (عالية) — آخر موعد: 2027-01-13
+- [Imperial College London Design Engineering PhD Scholarships (DEPS) 2027/28 in the UK (Fully Funded Tuition + £23,805/Year Stipend)](https://www.afterschoolafrica.com/124996/imperial-college-london-design-engineering-phd-scholarships) — AfterSchoolAfrica — منحة دراسية — دولة: نيجيريا (منخفضة) — آخر موعد: 2027-01-11
 
 ## أقرب مواعيد تقديم
 
