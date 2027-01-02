@@ -2,9 +2,9 @@ name: البحث عن مصادر تمويل
 
 on:
   schedule:
-    # محاولة كل ساعة. جيت هاب بيرمي معظم المواعيد لو الجدولة كل ربع ساعة:
-    # في ٧ أيام نفّذ ٢٩ محاولة بس بدل ~٦٧٢. كل ساعة بتتنفذ بانتظام أعلى،
-    # وحارس الجدولة بيسيب البحث الحقيقي يحصل كل ~ساعتين تقريبًا.
+    # احتياطي فقط: جيت هاب بينفّذ جدولة الريبو ده ١-٥ مرات في اليوم بس
+    # (اتأكدنا: نفس النمط مع كرون كل ربع ساعة وكل ساعة). التشغيل الفعلي
+    # بيجي من السلسلة (chain) اللي كل حلقة فيها بتشغّل اللي بعدها.
     - cron: '0 * * * *'
   workflow_dispatch:
     inputs:
@@ -12,18 +12,51 @@ on:
         description: 'تشغيل حتى لو البيانات حديثة'
         type: boolean
         default: false
+      chain:
+        description: 'حلقة سلسلة (تشغّل نفسها بعد ما تخلص)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
-
-concurrency:
-  group: funding-search
-  cancel-in-progress: false
+  actions: write
 
 jobs:
+  wait:
+    # حلقة السلسلة بس: تنام لحد ما البيانات تحتاج تحديث، وبعدها البحث يشتغل.
+    if: ${{ inputs.chain == true }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 135
+    concurrency:
+      group: funding-chain
+      cancel-in-progress: false
+    steps:
+      - name: تحميل الريبو
+        uses: actions/checkout@v4
+
+      - name: انتظار لحد ما البيانات تحتاج تحديث
+        run: |
+          python3 - <<'PY' > /tmp/delay
+          import json, datetime
+          d = json.load(open('data/funding.json', encoding='utf-8'))
+          lu = datetime.datetime.fromisoformat(d['updated_at'].replace('Z', '+00:00'))
+          now = datetime.datetime.now(datetime.timezone.utc)
+          age = (now - lu).total_seconds() / 60.0
+          # نصحى عند الحد ١١٠ دقيقة، وبحد أقصى ١٢٠ دقيقة انتظار في الحلقة الواحدة
+          delay = max(5.0, min(120.0, 110.0 - age))
+          print(int(delay * 60))
+          PY
+          echo "هستنى $(cat /tmp/delay) ثانية"
+          sleep "$(cat /tmp/delay)"
+
   search:
+    needs: wait
+    if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    concurrency:
+      group: funding-search
+      cancel-in-progress: false
     steps:
       - name: تحميل الريبو
         uses: actions/checkout@v4
@@ -71,3 +104,43 @@ jobs:
             git commit -m "تحديث نتائج البحث $(date -u '+%Y-%m-%d %H:%M UTC')"
             git push
           fi
+
+      - name: إطلاق الحلقة الجاية من السلسلة
+        if: always() && inputs.chain == true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CURRENT_STATUS: ${{ job.status }}
+        run: |
+          set -euo pipefail
+          private=$(gh api "repos/${GITHUB_REPOSITORY}" --jq .private)
+          if [ "$private" = "true" ]; then
+            echo "STOP: الريبو بقى مش عام — السلسلة اتوقفت"
+            exit 0
+          fi
+          others() {
+            gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/search.yml/runs?status=in_progress&per_page=20" \
+              --jq "[.workflow_runs[] | select(.id != ${GITHUB_RUN_ID})] | length"
+          }
+          n=$(others)
+          for i in 1 2 3; do
+            if [ "$n" -eq 0 ]; then break; fi
+            echo "فيه رن تاني شغال — هستنى دقيقة وأعيد"
+            sleep 60
+            n=$(others)
+          done
+          if [ "$n" -gt 0 ]; then
+            echo "فيه رن شغال بالفعل — مش هفتح فرع تاني للسلسلة"
+            exit 0
+          fi
+          prev_fails=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/search.yml/runs?status=completed&per_page=2" \
+            --jq '[.workflow_runs[].conclusion | select(. == "failure")] | length')
+          cur=0
+          if [ "$CURRENT_STATUS" = "failure" ]; then cur=1; fi
+          total=$((prev_fails + cur))
+          echo "فشل في آخر رنين سابقين: $prev_fails | حالة الرن الحالي: $CURRENT_STATUS"
+          if [ "$total" -ge 2 ]; then
+            echo "STOP: رنين فشلوا ورا بعض — السلسلة اتوقفت"
+            exit 0
+          fi
+          gh workflow run search.yml --ref main -f chain=true -f force=false
+          echo "اتشغلت الحلقة الجاية من السلسلة"
